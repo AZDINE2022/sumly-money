@@ -4314,6 +4314,14 @@ html footer#ft .fw>.fpub .fpl3 a:hover{text-decoration:underline}
  html footer#ft .fw>.fpub .fpa{grid-row:1/span 3!important}
 }`;document.head.appendChild(st)})();
 
+/* ===== v155 phone calculators: tighter number boxes and field spacing */
+(function(){const st=document.createElement("style");st.id="dsn155";st.textContent=`
+@media (max-width:759.98px){
+ html #app .row input[type=number]{padding:5px 10px}
+ html #app .fld{margin-bottom:10px}
+ html #app .fld>label{margin-bottom:4px}
+}`;document.head.appendChild(st)})();
+
 route();
 
 (function(){var bs=[].slice.call(document.querySelectorAll(".tg")),m=document.querySelector('meta[name="theme-color"]');if(!bs.length)return;
