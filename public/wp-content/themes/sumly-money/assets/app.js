@@ -2337,7 +2337,7 @@ const img=window.__AZF?`<img src="${window.__AZF}" width="60" height="60" alt=""
 $("#ft").innerHTML=`<div class="fw"><div class="ftr"><div class="ti"><div><b>Private by design</b><small>Runs in your browser</small></div></div><div class="ti"><div><b>Official sources</b><small>IRS, HMRC, CRA, GOV.UK</small></div></div><div class="ti"><div><b>Current tax years</b><small>US 2027 \u00b7 UK 2026/27 \u00b7 CA 2027</small></div></div><div class="ti"><div><b>US, UK and Canada</b><small>Local rules and defaults</small></div></div></div>
 <div class="fbr"><div><a class="logo" href="#home"><b>S</b><span class="lt">umly<i>money</i></span></a><p>Plain-English money calculators and guides.</p></div><div class="fcn"><span>Your country</span><div class="fpl">${["CA","US","UK"].map(k=>`<button class="fr" data-k="${k}" aria-pressed="${k===reg}">${k}</button>`).join("")}</div></div></div>
 <nav class="fgr" aria-label="Footer">${C("Mortgages and property",[["mortgage","Mortgage calculator"],["afford","How much house can I afford"],["dti","Debt-to-income ratio"],["closing","Closing costs"],["cmhc","CMHC insurance calculator"],["refinance","Refinance calculator"],["cashout","Cash-out refinance"]])}${C("Property tax and renting",[["rentbuy","Rent vs buy"],["yield","Rental yield"],["stamp","Stamp Duty (UK)"],["lbtt","LBTT and LTT (UK)"],["ltt","Land transfer tax (Canada)"]])}${C("Loans and insurance",[["loan","Loan calculator"],["amortization","Amortization schedule"],["heloc","HELOC calculator"],["car","Car loan"],["student","Student loan"],["debt","Credit card payoff"],["lifecover","Life insurance needs"],["deductible","Insurance deductible"]])}${C("Saving, tax and energy",[["savings","Savings growth"],["compound","Compound interest"],["goal","Savings goal"],["retirement","Retirement"],["inflation","Inflation"],["networth","Net worth"],["takehome","Take-home pay"],["solar","Solar payback"]])}${C("Popular guides",[["pay-off-mortgage-early","Pay off your mortgage early"],["15-vs-30-year-mortgage","15 vs 30 year mortgage"],["term-vs-whole","Term vs whole life"],["debt-consolidation","Debt consolidation"],["401k-vs-ira","401(k) vs IRA"],["emergency-fund","Emergency fund"],["remortgage-guide","Remortgage guide"],["blog","All articles \u2192"]])}${C("About and trust",[["about","About"],["author","Editorial policy"],["method","How I calculate"],["sources","Sources"],["contact","Contact"],["privacy","Privacy policy"],["terms","Terms of use"],["disclaimer","Financial disclaimer"]])}</nav>
-<div class="fpub">${img}<b>Published by <a href="#about">${AZ}</a></b><span class="fpl2">Founder and editor of Sumly Money<span class="fem"> \u00b7 <a href="mailto:${MAIL}">${MAIL}</a></span></span><div class="fpa"><a class="p" href="#contact">Contact me</a><a href="mailto:${MAIL}?subject=Sumly%20Money%3A%20report%20a%20problem">Report a problem</a></div></div>
+<div class="fpub">${img}<b>Published by <a href="#about">${AZ}</a></b><span class="fpl2">Founder and editor of Sumly Money<span class="fem"> \u00b7 <a href="mailto:${MAIL}">${MAIL}</a></span></span><span class="fpl3"><a href="#about">About me <span aria-hidden="true">\u203a</span></a></span><div class="fpa"><a class="p" href="#contact">Contact me</a><a href="mailto:${MAIL}?subject=Sumly%20Money%3A%20report%20a%20problem">Report a problem</a></div></div>
 <div class="fd"><div><b>Built on official sources</b> I edit and fact-check each guide against official sources such as the IRS, HMRC and the CRA, with AI tools helping with drafts. I watch for rule changes every week. See my <a href="#author">Editorial policy</a> and the <a href="#sources">Sources</a> page.</div><div><b>Free to use</b> Ads help keep Sumly Money free. Advertisers never influence my calculations or articles.</div><div><b>Information you can use</b> General information and estimates to help you understand your numbers. For big decisions, a qualified professional can confirm what fits your situation.</div></div>
 <div class="fbb"><span>\u00a9 2026 Sumly Money. Figures last checked in ${FM.label}.</span><span class="fle"><a href="#privacy">Privacy</a><a href="#terms">Terms</a><a href="#disclaimer">Disclaimer</a><button type="button" id="ckS">Cookie settings</button></span></div></div>`;
 document.querySelectorAll("#ft .fr").forEach(b=>b.onclick=()=>{typeof regPick==="function"?regPick(b.dataset.k):(reg=b.dataset.k,route())});
@@ -4268,6 +4268,24 @@ function run(){for(const s of document.styleSheets){if(seen.has(s))continue;let 
 run();window.__rad=log;
 try{new MutationObserver(run).observe(document.head,{childList:true})}catch(e){}
 })();
+
+/* ===== v148 footer: author card with padded rounded photo and About me link; trust strip keeps its small lines on phones */
+(function(){const st=document.createElement("style");st.id="dsn148";st.textContent=`
+html footer#ft .fw>.fpub .fpl3,html.ph footer#ft .fw>.fpub .fpl3{display:block;grid-column:2!important;grid-row:3!important;padding:0!important;margin:6px 0 0;align-self:start!important;font-size:14px;line-height:1.3}
+html footer#ft .fw>.fpub .fpl3 a{color:var(--acc);font-weight:700;text-decoration:none}
+html footer#ft .fw>.fpub .fpl3 a:hover{text-decoration:underline}
+@media (max-width:759.98px){
+ html footer#ft .fw>.fpub,html.ph footer#ft .fw>.fpub{display:grid!important;grid-template-columns:88px minmax(0,1fr)!important;gap:0 16px!important;padding:16px!important;overflow:visible!important;align-items:center!important}
+ html footer#ft .fw>.fpub img,html.ph footer#ft .fw>.fpub img{grid-column:1!important;grid-row:1/span 3!important;width:88px!important;height:112px!important;align-self:center!important;border:1px solid var(--line)!important;border-radius:14px!important;object-fit:cover!important}
+ html footer#ft .fw>.fpub b,html.ph footer#ft .fw>.fpub b{grid-column:2!important;grid-row:1!important;padding:0!important;align-self:end!important}
+ html footer#ft .fw>.fpub .fpl2,html.ph footer#ft .fw>.fpub .fpl2{grid-column:2!important;grid-row:2!important;padding:0!important;margin-top:2px;align-self:start!important}
+ html footer#ft .fw>.fpub .fpa,html.ph footer#ft .fw>.fpub .fpa{grid-column:1/-1!important;grid-row:4!important;padding:0!important;margin:16px 0 0!important}
+ html footer#ft .ti small{display:block!important;font-size:13px;line-height:1.35;margin-top:2px}
+}
+@media (min-width:760px){
+ html footer#ft .fw>.fpub img{grid-row:1/span 3!important}
+ html footer#ft .fw>.fpub .fpa{grid-row:1/span 3!important}
+}`;document.head.appendChild(st)})();
 
 route();
 
