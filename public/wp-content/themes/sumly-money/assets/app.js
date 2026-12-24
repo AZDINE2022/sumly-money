@@ -860,8 +860,9 @@ document.querySelector("header .hr").insertAdjacentHTML("afterbegin",'<nav class
 $("#mc").innerHTML='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>';
 const sc=()=>hd.classList.toggle("sc",scrollY>6);addEventListener("scroll",sc,{passive:true});sc()}
 regBar=function(){$("#reg").innerHTML=["CA","US","UK"].map(k=>`<button class="${k===reg?"on":""}" aria-pressed="${k===reg}" aria-label="${FN[k]}" title="${FN[k]}" data-k="${k}">${FL[k]}<span>${k}</span></button>`).join("");document.querySelectorAll("#reg button").forEach(b=>b.onclick=()=>{reg=b.dataset.k;route();$("#reg button.on").focus()})};
+const MI=(c,p)=>`<span class="mti ${c}" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${p}</svg></span>`;
 buildMenu=function(){const O=[0,1,3,2,4];
-let h=`<div class="mtop"><a class="mt" href="#home">Home</a><a class="mt" href="#blog">Blog<em class="gc">${BLOGALL.length}</em></a><a class="mt" href="#quiz">Money personality quiz</a></div><div class="ml">Calculators</div>`;
+let h=`<div class="mtop"><a class="mt" href="#home">${MI("c1",'<rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"/>')}Home</a><a class="mt" href="#blog">${MI("c2",'<path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5z"/><path d="M12 6.5v13"/>')}Blog<em class="gc">${BLOGALL.length}</em></a><a class="mt" href="#quiz">${MI("c3",'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.6a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1.9-1.1 1.8"/><path d="M12 16.9h.01"/>')}Money personality quiz</a></div><div class="ml">Calculators</div>`;
 O.forEach(i=>{const c=CATS[i];h+=`<details class="mg" style="--h:${c.h}"><summary><span class="gn"><span class="md">${svg(c.g,18)}</span>${c.n}</span><em class="gc">${c.ids.length}</em><i></i></summary><div class="mgl">${c.ids.map(id=>`<a class="mi" href="#${id}">${mt(id)}${NEW.includes(id)?" ":""}${NEW.includes(id)?'<em class="nw">New</em>':""}</a>`).join("")}</div></details>`});
 $("#sn").innerHTML=h};buildMenu();
 $("#sn").addEventListener("click",e=>{const s=e.target.closest("summary");if(!s||$("#msq").value.trim())return;const d=s.parentNode;if(!d.open)document.querySelectorAll("#sn .mg[open]").forEach(o=>{if(o!==d)o.open=false})});
@@ -4335,6 +4336,21 @@ html .sd .mg>summary{background-image:linear-gradient(90deg,color-mix(in srgb,va
 html .sd .mg[open]>summary{background-image:linear-gradient(90deg,color-mix(in srgb,var(--h) 15%,transparent) 0%,transparent 85%)}
 html .sd .mgl{margin-left:27px}
 html .sd .gn{gap:12px}
+`;document.head.appendChild(st)})();
+
+/* ===== v157 menu: wider, icons on top items, same dark shade in both themes */
+(function(){const st=document.createElement("style");st.id="dsn157";st.textContent=`
+html .sd{width:min(92vw,376px)}
+html #sn .mtop a.mt{justify-content:flex-start;gap:12px}
+html #sn .mtop a.mt .gc{margin-left:auto}
+html[data-theme=light] .sd .mt.on{background:rgba(198,244,50,.1)}
+html .sd .mti{--tc:#C6F432;width:30px;height:30px;border-radius:10px;display:grid;place-items:center;flex:none;background:color-mix(in srgb,var(--tc) 16%,transparent);color:var(--tc)}
+html .sd .mti.c2{--tc:#6AA6FF}
+html .sd .mti.c3{--tc:#B79CFF}
+html .sd .mti svg{width:18px;height:18px}
+html[data-theme=light] .sd{background:#0B1D31!important;--bg:#081522;--line:#1D3A57}
+html[data-theme=light] .sds{background:linear-gradient(#0B1D31 80%,rgba(11,29,49,0))!important}
+html[data-theme=light] .sds .sq{background-color:rgba(255,255,255,.043)!important}
 `;document.head.appendChild(st)})();
 
 route();
