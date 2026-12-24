@@ -336,7 +336,7 @@ body.pam th,body.pam td{color:#000!important;border-color:#ccc!important}
 @media (max-width:759.98px){.jp{flex-wrap:nowrap;overflow-x:auto;margin-right:calc(var(--hp) * -1);padding-right:var(--hp);scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}.jp::-webkit-scrollbar{display:none}.jp .chip{flex:0 0 auto;white-space:nowrap}}
 @container (max-width:559.98px){.tile span{-webkit-line-clamp:2}}
 @media (pointer:coarse){input[type=range]{height:40px}input[type=range]::-webkit-slider-runnable-track{height:40px}input[type=range]::-webkit-slider-thumb{width:26px;height:26px;margin-top:7px}}
-body:has(.hv) footer#ft .ftr{display:none}
+
 footer#ft .fle a{display:inline-block;padding:10px 6px}
 #ck a{display:inline-block;padding:8px 0}
 

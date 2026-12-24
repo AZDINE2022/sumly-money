@@ -4289,6 +4289,12 @@ html footer#ft .fw>.fpub .fpl3 a:hover{text-decoration:underline}
  html footer#ft .fw>.fpub .fpl2,html.ph footer#ft .fw>.fpub .fpl2{grid-column:2!important;grid-row:2!important;padding:0!important;margin-top:2px;align-self:start!important}
  html footer#ft .fw>.fpub .fpa,html.ph footer#ft .fw>.fpub .fpa{grid-column:1/-1!important;grid-row:4!important;padding:0!important;margin:16px 0 0!important}
  html footer#ft .ti small{display:block!important;font-size:13px;line-height:1.35;margin-top:2px}
+ html footer#ft .ti{text-align:center;padding:16px 10px 14px}
+ html footer#ft .ti>div{grid-template-columns:minmax(0,1fr);justify-items:center;gap:0}
+ html footer#ft .ti .tic{grid-column:1;grid-row:1;width:36px;height:36px;border-radius:11px;margin-bottom:9px}
+ html footer#ft .ti .tic svg{width:20px;height:20px}
+ html footer#ft .ti b{grid-column:1;grid-row:2}
+ html footer#ft .ti small{grid-column:1;grid-row:3;margin-top:3px!important}
 }
 @media (min-width:760px){
  html footer#ft .fw>.fpub img{grid-row:1/span 3!important}
