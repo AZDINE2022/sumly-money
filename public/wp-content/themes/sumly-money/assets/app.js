@@ -4279,6 +4279,10 @@ html footer#ft .ti .tic.c3{--tc:#F5B544;--tb:rgba(245,181,68,.14)}
 html footer#ft .ti .tic svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 html footer#ft .ti b{grid-column:2;grid-row:1}
 html footer#ft .ti small{grid-column:1/-1;grid-row:2;margin-top:6px!important}
+html footer#ft .ftr .ti{background:linear-gradient(180deg,var(--tb) 0%,transparent 88%);box-shadow:inset 0 2px 0 var(--tl)}
+html footer#ft .ftr .ti:nth-child(1),html footer#ft .ftr .ti:nth-child(4){--tb:rgba(106,166,255,.13);--tl:rgba(106,166,255,.38)}
+html footer#ft .ftr .ti:nth-child(2){--tb:rgba(198,244,50,.10);--tl:rgba(198,244,50,.34)}
+html footer#ft .ftr .ti:nth-child(3){--tb:rgba(245,181,68,.12);--tl:rgba(245,181,68,.36)}
 html footer#ft .fw>.fpub .fpl3,html.ph footer#ft .fw>.fpub .fpl3{display:block;grid-column:2!important;grid-row:3!important;padding:0!important;margin:6px 0 0;align-self:start!important;font-size:14px;line-height:1.3}
 html footer#ft .fw>.fpub .fpl3 a{color:var(--acc);font-weight:700;text-decoration:none}
 html footer#ft .fw>.fpub .fpl3 a:hover{text-decoration:underline}
