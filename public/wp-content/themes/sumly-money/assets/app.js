@@ -9,7 +9,7 @@ let __WPA={};
 function wpArt(h){
  if(!window.SUMLY_EDIT||!window.SUMLY_EDIT[h]||!P[h])return P[h];
  if(!__WPA[h]){const a=document.querySelector("#app article.art");
-  if(a&&!a.hasAttribute("data-wp-done")){let t=a.innerHTML;const rv=window.SUMLY_REV||{};
+  if(a&&!a.hasAttribute("data-wp-done")){const cl=a.cloneNode(true);cl.querySelectorAll("figure.ig,.fg2").forEach(f=>f.classList.remove("pre","igon","in"));let t=cl.innerHTML;const rv=window.SUMLY_REV||{};
    t=t.replace(/href="(\/[^"#]*)"/g,(m,u)=>rv[u]?'href="#'+rv[u]+'"':m);
    const hh=document.querySelector("#app h1");__WPA[h]=[hh?hh.textContent:P[h][0],t]}
   else __WPA[h]=P[h]}
