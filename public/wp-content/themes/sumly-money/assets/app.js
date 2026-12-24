@@ -4290,6 +4290,8 @@ html footer#ft .fd>div:nth-child(1){--tb:rgba(106,166,255,.13);--tl:rgba(106,166
 html footer#ft .fd>div:nth-child(2){--tb:rgba(198,244,50,.10);--tl:rgba(198,244,50,.34)}
 html footer#ft .fd>div:nth-child(3){--tb:rgba(245,181,68,.12);--tl:rgba(245,181,68,.36)}
 html footer#ft .fw>.fpub{background:linear-gradient(180deg,rgba(198,244,50,.07) 0%,rgba(255,255,255,.025) 70%);box-shadow:inset 0 2px 0 rgba(198,244,50,.38)}
+.go{background:linear-gradient(180deg,color-mix(in srgb,var(--h) 12%,transparent) 0%,transparent 90%),var(--card);box-shadow:inset 0 2px 0 color-mix(in srgb,var(--h) 38%,transparent)}
+html[data-theme=light] .go{background:linear-gradient(180deg,color-mix(in srgb,var(--h) 14%,transparent) 0%,transparent 90%),var(--card);box-shadow:inset 0 2px 0 color-mix(in srgb,var(--h) 55%,transparent)}
 html footer#ft .fw>.fpub .fpl3,html.ph footer#ft .fw>.fpub .fpl3{display:block;grid-column:2!important;grid-row:3!important;padding:0!important;margin:6px 0 0;align-self:start!important;font-size:14px;line-height:1.3}
 html footer#ft .fw>.fpub .fpl3 a{color:var(--acc);font-weight:700;text-decoration:none}
 html footer#ft .fw>.fpub .fpl3 a:hover{text-decoration:underline}
