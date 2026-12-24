@@ -389,8 +389,8 @@ function rxInit(sp){const c=$("#rcx");if(!c||!sp)return;const r=c.querySelector(
  set(Math.round(RXF*(n-1)),true)}
 function tool(t){SA=null;if(t.uk&&reg!=="UK"||t.ca&&reg!=="CA"||t.only&&!t.only.includes(reg)){reg=t.ca?"CA":t.uk?"UK":t.only[0];regBar();fregs()}
 app.innerHTML=`<a class="back" href="#home">← All tools</a><h1 style="font-size:clamp(26px,7vw,36px)">${t.t}</h1><p>${t.d}</p>
-<div class="card">${t.f.map((f,i)=>fieldHTML(t,f,i)).join("")}</div>
-<div class="hero out" id="out" aria-live="polite"></div><div class="card rx" id="rcx" style="margin-top:12px;display:none"></div><div id="ins"></div>${ad()}<div id="ch"></div><div id="am"></div><div class="card" id="cp" style="margin-top:12px"></div><div class="card" style="margin-top:12px"><b>Keep going</b><div style="margin:10px 0 4px">${nx(t)}</div><button class="btn" id="shr" style="margin:6px 0 0">Share this result</button></div><h2>About this calculator</h2><p>${t.about}</p>${artHTML(t)}${ad()}<div id="sb"></div><h2>More tools</h2>${tiles(moreT(t))}`;
+<div class="card ccx" style="--h:${(catOf(t.id)||{h:"#6AA6FF"}).h}">${t.f.map((f,i)=>fieldHTML(t,f,i)).join("")}</div>
+<div class="hero out ccx" id="out" aria-live="polite" style="--h:${(catOf(t.id)||{h:"#6AA6FF"}).h}"></div><div class="card rx" id="rcx" style="margin-top:12px;display:none"></div><div id="ins"></div>${ad()}<div id="ch"></div><div id="am"></div><div class="card" id="cp" style="margin-top:12px"></div><div class="card" style="margin-top:12px"><b>Keep going</b><div style="margin:10px 0 4px">${nx(t)}</div><button class="btn" id="shr" style="margin:6px 0 0">Share this result</button></div><h2>About this calculator</h2><p>${t.about}</p>${artHTML(t)}${ad()}<div id="sb"></div><h2>More tools</h2>${tiles(moreT(t))}`;
 const upd=()=>{const v={};t.f.forEach((f,i)=>{v[f[0]]=Math.min(f[4],Math.max(f[3],+$("#n"+i).value||0));if(/^s_|^b$/.test(f[2]))v[f[0]]=Math.round(v[f[0]]);$("#o"+i).textContent=fv(f[2],v[f[0]])});
 t.f.forEach((f,i)=>{const sl=$("#s"+i);if(sl&&sl.value!=$("#n"+i).value)sl.value=$("#n"+i).value});const o=t.c(v),s=o.a+o.b||1;
 $("#out").innerHTML=`<p>${o.k}</p><div class="num">${o.v}</div>${o.rows.map(r=>`<div class="rs"><span>${r[0]}</span><b>${r[1]}</b></div>`).join("")}${o.la?`<div class="split"><div style="width:${o.a/s*100}%"></div><div style="width:${o.b/s*100}%"></div></div><div class="lg"><span>${o.la}</span><span>${o.lb}</span></div>`:""}`;$("#am").innerHTML=o.am?amt(o.am):"";{const h=rxRender(t,v,o),e=$("#rcx");e.innerHTML=h;e.style.display=h?"":"none";if(h)rxInit(window.__RXS);$("#ch").innerHTML=h?"":chart(curve(t.id,v,o))};cmp(t,v,o);sumIns(t,v,o)};
@@ -862,7 +862,7 @@ const sc=()=>hd.classList.toggle("sc",scrollY>6);addEventListener("scroll",sc,{p
 regBar=function(){$("#reg").innerHTML=["CA","US","UK"].map(k=>`<button class="${k===reg?"on":""}" aria-pressed="${k===reg}" aria-label="${FN[k]}" title="${FN[k]}" data-k="${k}">${FL[k]}<span>${k}</span></button>`).join("");document.querySelectorAll("#reg button").forEach(b=>b.onclick=()=>{reg=b.dataset.k;route();$("#reg button.on").focus()})};
 buildMenu=function(){const O=[0,1,3,2,4];
 let h=`<div class="mtop"><a class="mt" href="#home">Home</a><a class="mt" href="#blog">Blog<em class="gc">${BLOGALL.length}</em></a><a class="mt" href="#quiz">Money personality quiz</a></div><div class="ml">Calculators</div>`;
-O.forEach(i=>{const c=CATS[i];h+=`<details class="mg" style="--h:${c.h}"><summary><span class="gn"><span class="md"></span>${c.n}</span><em class="gc">${c.ids.length}</em><i></i></summary><div class="mgl">${c.ids.map(id=>`<a class="mi" href="#${id}">${mt(id)}${NEW.includes(id)?" ":""}${NEW.includes(id)?'<em class="nw">New</em>':""}</a>`).join("")}</div></details>`});
+O.forEach(i=>{const c=CATS[i];h+=`<details class="mg" style="--h:${c.h}"><summary><span class="gn"><span class="md">${svg(c.g,18)}</span>${c.n}</span><em class="gc">${c.ids.length}</em><i></i></summary><div class="mgl">${c.ids.map(id=>`<a class="mi" href="#${id}">${mt(id)}${NEW.includes(id)?" ":""}${NEW.includes(id)?'<em class="nw">New</em>':""}</a>`).join("")}</div></details>`});
 $("#sn").innerHTML=h};buildMenu();
 $("#sn").addEventListener("click",e=>{const s=e.target.closest("summary");if(!s||$("#msq").value.trim())return;const d=s.parentNode;if(!d.open)document.querySelectorAll("#sn .mg[open]").forEach(o=>{if(o!==d)o.open=false})});
 /* command palette */
@@ -4321,6 +4321,21 @@ html footer#ft .fw>.fpub .fpl3 a:hover{text-decoration:underline}
  html #app .fld{margin-bottom:10px}
  html #app .fld>label{margin-bottom:4px}
 }`;document.head.appendChild(st)})();
+
+/* ===== v156 category colour on calculators, guide call-to-action and menu */
+(function(){const st=document.createElement("style");st.id="dsn156";st.textContent=`
+html #app .ccx.card{background-image:linear-gradient(180deg,color-mix(in srgb,var(--h) 10%,transparent) 0%,transparent 70%);box-shadow:inset 0 2px 0 color-mix(in srgb,var(--h) 42%,transparent)}
+html #app .hero.out.ccx{background-image:linear-gradient(180deg,color-mix(in srgb,var(--h) 12%,transparent) 0%,transparent 75%);box-shadow:inset 0 2px 0 color-mix(in srgb,var(--h) 55%,transparent)}
+html[data-theme=light] #app .ccx.card{background-image:linear-gradient(180deg,color-mix(in srgb,var(--h) 16%,transparent) 0%,transparent 70%);box-shadow:inset 0 2px 0 color-mix(in srgb,var(--h) 80%,#3A5A80)}
+html #app .gcta{background-image:linear-gradient(180deg,rgba(198,244,50,.10) 0%,transparent 85%);box-shadow:inset 0 2px 0 rgba(198,244,50,.34)}
+html[data-theme=light] #app .gcta{background-image:linear-gradient(180deg,rgba(198,244,50,.22) 0%,transparent 85%);box-shadow:inset 0 2px 0 rgba(120,160,0,.45)}
+html .sd .mg .md{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;background:color-mix(in srgb,var(--h) 16%,transparent);color:var(--h)}
+html .sd .mg .md svg{width:18px;height:18px}
+html .sd .mg>summary{background-image:linear-gradient(90deg,color-mix(in srgb,var(--h) 9%,transparent) 0%,transparent 80%)}
+html .sd .mg[open]>summary{background-image:linear-gradient(90deg,color-mix(in srgb,var(--h) 15%,transparent) 0%,transparent 85%)}
+html .sd .mgl{margin-left:27px}
+html .sd .gn{gap:12px}
+`;document.head.appendChild(st)})();
 
 route();
 
