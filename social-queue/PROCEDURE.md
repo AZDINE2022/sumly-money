@@ -11,7 +11,7 @@ Rules: never type passwords or codes, never turn on boost ("ترويج" stays of
 ## 1. Find what is already scheduled
 Use Claude in Chrome (tools mcp__claude-in-chrome__*, load them with ToolSearch; call tabs_context_mcp first and create your own tab). Open
 https://business.facebook.com/latest/posts/scheduled_posts?asset_id=1582136988310589&business_id=1202884069098489
-Use get_page_text; scroll to the bottom repeatedly (computer scroll) until no new rows load. Every row shows the caption (it contains the post's URL) and the date. A post is done when its URL appears in two rows (Facebook and Instagram). Posts 1 to 30 were done on 28 Dec (31 onward still to do). Do the remaining ones in order of n. If a post appears only once, tell the user in the report and schedule nothing for it twice.
+Use get_page_text; scroll to the bottom repeatedly (computer scroll) until no new rows load. Every row shows the caption (it contains the post's URL) and the date. A post is done when its URL appears in two rows (Facebook and Instagram). Posts 1 to 58 were done on 28 Dec on Facebook and Instagram. Only posts 59 and 60 (both on 27 Jan 2027) remain there: Meta Business Suite only accepts dates up to about 28 days ahead (on 29 Dec the last selectable day was 26 Jan), so try them again on or after 30 Dec. If the calendar greys out 27 Jan, leave them and report. X scheduling (section 4) is still entirely to do. Do the remaining ones in order of n. If a post appears only once, tell the user in the report and schedule nothing for it twice.
 If the scheduled time is already past or less than 20 minutes away, skip that post and report it.
 
 ## 2. Per post: 3 steps (tab = your own tab id; origin for upload = https://business.facebook.com)
