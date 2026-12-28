@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: sumlymoney.com/sitemap.xml
+Sitemap: https://sumlymoney.com/sitemap.xml
