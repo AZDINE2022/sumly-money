@@ -4,6 +4,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import G, ORDER, PUB
 from build_new import SEE
 TPL = open(PUB + '/guides/emergency-fund/index.html', encoding='utf8').read()
+# the template page may already carry the static chrome written by static_chrome.py: undo it
+TPL = re.sub(r'<nav class="bcr".*?</nav>', '<a class="back" href="/blog/">&larr; Blog</a>', TPL, 1, re.S)
+TPL = re.sub(r'<p class="by">.*?</p>', '', TPL, 1, re.S)
+TPL = re.sub(r'<h2>Sources and further reading</h2>.*?</aside>(?=\s*</article>)', '', TPL, 1, re.S)
 URL = lambda i: '/guides/%s/' % i
 
 def realize(h):
