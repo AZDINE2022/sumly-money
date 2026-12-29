@@ -1,0 +1,422 @@
+[
+ {
+  "d": 1,
+  "n": 2,
+  "date": "2026-12-29",
+  "time": "19:00",
+  "slug": "mortgage-calculator",
+  "image": "cards_clean/post02.jpg",
+  "t1": "Planning a home purchase?\n\nThe price is not your monthly payment.",
+  "t2": "The calculator estimates your monthly payment with property tax, insurance, HOA and PMI in the US, or CMHC insurance and payment frequency in Canada.\n\nTry the calculator: https://sumlymoney.com/mortgage-calculator/",
+  "len": [
+   65,
+   194
+  ]
+ },
+ {
+  "d": 2,
+  "n": 3,
+  "date": "2026-12-30",
+  "time": "19:00",
+  "slug": "guides/emergency-fund",
+  "image": "cards_clean/post03.jpg",
+  "t1": "How much should an emergency fund hold?\n\nAnd where should it live?",
+  "t2": "A step-by-step guide to building one: how much to hold, and where to keep it so it is there when you need it.\n\nFull guide: https://sumlymoney.com/guides/emergency-fund/",
+  "len": [
+   66,
+   146
+  ]
+ },
+ {
+  "d": 3,
+  "n": 6,
+  "date": "2026-12-31",
+  "time": "19:00",
+  "slug": "savings-goal-calculator",
+  "image": "cards_clean/post06.jpg",
+  "t1": "Pick a goal. Pick a deadline.\n\nWhat do you need to save each month?",
+  "t2": "Enter both and the calculator works out the monthly deposit you need to get there.\n\nTry the calculator: https://sumlymoney.com/savings-goal-calculator/",
+  "len": [
+   67,
+   127
+  ]
+ },
+ {
+  "d": 4,
+  "n": 7,
+  "date": "2027-01-01",
+  "time": "19:00",
+  "slug": "guides/credit-card-minimum-payment-trap",
+  "image": "cards_clean/post07.jpg",
+  "t1": "Why does paying only the minimum take so long?\n\nThe answer is in the interest.",
+  "t2": "We paid a 3,000 balance at 22% APR four ways: the shrinking minimum, a fixed minimum, 150 and 300 a month. The guide shows the time and interest for each.\n\nFull guide: https://sumlymoney.com/guides/credit-card-minimum-payment-trap/",
+  "len": [
+   78,
+   191
+  ]
+ },
+ {
+  "d": 5,
+  "n": 10,
+  "date": "2027-01-02",
+  "time": "19:00",
+  "slug": "how-much-house-can-i-afford",
+  "image": "cards_clean/post10.jpg",
+  "t1": "How much house can you afford?\n\nStart with your income and your debts.",
+  "t2": "This calculator uses your income and debts with the common 36% debt-to-income guide to give you a starting figure.\n\nTry the calculator: https://sumlymoney.com/how-much-house-can-i-afford/",
+  "len": [
+   70,
+   159
+  ]
+ },
+ {
+  "d": 6,
+  "n": 11,
+  "date": "2027-01-03",
+  "time": "19:00",
+  "slug": "guides/income-tax-brackets-explained",
+  "image": "cards_clean/post11.jpg",
+  "t1": "Does moving into a higher tax bracket cut your pay?\n\nIt is a common worry.",
+  "t2": "A raise never cuts your take-home pay. The guide explains how tax brackets really work in the US, UK and Canada, and the difference between marginal and effective rates.\n\nFull guide: https://sumlymoney.com/guides/income-tax-brackets-explained/",
+  "len": [
+   74,
+   206
+  ]
+ },
+ {
+  "d": 7,
+  "n": 14,
+  "date": "2027-01-04",
+  "time": "19:00",
+  "slug": "stamp-duty-calculator",
+  "image": "cards_clean/post14.jpg",
+  "t1": "Buying in England or Northern Ireland?\n\nHow much Stamp Duty will you pay?",
+  "t2": "Calculate Stamp Duty Land Tax, including first-time buyer relief and the second home surcharge.\n\nTry the calculator: https://sumlymoney.com/stamp-duty-calculator/",
+  "len": [
+   73,
+   140
+  ]
+ },
+ {
+  "d": 8,
+  "n": 15,
+  "date": "2027-01-05",
+  "time": "19:00",
+  "slug": "guides/cost-of-waiting-to-invest",
+  "image": "cards_clean/post15.jpg",
+  "t1": "Same monthly saving. Different starting age.\n\nWhat is the gap at 25, 35, 45 or 55?",
+  "t2": "See what the same monthly saving grows to if you start at each age, and the monthly amount needed to catch up. Worked tables are in the guide.\n\nFull guide: https://sumlymoney.com/guides/cost-of-waiting-to-invest/",
+  "len": [
+   82,
+   179
+  ]
+ },
+ {
+  "d": 9,
+  "n": 18,
+  "date": "2027-01-06",
+  "time": "19:00",
+  "slug": "loan-calculator",
+  "image": "cards_clean/post18.jpg",
+  "t1": "A shorter loan costs more each month.\n\nBut how much less interest do you pay?",
+  "t2": "Calculate your monthly payment, total interest and payoff time, and compare 3, 5 and 7 year terms side by side.\n\nTry the calculator: https://sumlymoney.com/loan-calculator/",
+  "len": [
+   77,
+   156
+  ]
+ },
+ {
+  "d": 10,
+  "n": 19,
+  "date": "2027-01-07",
+  "time": "19:00",
+  "slug": "guides/15-year-vs-30-year-mortgage",
+  "image": "cards_clean/post19.jpg",
+  "t1": "15-year or 30-year mortgage?\n\nThe lower payment is not the whole story.",
+  "t2": "The guide compares both with a worked example of payments and total interest, so you can see which suits your budget.\n\nFull guide: https://sumlymoney.com/guides/15-year-vs-30-year-mortgage/",
+  "len": [
+   71,
+   154
+  ]
+ },
+ {
+  "d": 11,
+  "n": 22,
+  "date": "2027-01-08",
+  "time": "19:00",
+  "slug": "cmhc-calculator",
+  "image": "cards_clean/post22.jpg",
+  "t1": "Less than 20% down on a Canadian home?\n\nWhat will the insurance add?",
+  "t2": "Estimate the CMHC premium, the mortgage amount with the premium added and the minimum down payment.\n\nTry the calculator: https://sumlymoney.com/cmhc-calculator/",
+  "len": [
+   68,
+   144
+  ]
+ },
+ {
+  "d": 12,
+  "n": 23,
+  "date": "2027-01-09",
+  "time": "19:00",
+  "slug": "guides/what-is-pmi",
+  "image": "cards_clean/post23.jpg",
+  "t1": "Paying PMI on your mortgage?\n\nIt does not have to last forever.",
+  "t2": "The guide explains what private mortgage insurance is, how much it can cost, when it ends and the ways to avoid or remove it.\n\nFull guide: https://sumlymoney.com/guides/what-is-pmi/",
+  "len": [
+   63,
+   162
+  ]
+ },
+ {
+  "d": 13,
+  "n": 26,
+  "date": "2027-01-10",
+  "time": "19:00",
+  "slug": "rent-vs-buy-calculator",
+  "image": "cards_clean/post26.jpg",
+  "t1": "Rent or buy?\n\nThe monthly payment alone will not tell you.",
+  "t2": "Compare the long-term net worth of both with mortgage costs, rent increases, home price growth and a break-even point.\n\nTry the calculator: https://sumlymoney.com/rent-vs-buy-calculator/",
+  "len": [
+   58,
+   163
+  ]
+ },
+ {
+  "d": 14,
+  "n": 27,
+  "date": "2027-01-11",
+  "time": "19:00",
+  "slug": "guides/tfsa-vs-rrsp",
+  "image": "cards_clean/post27.jpg",
+  "t1": "In Canada, TFSA or RRSP first?\n\nIt depends on how each is taxed.",
+  "t2": "The guide compares tax treatment, flexibility and contribution room, and shows how to choose between them.\n\nFull guide: https://sumlymoney.com/guides/tfsa-vs-rrsp/",
+  "len": [
+   64,
+   143
+  ]
+ },
+ {
+  "d": 15,
+  "n": 30,
+  "date": "2027-01-12",
+  "time": "19:00",
+  "slug": "amortization-calculator",
+  "image": "cards_clean/post30.jpg",
+  "t1": "Where does each mortgage payment actually go?\n\nHow much of it is interest?",
+  "t2": "See every payment on a loan or mortgage, how much goes to interest and when it ends. Add extra payments, then download the schedule as CSV or print it.\n\nTry the calculator: https://sumlymoney.com/amortization-calculator/",
+  "len": [
+   74,
+   196
+  ]
+ },
+ {
+  "d": 16,
+  "n": 31,
+  "date": "2027-01-13",
+  "time": "19:00",
+  "slug": "guides/roth-vs-traditional-ira",
+  "image": "cards_clean/post31.jpg",
+  "t1": "Roth IRA or traditional IRA?\n\nIt is a tax trade-off, today or later.",
+  "t2": "The guide covers the 2027 limits and income ranges, a worked example of the tax trade-off, withdrawal rules and a simple way to decide.\n\nFull guide: https://sumlymoney.com/guides/roth-vs-traditional-ira/",
+  "len": [
+   68,
+   172
+  ]
+ },
+ {
+  "d": 17,
+  "n": 34,
+  "date": "2027-01-14",
+  "time": "19:00",
+  "slug": "car-loan-calculator",
+  "image": "cards_clean/post34.jpg",
+  "t1": "Before you visit the dealership, know your numbers.\n\nWhat will the car really cost?",
+  "t2": "Estimate your monthly payment and total interest from the price, down payment, rate and loan term.\n\nTry the calculator: https://sumlymoney.com/car-loan-calculator/",
+  "len": [
+   83,
+   143
+  ]
+ },
+ {
+  "d": 18,
+  "n": 35,
+  "date": "2027-01-15",
+  "time": "19:00",
+  "slug": "guides/mortgage-stress-test-canada",
+  "image": "cards_clean/post35.jpg",
+  "t1": "Canadian lenders check you against a qualifying rate.\n\nHow is it set, and what does it do to your budget?",
+  "t2": "The guide shows how the qualifying rate is set, what it does to your budget, and what you can do if you are close.\n\nFull guide: https://sumlymoney.com/guides/mortgage-stress-test-canada/",
+  "len": [
+   105,
+   151
+  ]
+ },
+ {
+  "d": 19,
+  "n": 38,
+  "date": "2027-01-16",
+  "time": "19:00",
+  "slug": "land-transfer-tax-calculator",
+  "image": "cards_clean/post38.jpg",
+  "t1": "Buying in Ontario or British Columbia?\n\nThere is a tax to plan for on closing.",
+  "t2": "Calculate land transfer tax in Ontario, the extra Toronto municipal tax and British Columbia property transfer tax, with first-time buyer refunds and exemptions.\n\nTry the calculator: https://sumlymoney.com/land-transfer-tax-calculator/",
+  "len": [
+   78,
+   206
+  ]
+ },
+ {
+  "d": 20,
+  "n": 39,
+  "date": "2027-01-17",
+  "time": "19:00",
+  "slug": "guides/same-mortgage-three-countries",
+  "image": "cards_clean/post39.jpg",
+  "t1": "Why do Canadian mortgage payments look lower?\n\nPart of the answer is how interest compounds.",
+  "t2": "We compare a 300,000 mortgage with monthly and semi-annual compounding and see how much the convention changes the payment.\n\nFull guide: https://sumlymoney.com/guides/same-mortgage-three-countries/",
+  "len": [
+   92,
+   160
+  ]
+ },
+ {
+  "d": 21,
+  "n": 42,
+  "date": "2027-01-18",
+  "time": "19:00",
+  "slug": "money-personality-quiz",
+  "image": "cards_clean/post42.jpg",
+  "t1": "Do you save first, spend first, or somewhere in between?\n\nFour quick questions will tell you.",
+  "t2": "No sign-up, and nothing is saved. See where you land.\n\nTake the quiz: https://sumlymoney.com/money-personality-quiz/",
+  "len": [
+   93,
+   93
+  ]
+ },
+ {
+  "d": 22,
+  "n": 43,
+  "date": "2027-01-19",
+  "time": "19:00",
+  "slug": "guides/pay-off-debt-or-invest",
+  "image": "cards_clean/post43.jpg",
+  "t1": "You have extra money this month.\n\nShould it pay off debt or be invested?",
+  "t2": "The guide compares what a debt costs with what savings can earn, and gives a step-by-step order for the emergency fund, employer match, high-interest debt and investing.\n\nFull guide: https://sumlymoney.com/guides/pay-off-debt-or-invest/",
+  "len": [
+   72,
+   206
+  ]
+ },
+ {
+  "d": 23,
+  "n": 46,
+  "date": "2027-01-20",
+  "time": "19:00",
+  "slug": "student-loan-calculator",
+  "image": "cards_clean/post46.jpg",
+  "t1": "Extra payments on a student loan add up.\n\nHow much time do they take off?",
+  "t2": "Estimate your student loan payment and see how extra monthly payments cut interest and shorten your payoff time.\n\nTry the calculator: https://sumlymoney.com/student-loan-calculator/",
+  "len": [
+   73,
+   157
+  ]
+ },
+ {
+  "d": 24,
+  "n": 47,
+  "date": "2027-01-21",
+  "time": "19:00",
+  "slug": "guides/credit-utilization",
+  "image": "cards_clean/post47.jpg",
+  "t1": "One number on your credit report moves fast.\n\nDo you know your credit utilization?",
+  "t2": "The guide explains what it is, how to calculate it, what a good ratio looks like, and the fastest ways to lower it before you apply for credit.\n\nFull guide: https://sumlymoney.com/guides/credit-utilization/",
+  "len": [
+   82,
+   180
+  ]
+ },
+ {
+  "d": 25,
+  "n": 50,
+  "date": "2027-01-22",
+  "time": "19:00",
+  "slug": "lbtt-ltt-calculator",
+  "image": "cards_clean/post50.jpg",
+  "t1": "Buying in Scotland or Wales?\n\nThe property tax is not the one used in England.",
+  "t2": "Calculate Land and Buildings Transaction Tax or Land Transaction Tax, with first-time buyer relief and higher rates for additional homes.\n\nTry the calculator: https://sumlymoney.com/lbtt-ltt-calculator/",
+  "len": [
+   78,
+   182
+  ]
+ },
+ {
+  "d": 26,
+  "n": 51,
+  "date": "2027-01-23",
+  "time": "19:00",
+  "slug": "guides/how-to-read-your-electricity-bill",
+  "image": "cards_clean/post51.jpg",
+  "t1": "Do you know what you are paying for on your electricity bill?\n\nkWh, unit rate, standing charge, delivery.",
+  "t2": "The guide explains each term with worked examples for the US, UK and Canada, and what to check each month.\n\nFull guide: https://sumlymoney.com/guides/how-to-read-your-electricity-bill/",
+  "len": [
+   105,
+   143
+  ]
+ },
+ {
+  "d": 27,
+  "n": 54,
+  "date": "2027-01-24",
+  "time": "19:00",
+  "slug": "heloc-calculator",
+  "image": "cards_clean/post54.jpg",
+  "t1": "Your home may let you borrow against it.\n\nHow much, and what would it cost each month?",
+  "t2": "Estimate how much you could borrow with a HELOC or home equity loan, with the interest-only payment during the draw period and the payment once repayment starts.\n\nTry the calculator: https://sumlymoney.com/heloc-calculator/",
+  "len": [
+   86,
+   206
+  ]
+ },
+ {
+  "d": 28,
+  "n": 55,
+  "date": "2027-01-25",
+  "time": "19:00",
+  "slug": "guides/how-to-calculate-rental-yield",
+  "image": "cards_clean/post55.jpg",
+  "t1": "Two rental properties. Which one earns more?\n\nYou need the right yield formula.",
+  "t2": "The guide covers the formulas for gross and net rental yield, a worked example with vacancy and costs, and what to include so you can compare properties fairly.\n\nFull guide: https://sumlymoney.com/guides/how-to-calculate-rental-yield/",
+  "len": [
+   79,
+   197
+  ]
+ },
+ {
+  "d": 29,
+  "n": 58,
+  "date": "2027-01-26",
+  "time": "19:00",
+  "slug": "life-insurance-calculator",
+  "image": "cards_clean/post58.jpg",
+  "t1": "How much life insurance does your family need?\n\nStart with what they would have to cover.",
+  "t2": "Estimate the cover you need using your income, debts, mortgage and future costs.\n\nTry the calculator: https://sumlymoney.com/life-insurance-calculator/",
+  "len": [
+   89,
+   125
+  ]
+ },
+ {
+  "d": 30,
+  "n": 59,
+  "date": "2027-01-27",
+  "time": "19:00",
+  "slug": "guides/what-does-home-insurance-cover",
+  "image": "cards_clean/post59.jpg",
+  "t1": "What does home insurance actually cover?\n\nAnd what does it leave out?",
+  "t2": "The guide explains what it usually covers, what it leaves out, how replacement cost differs from actual cash value, and how to choose the right limits.\n\nFull guide: https://sumlymoney.com/guides/what-does-home-insurance-cover/",
+  "len": [
+   69,
+   188
+  ]
+ }
+]
