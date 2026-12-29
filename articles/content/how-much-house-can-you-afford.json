@@ -1,0 +1,112 @@
+{
+ "id": "how-much-house-can-you-afford",
+ "seq": 8,
+ "date": "2026-12-29",
+ "il": "how much house",
+ "t": "How much house can you afford? Debt ratios in the US, UK and Canada",
+ "h": "<div class='tip'><b>Key takeaway</b>Start from the monthly payment you can carry, then work back to a price. US lenders compare your debts with your gross income, Canadian lenders use guidelines of 39% for housing and 44% for all debts, and UK lenders typically cap a loan at four and a half times income. On a 90,000 income, the 28/36 rule of thumb gives a US housing budget of 2,100 a month.</div><figure class=\"fg2\"></figure><p>The price a lender approves and the price that fits your budget are two different numbers. This guide shows how the United States, Canada and the United Kingdom measure affordability, then runs one income through all three systems.</p><h2>How lenders measure what you can afford</h2><h3>United States: debt-to-income ratio</h3><p>The Consumer Financial Protection Bureau (CFPB) defines debt-to-income (DTI) as all your monthly debt payments divided by your gross monthly income. Its own example is 2,000 of debt payments against 6,000 of gross income, which is 33%. The CFPB adds that different loan products and different lenders have different DTI limits, so no single number applies to every loan.</p><p>The 28/36 rule is a rule of thumb: spend no more than 28% of gross income on housing and no more than 36% on all debts together. The CFPB does not set it. The 43% figure that appears in older advice was a cap for one category of loans, the General qualified mortgage. The CFPB's final rule of December 2020 removed that 43% limit and replaced it with price-based thresholds. Lenders still check your ratio, and each lender sets its own limits.</p><h3>Canada: two ratios</h3><p>The Financial Consumer Agency of Canada (FCAC) uses two ratios. The gross debt service (GDS) ratio is your mortgage payment, heating and property taxes divided by gross monthly income, with a guideline of 39%. The total debt service (TDS) ratio adds credit card, line of credit, car and other debt payments, with a guideline of 44%. FCAC says you may still qualify when your ratios run slightly higher. Banks also test your payment at the higher of 5.25% or your contract rate plus 2 percentage points, which the <a href=\"#mortgage-stress-test-canada\">mortgage stress test guide</a> explains.</p><h3>United Kingdom: income multiples</h3><p>MoneyHelper says lenders typically cap the loan at four and a half times your annual income, and that most people are offered less. Lenders also look at your outgoings and the security of your job. The Bank of England's Financial Policy Committee aims to keep mortgages at a loan-to-income ratio of 4.5 or more to no more than 15% of new lending across all lenders. Since a 2025 change, an individual lender can go above that share, so some buyers are offered more than 4.5 times income.</p><h2>One income through three systems</h2><p>Take a household income of 90,000 a year, which is 7,500 a month before tax. Every figure below uses a plain 6.5% rate for illustration, not a current offer.</p><h3>United States</h3><p><b>US example: 90,000 a year with 500 a month of other debts</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Step</th><th scope=\"col\">Monthly amount</th></tr></thead><tbody><tr><th scope=\"row\">Gross monthly income</th><td data-l=\"Monthly amount\">7,500</td></tr><tr><th scope=\"row\">Housing budget at 28%</th><td data-l=\"Monthly amount\">2,100</td></tr><tr><th scope=\"row\">All-debt limit at 36%</th><td data-l=\"Monthly amount\">2,700</td></tr><tr><th scope=\"row\">All-debt limit minus the 500 of other debts</th><td data-l=\"Monthly amount\">2,200</td></tr><tr><th scope=\"row\">Lower of the two housing figures</th><td data-l=\"Monthly amount\">2,100 (the 28% limit)</td></tr><tr><th scope=\"row\">Assumed property tax and insurance</th><td data-l=\"Monthly amount\">450</td></tr><tr><th scope=\"row\">Left for loan principal and interest</th><td data-l=\"Monthly amount\">1,650</td></tr></tbody></table></div><p>At 6.5% over 30 years, a payment of 1,650 a month repays a loan of about 261,048. With a 20% down payment that supports a price of about 326,310. With 10% down it supports about 290,053, and the smaller down payment usually adds mortgage insurance, which belongs in the housing payment (see <a href=\"#what-is-pmi\">what is PMI</a>). At 7.5% the same payment repays only about 235,979, which is 25,069 less. The <a href=\"#mortgage-rate-1-percent-cost\">cost of a 1 point higher rate</a> shows the same effect on a larger loan.</p><h3>Canada</h3><p><b>Canada example: the same income</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Step</th><th scope=\"col\">Monthly amount</th></tr></thead><tbody><tr><th scope=\"row\">Housing limit at 39% of gross income</th><td data-l=\"Monthly amount\">2,925</td></tr><tr><th scope=\"row\">Total debt limit at 44%</th><td data-l=\"Monthly amount\">3,300</td></tr><tr><th scope=\"row\">Assumed heating and property tax</th><td data-l=\"Monthly amount\">500</td></tr><tr><th scope=\"row\">Mortgage payment allowed by the housing ratio</th><td data-l=\"Monthly amount\">2,425</td></tr><tr><th scope=\"row\">Mortgage payment allowed by the total debt ratio, after 500 of other debts</th><td data-l=\"Monthly amount\">2,300</td></tr><tr><th scope=\"row\">Lower of the two</th><td data-l=\"Monthly amount\">2,300</td></tr></tbody></table></div><p>Over 25 years at 6.5%, a payment of 2,300 a month repays about 340,636. The stress test asks you to show you could pay at 8.5%, which is 2 points above the contract rate. A payment of 2,300 repays only about 285,634 at 8.5%, so the stress test, not the 6.5% rate, usually sets the borrowing limit. These figures use monthly compounding. FCAC's sample mortgage agreement shows a fixed rate compounded twice a year and charged monthly, so a lender's payment can differ slightly.</p><h3>United Kingdom</h3><p>Four and a half times 90,000 is 405,000, the typical ceiling. Over 25 years at 6.5%, a loan of that size costs about 2,735 a month, which is about 36% of gross monthly income. Many buyers are offered less, and a joint application, other debts or dependants lower the figure further. The <a href=\"#uk-house-deposit\">UK house deposit guide</a> covers the other side of the sum.</p><h2>Why the maximum is not the target</h2><p>The CFPB's home loan toolkit warns that a lender approving a payment does not mean the payment fits your budget. The ratios count debts and housing costs. They leave out repairs, utilities, commuting, childcare and the savings you still want to make. A practical test is to subtract your other monthly spending from your take-home pay (use the <a href=\"#takehome\">take-home pay calculator</a>) and see whether the housing payment still leaves room.</p><p>Lowering other debt payments lifts the limit faster than it seems. Paying off a car loan of 300 a month cuts a ratio on a 7,500 income by 4 percentage points. The <a href=\"#afford\">affordability calculator</a> and the <a href=\"#dti\">debt-to-income calculator</a> let you test your own figures.</p><h3>What this leaves out</h3><p>The 28/36 rule is a guideline, and lenders add checks on credit history, savings, job history and the property itself. The examples leave out closing costs, repairs and any homeowner association fees. Property tax and insurance vary widely by place, so the 450 and the 500 are assumptions you should replace with your own. UK limits differ by lender and for joint applications.</p><h3>How I checked the numbers</h3><p>The DTI definition and the 33% example come from the CFPB page on debt-to-income ratios. The removal of the 43% limit comes from the CFPB's General QM final rule of December 2020. The 39% and 44% guidelines and the stress test rule come from the FCAC Mortgage Qualifier tool page. The four and a half times income figure comes from MoneyHelper, and the 15% limit from the Bank of England's Financial Policy Committee record of September 2026. Loan sizes use the standard monthly payment formula that the <a href=\"#mortgage\">mortgage calculator</a> uses.</p><p>This guide is general information to help you understand and compare your options. For your own situation, a qualified adviser can review the details.</p><h2>Common questions</h2><h3>Does the 28/36 rule still apply?</h3><p>It is a rule of thumb that many lenders and advisers use as a starting point. No US regulator sets it, and each lender decides its own limits.</p><h3>What debt-to-income ratio do I need for a mortgage?</h3><p>It depends on the loan product and the lender. The CFPB says limits differ between them. In Canada the guidelines are 39% for housing and 44% for all debts, and in the UK lenders use income multiples and a check of your spending.</p><h3>What if my ratio is above the guideline?</h3><p>FCAC says you may still qualify when ratios run slightly higher. Paying down debts before you apply is the quickest way to move the ratio, and a larger down payment shrinks the loan.</p><h3>How much does the interest rate change what I can borrow?</h3><p>In the US example, a rate of 6.5% supports a loan of about 261,048 and a rate of 7.5% supports about 235,979 on the same 1,650 payment.</p>",
+ "c": 0,
+ "tools": [
+  "afford",
+  "mortgage"
+ ],
+ "src": [
+  "CFPB",
+  "FCAC",
+  "MH"
+ ],
+ "dt": [
+  "Home affordability",
+  "house",
+  "steps"
+ ],
+ "seo": [
+  "How Much House Can You Afford? US, UK and Canada Rules",
+  "How much house can you afford? See how lenders in the US, UK and Canada measure debt ratios and income multiples, with one worked example for each.",
+  "how much house can i afford; 28/36 rule; debt to income ratio mortgage; gds tds ratio; mortgage income multiple; how much mortgage can i get"
+ ],
+ "ig": {
+  "title": "How much house can you afford",
+  "sub": "Example: household income of 90,000 a year",
+  "file": "how-much-house-can-you-afford",
+  "secs": [
+   {
+    "t": "bars",
+    "head": "Loan a 1,650 payment repays over 30 years",
+    "bw": 300,
+    "items": [
+     [
+      "At 6.5%",
+      261048,
+      "BL",
+      "261,048"
+     ],
+     [
+      "At 7.5%",
+      235979,
+      "AM",
+      "235,979"
+     ]
+    ]
+   },
+   {
+    "t": "stats",
+    "head": "Monthly limit on 90,000 a year",
+    "items": [
+     [
+      "2,100",
+      [
+       "US housing",
+       "28% of income"
+      ],
+      "BL"
+     ],
+     [
+      "2,300",
+      [
+       "Canada mortgage",
+       "after 500 debts"
+      ],
+      "AM"
+     ],
+     [
+      "2,735",
+      [
+       "UK at 4.5x income",
+       "25 years at 6.5%"
+      ],
+      "LI"
+     ]
+    ]
+   }
+  ],
+  "strip": [
+   "Start from the monthly payment,",
+   "then check it against your own budget."
+  ],
+  "cap": "Example: 90,000 income, 500 a month of other debts, 6.5% rate. Lenders set their own limits."
+ },
+ "og": {
+  "kicker": "Mortgages and property",
+  "title": "How much house can you afford",
+  "sub": "Debt ratios and income multiples in the US, UK and Canada.",
+  "num": "28/36",
+  "line": "and the other limits",
+  "fs": 96
+ },
+ "il_seq": 8,
+ "verified_numbers": {
+  "2,200": "Calculated with the standard monthly payment formula and the assumptions stated in the article (Python check).",
+  "2,735": "Calculated with the standard monthly payment formula and the assumptions stated in the article (Python check).",
+  "2,925": "Calculated with the standard monthly payment formula and the assumptions stated in the article (Python check).",
+  "235,979": "Calculated with the standard monthly payment formula and the assumptions stated in the article (Python check).",
+  "25,069": "Calculated with the standard monthly payment formula and the assumptions stated in the article (Python check).",
+  "261,048": "Calculated with the standard monthly payment formula and the assumptions stated in the article (Python check).",
+  "285,634": "Calculated with the standard monthly payment formula and the assumptions stated in the article (Python check).",
+  "290,053": "Calculated with the standard monthly payment formula and the assumptions stated in the article (Python check).",
+  "3,300": "Calculated with the standard monthly payment formula and the assumptions stated in the article (Python check).",
+  "326,310": "Calculated with the standard monthly payment formula and the assumptions stated in the article (Python check).",
+  "340,636": "Calculated with the standard monthly payment formula and the assumptions stated in the article (Python check).",
+  "405,000": "Calculated with the standard monthly payment formula and the assumptions stated in the article (Python check)."
+ }
+}
