@@ -5,7 +5,7 @@ Month 1 (29 Dec 2026 to 27 Jan 2027) covered 30 guides and calculators. Week 1 o
 1. Guides that have no carousel yet (17): build-credit-from-scratch, cmhc-mortgage-insurance, credit-utilization, do-i-need-life-insurance, emergency-fund, how-to-calculate-rental-yield, how-to-read-your-electricity-bill, improve-credit-score, income-tax-brackets-explained, mortgage-stress-test-canada, pay-off-debt-or-invest, roth-vs-traditional-ira, same-mortgage-three-countries, solar-panels-pros-and-cons, tfsa-vs-rrsp, what-does-home-insurance-cover, what-is-pmi.
 2. Then the calculators, with the calculator as the link and a worked example from its page: mortgage, take-home pay, savings, retirement, compound interest, credit card payoff, student loan, rent vs buy, and so on.
 3. Then a second pass over the older guides with a new angle (a different table or example from the same page).
-4. Any guide added to the site after 29 Dec 2026 goes first in the next week.
+4. Any guide in articles/STATE.json "published" that is not in social-queue/STATE.json "articles_covered" goes first in the next week (carousel plus a single and two pins), then add its id to articles_covered.
 
 Each day has 5 items: single at 13:00 UTC, carousel at 16:00 UTC, single at 19:00 UTC, pins at 15:00 and 23:00 UTC. Use the file weeks/2027-01-28.json as the model: same keys, same item types.
 

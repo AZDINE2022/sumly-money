@@ -6,6 +6,17 @@
   "meta_note": "27 Jan (p59, c30, p60) is done by the daily routine on 30 Dec. If it is not scheduled yet, do it first.",
   "x_scheduled_through": "2027-01-27",
   "pins_scheduled_through": "2027-01-28",
-  "weeks": ["weeks/2027-01-28.json"],
-  "last_run": null
+  "weeks": [
+    "weeks/2027-01-28.json"
+  ],
+  "last_run": null,
+  "articles_covered": [
+    "money-checklist-2027",
+    "money-moves-by-age",
+    "which-account-first",
+    "money-basics-explained",
+    "monthly-money-routine",
+    "money-tips-for-retirees",
+    "money-tips-for-19-year-olds"
+  ]
 }
