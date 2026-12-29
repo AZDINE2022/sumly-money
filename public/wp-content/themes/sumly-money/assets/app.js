@@ -3752,7 +3752,6 @@ ul.qst>li>p+p{margin-top:8px;color:var(--mut)}
 ul.qst>li b{color:var(--ink)}
 html[data-theme=light] ul.qst>li:nth-child(1){--qc:#1E9E7A}html[data-theme=light] ul.qst>li:nth-child(2){--qc:#D9563C}html[data-theme=light] ul.qst>li:nth-child(3){--qc:#2F6FD6}html[data-theme=light] ul.qst>li:nth-child(4){--qc:#C77A12}
 @container (min-width:700px){ul.qst{grid-template-columns:repeat(2,minmax(0,1fr))}}
-#bl .bg.cut .pimg{display:none}
 `;
  document.head.appendChild(st);
  const app=document.getElementById("app");if(!app)return;
