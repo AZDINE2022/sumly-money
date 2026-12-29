@@ -1,5 +1,16 @@
 {
-  "published": ["money-checklist-2027","money-moves-by-age","which-account-first","money-basics-explained","monthly-money-routine","money-tips-for-retirees","money-tips-for-19-year-olds"],
-  "topics_done": [],
+  "published": [
+    "money-checklist-2027",
+    "money-moves-by-age",
+    "which-account-first",
+    "money-basics-explained",
+    "monthly-money-routine",
+    "money-tips-for-retirees",
+    "money-tips-for-19-year-olds",
+    "how-much-house-can-you-afford"
+  ],
+  "topics_done": [
+    "how-much-house-can-you-afford"
+  ],
   "last_run": null
 }
