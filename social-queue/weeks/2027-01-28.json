@@ -1,0 +1,952 @@
+{
+ "start": "2027-01-28",
+ "pin_base": 61,
+ "days": [
+  {
+   "date": "2027-01-28",
+   "items": [
+    {
+     "type": "single",
+     "time": "13:00",
+     "slug": "guides/money-checklist-2027",
+     "kind": "Guide",
+     "title": "Paying 5% on 40,000 gets you 1,200 from your employer",
+     "panel": {
+      "caption": "UK example, a year of pension contributions",
+      "stats": [
+       [
+        "2,000",
+        "you pay in at 5% of a 40,000 salary",
+        "BL"
+       ],
+       [
+        "1,200",
+        "your employer adds at 3%",
+        "LI"
+       ]
+      ]
+     },
+     "note": "Check your own plan before you change anything.",
+     "cap": "If your employer adds 3% when you pay 5%, a 40,000 salary means 2,000 from you and 1,200 from your employer.\n\nThat 1,200 is part of your pay, and you only get it if you pay in. It is step 3 of the money checklist for 2027, after the budget and the starter fund and before debt and investing.\n\nIn the US, a 50% match on the first 6% of a 60,000 salary turns a 3,600 contribution into 1,800 more from the employer. In Canada, take any RRSP match first as well. Matches differ, so check your own plan before you change anything.",
+     "x1": "If your employer adds 3% when you pay 5%, a 40,000 salary means 2,000 from you and 1,200 from your employer.",
+     "x2": "That 1,200 only arrives if you pay in. It is step 3 of our money checklist for 2027.",
+     "tags": [
+      "#employermatch",
+      "#pension",
+      "#personalfinance",
+      "#moneytips",
+      "#savings"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "carousel",
+     "time": "16:00",
+     "slug": "guides/money-checklist-2027",
+     "kind": "Guide",
+     "country": "US, UK, Canada",
+     "title": "A money checklist for 2027: ten steps in order",
+     "sub": "Budget to goals, with the 2027 limits",
+     "S": [
+      [
+       "The order matters more than the length of the list. Free money from an employer comes before investing.",
+       "10 steps",
+       "Budget, starter fund, employer match, costly debt, emergency fund, accounts, investing, cover, credit, a goal."
+      ],
+      [
+       "Step 5. Grow the emergency fund. On essentials of 3,000 a month, three months is 9,000. With children or a single income, aim closer to six months:",
+       "18,000",
+       "Self-employed people should aim for six months or more."
+      ],
+      [
+       "Step 7. Invest a fixed amount every month. Saving 300 a month at an assumed 6% a year gives about",
+       "597,447",
+       "from a start at 25, against 301,355 from a start at 35."
+      ]
+     ],
+     "cap": "A money checklist for 2027 in ten steps, in order: write down your budget, build a starter fund, take the employer match, clear costly debt, grow the emergency fund, use your tax-free and tax-deferred accounts, invest a fixed amount every month, check cover for people who depend on you, look at your credit, and set one written goal with a date.\n\nThe order matters more than the length of the list. Free money from an employer comes before investing, and a card charging 22% comes before a savings target. Each step makes the next one cheaper.\n\nThe 2027 limits for the US, UK and Canada are in step 6, and every figure comes from another guide on the site.",
+     "x1": "Ten money steps for 2027, in order.\n\nBudget, starter fund, employer match, costly debt, emergency fund, tax-free accounts, investing, cover, credit, one written goal.",
+     "x2": "The order matters more than the length of the list. A card charging 22% comes before a savings target.",
+     "tags": [
+      "#moneychecklist",
+      "#2027goals",
+      "#personalfinance",
+      "#budgeting",
+      "#financialplanning"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "single",
+     "time": "19:00",
+     "slug": "guides/money-checklist-2027",
+     "kind": "Guide",
+     "title": "On essentials of 3,000 a month, a three-month fund is 9,000",
+     "panel": {
+      "caption": "Time to reach a 9,000 emergency fund",
+      "bars": [
+       [
+        "Saving 400 a month",
+        23,
+        "23 months",
+        "LI"
+       ],
+       [
+        "Saving 250 a month",
+        36,
+        "36 months",
+        "BL"
+       ]
+      ]
+     },
+     "note": "Keep it in an easy-access account, apart from everyday money.",
+     "cap": "A three-month emergency fund on essentials of 3,000 a month is 9,000. Saving 400 a month reaches it in about 23 months, and saving 250 a month takes 36 months.\n\nThe fund is there so that a repair or a gap between jobs does not go on a credit card. Keep it in an easy-access account, apart from your everyday money. Three months suits a stable job with no dependants. With children or a single income, aim closer to six months, and self-employed people should aim for six months or more.\n\nAfter you use some of it, refill it before you start anything new.",
+     "x1": "On essentials of 3,000 a month, a three-month emergency fund is 9,000.\n\nSaving 400 a month gets there in about 23 months. Saving 250 a month takes 36.",
+     "x2": "Three months suits a stable job with no dependants. With children or one income, aim closer to six.",
+     "tags": [
+      "#emergencyfund",
+      "#savings",
+      "#personalfinance",
+      "#moneytips",
+      "#budgeting"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    }
+   ],
+   "pins": [
+    {
+     "slug": "guides/money-checklist-2027",
+     "kind": "Guide",
+     "title": "A Money Checklist for 2027: Ten Steps in Order",
+     "line": "Budget, starter fund, employer match, debt and more",
+     "board": "Budgeting and Saving",
+     "desc": "Ten money steps for 2027 in the order that makes each one cheaper: budget, starter fund, employer match, costly debt, emergency fund, tax-free accounts, regular investing, cover, credit and one written goal. Free guide for readers in the US, UK and Canada.",
+     "time": "15:00"
+    },
+    {
+     "slug": "guides/which-account-first",
+     "kind": "Guide",
+     "title": "2027 Contribution Limits: 401(k), IRA, ISA, TFSA and RRSP",
+     "line": "The limits side by side for the US, UK and Canada",
+     "board": "Investing and Retirement",
+     "desc": "The 2027 limits for the US 401(k) and IRA, the UK ISA, Lifetime ISA and pension, and the Canada TFSA and RRSP in one table, with the usual order to fill them. Free guide for readers in the US, UK and Canada.",
+     "time": "23:00"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-29",
+   "items": [
+    {
+     "type": "single",
+     "time": "13:00",
+     "slug": "guides/tfsa-vs-rrsp",
+     "kind": "Guide",
+     "title": "At a 30% tax rate, a 5,000 RRSP contribution costs about 3,500",
+     "panel": {
+      "caption": "Canada, 5,000 into an RRSP",
+      "stats": [
+       [
+        "3,500",
+        "what the contribution costs after the tax saving",
+        "LI"
+       ],
+       [
+        "1,500",
+        "tax saved at a 30% marginal rate",
+        "BL"
+       ]
+      ]
+     },
+     "note": "The same 3,500 in a TFSA gets no deduction.",
+     "cap": "At a 30% marginal tax rate, a 5,000 RRSP contribution saves about 1,500, so it costs about 3,500. The same 3,500 in a TFSA gives no deduction.\n\nIf your tax rate is also 30% when you withdraw, the two come out the same. If your rate in retirement is lower, the RRSP comes out ahead, and if it is higher, the TFSA does. RRSP withdrawals count as income and can affect income-tested benefits, while TFSA withdrawals do not. TFSA room returns the year after a withdrawal, and RRSP room does not.\n\nThe usual order in Canada is any employer RRSP match first, then a choice by tax rate.",
+     "x1": "A 5,000 RRSP contribution at a 30% marginal tax rate saves about 1,500. It costs about 3,500.\n\nThe same 3,500 in a TFSA gets no deduction.",
+     "x2": "At a 30% rate in retirement too, the two come out the same. Lower favours the RRSP, higher favours the TFSA.",
+     "tags": [
+      "#rrsp",
+      "#tfsa",
+      "#canadianfinance",
+      "#personalfinance",
+      "#taxes"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "carousel",
+     "time": "16:00",
+     "slug": "guides/which-account-first",
+     "kind": "Guide",
+     "country": "US, UK, Canada",
+     "title": "Which account first? US, UK and Canada side by side",
+     "sub": "The usual order and the 2027 limits",
+     "S": [
+      [
+       "The first account is the one with employer money. After that, the choice depends on your tax rate, when you need the money and fees.",
+       "3 countries",
+       "The same order with different accounts: the US 401(k), the UK workplace pension and a Canada RRSP match."
+      ],
+      [
+       "The 2027 limit for a US 401(k) is",
+       "25,500",
+       "plus 8,500 from age 50. A US IRA allows 7,500, plus 1,100 from age 50."
+      ],
+      [
+       "UK 2026/27 and Canada 2027. The UK ISA allows 20,000 a year across all types. The Canada TFSA allows",
+       "7,500",
+       "The RRSP allows 35,390, or 18% of last year’s earned income if lower."
+      ]
+     ],
+     "cap": "The first account to fill is the one with employer money: the 401(k) match in the US, the workplace pension in the UK and an RRSP match in Canada. After that, the choice depends on your tax rate now, when you need the money and your fees.\n\n2027 limits (UK: 2026/27): US 401(k) 25,500 plus 8,500 from age 50, US IRA 7,500 plus 1,100 from age 50, UK ISA 20,000 a year across all types, Canada TFSA 7,500 and RRSP 35,390 or 18% of last year’s earned income if lower.\n\nMoney you may need soon goes in a flexible account, and an emergency fund comes first.",
+     "x1": "Which account should you fill first?\n\nThe one with employer money. After that it depends on your tax rate, when you need the money and your fees.",
+     "x2": "US, UK and Canada side by side, with the 2027 limits.",
+     "tags": [
+      "#401k",
+      "#isa",
+      "#tfsa",
+      "#rrsp",
+      "#personalfinance"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "single",
+     "time": "19:00",
+     "slug": "guides/which-account-first",
+     "kind": "Guide",
+     "title": "A one point fee costs about 18,000 over 20 years",
+     "panel": {
+      "caption": "5,000 to start and 300 a month for 20 years",
+      "bars": [
+       [
+        "6% before fees",
+        155,
+        "About 155,000",
+        "BL"
+       ],
+       [
+        "5% after a 1 point fee",
+        137,
+        "About 137,000",
+        "LI"
+       ]
+      ]
+     },
+     "note": "A gap of about 18,000. Compare fees before you choose.",
+     "cap": "In an example of 5,000 to start and 300 a month over 20 years, a 6% return before fees grows to about 155,000. A 5% return after a one percentage point fee grows to about 137,000. The gap is about 18,000.\n\nFees take a share of growth every year, so compare them before you choose between a workplace plan and an account of your own. In the US the usual order is the 401(k) match first, then an IRA if the plan fees are high, then back to the 401(k) up to the limit.\n\nThe 2027 limits for the US, UK and Canada are in the guide.",
+     "x1": "5,000 to start and 300 a month for 20 years.\n\n6% before fees grows to about 155,000. 5% after a one point fee grows to about 137,000.",
+     "x2": "A gap of about 18,000. Compare fees before you choose between a workplace plan and an account of your own.",
+     "tags": [
+      "#investing",
+      "#401k",
+      "#fees",
+      "#personalfinance",
+      "#retirementsavings"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    }
+   ],
+   "pins": [
+    {
+     "slug": "guides/which-account-first",
+     "kind": "Guide",
+     "title": "Which Account to Fill First: US, UK and Canada",
+     "line": "401(k), ISA, TFSA and RRSP in the usual order",
+     "board": "Investing and Retirement",
+     "desc": "The usual order for filling a 401(k), IRA, ISA, pension, TFSA and RRSP, with the tax treatment of each account and the same-everywhere rules. Free guide for readers in the US, UK and Canada.",
+     "time": "15:00"
+    },
+    {
+     "slug": "guides/money-checklist-2027",
+     "kind": "Guide",
+     "title": "How Big Should an Emergency Fund Be? Three Months or Six",
+     "line": "On 3,000 a month of essentials, 9,000 to 18,000",
+     "board": "Budgeting and Saving",
+     "desc": "Three months of essentials suits a stable job with no dependants, and six months or more suits children, one income or self-employment. See the numbers on 3,000 a month and how long it takes to save them. Free guide for readers in the US, UK and Canada.",
+     "time": "23:00"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "items": [
+    {
+     "type": "single",
+     "time": "13:00",
+     "slug": "net-worth-calculator",
+     "kind": "Calculator",
+     "title": "233,000 of assets and 150,000 of debts is a net worth of 83,000",
+     "panel": {
+      "caption": "Net worth is what you own minus what you owe",
+      "stats": [
+       [
+        "233,000",
+        "assets: 8,000 cash, 25,000 invested, a 200,000 home",
+        "LI"
+       ],
+       [
+        "83,000",
+        "net worth after 150,000 of debts",
+        "BL"
+       ]
+      ]
+     },
+     "note": "The direction matters more than the number.",
+     "cap": "With 8,000 in cash, 25,000 invested and a home worth 200,000, you have 233,000 in assets. If you owe 150,000, your net worth is 83,000.\n\nIf the home gains 10,000 in value, net worth rises to 93,000 without you doing anything. A negative number is normal early on, because student loans or a new mortgage can outweigh savings. The direction matters more than the number, and checking once or twice a year is enough.",
+     "x1": "Assets of 233,000 and debts of 150,000 give a net worth of 83,000.\n\nIf the home gains 10,000, it is 93,000 without you doing anything.",
+     "x2": "The direction matters more than the number. Checking once or twice a year is enough.",
+     "tags": [
+      "#networth",
+      "#personalfinance",
+      "#moneybasics",
+      "#financialfreedom",
+      "#budgeting"
+     ],
+     "cta": "The free calculator is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "carousel",
+     "time": "16:00",
+     "slug": "guides/money-basics-explained",
+     "kind": "Guide",
+     "country": "US, UK, Canada",
+     "title": "Personal finance basics: ten ideas to know, with examples",
+     "sub": "One worked number for each idea",
+     "S": [
+      [
+       "Ten ideas cover most everyday money decisions. Each one has a worked example.",
+       "10 ideas",
+       "Net worth, budget, emergency fund, APR, compound interest, inflation, tax brackets, debt-to-income, utilization, deductible."
+      ],
+      [
+       "Interest rate against APR. Loan A has the lower rate, 7.5%, and a 4% fee. On 10,000 over five years its total cost is about",
+       "12,420",
+       "Loan B at 8.5% with no fee costs about 12,310."
+      ],
+      [
+       "Tax brackets. A 55,000 salary taxed at 10%, 20% and 30% in three slices pays 11,500 in tax. The effective rate is about",
+       "20.9%",
+       "A 1,000 raise is taxed at 30%, so you keep 700."
+      ]
+     ],
+     "cap": "Ten ideas cover most everyday money decisions: net worth, a budget, an emergency fund, the difference between a rate and an APR, compound interest, inflation, tax brackets, debt-to-income, credit utilization and the deductible on insurance. Each has a worked example with one number.\n\nLoan A at 7.5% with a 4% fee has an APR of about 9.2% and a total cost of about 12,420 on 10,000 over five years. Loan B at 8.5% with no fee costs about 12,310. A 55,000 salary taxed at 10%, 20% and 30% in three slices pays 11,500, an effective rate of about 20.9%.\n\nEvery figure comes from another guide or calculator on the site.",
+     "x1": "Ten ideas cover most everyday money decisions.\n\nA loan with a lower rate can cost more: 7.5% with a 4% fee costs about 12,420 on 10,000, against 12,310 at 8.5% with no fee.",
+     "x2": "Net worth, budget, emergency fund, APR, compound interest, inflation, tax brackets, debt-to-income, utilization, deductible.",
+     "tags": [
+      "#moneybasics",
+      "#personalfinance",
+      "#apr",
+      "#financialliteracy",
+      "#taxbrackets"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "single",
+     "time": "19:00",
+     "slug": "guides/inflation-vs-savings-rate",
+     "kind": "Guide",
+     "title": "At 3% inflation, 10,000 in cash buys what 7,441 buys today",
+     "panel": {
+      "caption": "What 10,000 buys after 10 years, in today’s money",
+      "bars": [
+       [
+        "Interest 0%",
+        7441,
+        "7,441",
+        "BL"
+       ],
+       [
+        "Interest 2%",
+        9070,
+        "9,070",
+        "BL"
+       ],
+       [
+        "Interest 4%",
+        11014,
+        "11,014",
+        "LI"
+       ],
+       [
+        "Interest 5%",
+        12121,
+        "12,121",
+        "LI"
+       ]
+      ]
+     },
+     "note": "To keep ahead, the rate has to beat inflation.",
+     "cap": "At 3% inflation, 10,000 in cash that earns nothing buys what 7,441 buys today after 10 years. At 2% interest it buys what 9,070 buys today, at 4% what 11,014 buys, and at 5% what 12,121 buys.\n\nTo keep ahead of inflation, the interest rate has to be higher than inflation. Compare your savings rate with the inflation rate once a year.",
+     "x1": "At 3% inflation, 10,000 in cash that earns nothing buys what 7,441 buys today after 10 years.\n\nAt 2% interest it buys 9,070. At 4%, 11,014. At 5%, 12,121.",
+     "x2": "To keep ahead, the interest rate has to be higher than inflation.",
+     "tags": [
+      "#inflation",
+      "#savings",
+      "#personalfinance",
+      "#interestrates",
+      "#moneytips"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    }
+   ],
+   "pins": [
+    {
+     "slug": "guides/money-basics-explained",
+     "kind": "Guide",
+     "title": "Personal Finance Basics: Ten Ideas to Know, with Examples",
+     "line": "Net worth, APR, compound interest and more",
+     "board": "Budgeting and Saving",
+     "desc": "Ten money ideas with one worked number each: net worth, a budget, an emergency fund, interest rate against APR, compound interest, inflation, tax brackets, debt-to-income, credit utilization and the insurance deductible. Free guide for readers in the US, UK and Canada.",
+     "time": "15:00"
+    },
+    {
+     "slug": "guides/money-basics-explained",
+     "kind": "Guide",
+     "title": "Interest Rate vs APR: Why the Lower Rate Can Cost More",
+     "line": "7.5% with a 4% fee against 8.5% with none",
+     "board": "Debt and Loans",
+     "desc": "A 7.5% loan with a 4% fee has an APR of about 9.2% and costs about 12,420 on 10,000 over five years, while an 8.5% loan with no fee costs about 12,310. See why APR is the better number for comparing loans. Free guide for readers in the US, UK and Canada.",
+     "time": "23:00"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-31",
+   "items": [
+    {
+     "type": "single",
+     "time": "13:00",
+     "slug": "guides/monthly-money-routine",
+     "kind": "Guide",
+     "title": "A 3,050 month on a 3,000 income: trim wants by 50",
+     "panel": {
+      "caption": "Plan: needs 1,500, wants 900, savings 600",
+      "bars": [
+       [
+        "Needs spent",
+        1450,
+        "1,450",
+        "LI"
+       ],
+       [
+        "Wants spent",
+        1000,
+        "1,000",
+        "BL"
+       ]
+      ]
+     },
+     "note": "Trim wants or raise income. Do not cut savings.",
+     "cap": "On take-home pay of 3,000 a month, the 50/30/20 plan is 1,500 for needs, 900 for wants and 600 for savings. If rent, bills, food, insurance and minimum debt payments come to 1,450, you are inside the 1,500 needs limit. If you spend 1,000 on wants, you are 100 over the 900 target, and total spending of 3,050 is 50 more than your pay.\n\nTrimming wants by 50 balances the month without touching savings. Fix the plan by trimming wants or raising income, not by cutting savings.\n\nThe comparison takes a few minutes once a month.",
+     "x1": "Take-home pay is 3,000. Needs cost 1,450, wants cost 1,000 and savings are 600.\n\nThat is 3,050 spent, 50 more than you earn.",
+     "x2": "Trim wants by 50 and the month balances without touching savings.",
+     "tags": [
+      "#budgeting",
+      "#budgetingtips",
+      "#personalfinance",
+      "#moneyroutine",
+      "#savings"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "carousel",
+     "time": "16:00",
+     "slug": "guides/monthly-money-routine",
+     "kind": "Guide",
+     "country": "US, UK, Canada",
+     "title": "How to manage your money: a monthly routine in six steps",
+     "sub": "Set it up once, then a few minutes a month",
+     "S": [
+      [
+       "Six steps, a few minutes a month. Do the savings transfer first and the rest gets simpler.",
+       "6 steps",
+       "Split pay, move savings, pay needs, extra into costly debt, compare spending, review twice a year."
+      ],
+      [
+       "Step 1. Split take-home pay. On 3,000 a month the 50/30/20 rule gives 1,500 for needs, 900 for wants and",
+       "600",
+       "for savings and extra debt payments."
+      ],
+      [
+       "Step 2. Move savings on payday. On essentials of 3,000 a month, saving 400 reaches a three-month fund of 9,000 in about",
+       "23 months",
+       "Saving 250 a month takes 36 months."
+      ]
+     ],
+     "cap": "A monthly money routine has six steps: split your take-home pay, move savings on payday, pay needs and minimum debt payments, put extra into costly debt, compare spending with the plan, and look at the bigger picture once or twice a year.\n\nOn 3,000 a month, the 50/30/20 rule gives 1,500 for needs, 900 for wants and 600 for savings and extra debt payments. Doing the savings transfer first makes the rest simpler. Saving 400 a month reaches a three-month fund of 9,000 in about 23 months.\n\nSet it up once, and each month takes a few minutes.",
+     "x1": "A monthly money routine in six steps.\n\nSplit pay, move savings on payday, pay needs, extra into costly debt, compare spending with the plan, review twice a year.",
+     "x2": "Do the savings transfer first and the rest gets simpler.",
+     "tags": [
+      "#moneyroutine",
+      "#budgeting",
+      "#personalfinance",
+      "#savingshabits",
+      "#moneytips"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "single",
+     "time": "19:00",
+     "slug": "credit-card-payoff-calculator",
+     "kind": "Calculator",
+     "title": "A 3,000 card balance at 22% APR: 4,433 in interest or 1,873",
+     "panel": {
+      "caption": "Interest paid on the same 3,000 balance",
+      "bars": [
+       [
+        "Shrinking minimum, 15 years",
+        4433,
+        "4,433",
+        "BL"
+       ],
+       [
+        "Fixed 85 a month, 4 years 10 months",
+        1873,
+        "1,873",
+        "LI"
+       ]
+      ]
+     },
+     "note": "Paying a fixed amount is the point.",
+     "cap": "A 3,000 card balance at 22% APR costs 4,433 in interest if you pay a minimum that shrinks with the balance, and it takes 15 years. A fixed 85 a month clears the same balance in 4 years 10 months, with 1,873 in interest.\n\nPaying a fixed amount is the point. Enter your own balance, rate and payment to see your dates.",
+     "x1": "A 3,000 card balance at 22% APR costs 4,433 in interest with a minimum payment that shrinks, and takes 15 years.\n\nA fixed 85 a month takes 4 years 10 months and costs 1,873.",
+     "x2": "Paying a fixed amount is the point. Enter your own balance and rate to see your dates.",
+     "tags": [
+      "#creditcarddebt",
+      "#debtfree",
+      "#personalfinance",
+      "#apr",
+      "#moneytips"
+     ],
+     "cta": "The free calculator is on the Sumly Money site. The link is in our bio."
+    }
+   ],
+   "pins": [
+    {
+     "slug": "guides/monthly-money-routine",
+     "kind": "Guide",
+     "title": "How to Manage Your Money: A Monthly Routine in Six Steps",
+     "line": "Split pay, move savings, pay needs, review",
+     "board": "Budgeting and Saving",
+     "desc": "One monthly routine in six steps: split take-home pay, move savings on payday, pay needs and minimum debt payments, put extra into costly debt, compare spending with the plan and review twice a year. Free guide for readers in the US, UK and Canada.",
+     "time": "15:00"
+    },
+    {
+     "slug": "guides/monthly-money-routine",
+     "kind": "Guide",
+     "title": "How to Split 3,000 a Month: The 50/30/20 Rule Worked Out",
+     "line": "1,500 for needs, 900 for wants, 600 for savings",
+     "board": "Budgeting and Saving",
+     "desc": "See what a first month looks like when 3,000 of take-home pay is split 50/30/20, what goes in each bucket and what to do when spending runs 50 over. Free guide for readers in the US, UK and Canada.",
+     "time": "23:00"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-01",
+   "items": [
+    {
+     "type": "single",
+     "time": "13:00",
+     "slug": "retirement-calculator",
+     "kind": "Calculator",
+     "title": "Savings of about 803,000 suggest roughly 2,700 a month",
+     "panel": {
+      "caption": "What a savings pot turns into",
+      "stats": [
+       [
+        "803,000",
+        "savings in the Retirement Calculator example",
+        "LI"
+       ],
+       [
+        "2,700",
+        "a month before tax under the 4% guideline",
+        "BL"
+       ]
+      ]
+     },
+     "note": "The 4% guideline is a rough starting point, not a promise.",
+     "cap": "In the Retirement Calculator example, savings of about 803,000 suggest an income of roughly 2,700 a month before tax under the 4% guideline.\n\nThe guideline says that withdrawing about 4% of your savings in the first year, then adjusting for inflation, has historically lasted around 30 years. It is a rough starting point, not a promise.\n\nStart with the monthly number you need. List your likely spending, subtract guaranteed income such as US Social Security, the UK State Pension, or the Canada Pension Plan and Old Age Security, and the remainder is what your savings must provide.",
+     "x1": "Savings of about 803,000 suggest an income of roughly 2,700 a month before tax under the 4% guideline.\n\nIt is a rough starting point, not a promise.",
+     "x2": "The guideline: withdraw about 4% in the first year, then adjust for inflation. Historically that lasted around 30 years.",
+     "tags": [
+      "#retirement",
+      "#retirementplanning",
+      "#personalfinance",
+      "#4percentrule",
+      "#retirees"
+     ],
+     "cta": "The free calculator is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "carousel",
+     "time": "16:00",
+     "slug": "guides/money-tips-for-retirees",
+     "kind": "Guide",
+     "country": "US, UK, Canada",
+     "title": "Financial tips for retirees: income, withdrawals, tax and inflation",
+     "sub": "Four decisions, each with a number",
+     "S": [
+      [
+       "Retirement money comes down to four decisions. The monthly income you need, which account to draw from, rising prices and the first years.",
+       "4 decisions",
+       "Each one has a number in the guide."
+      ],
+      [
+       "Prices keep rising after you stop working. Something that costs 1,000 today costs about",
+       "1,806",
+       "after 20 years at 3% inflation."
+      ],
+      [
+       "If you need 2,700 a month in today’s money, with 3% inflation you would need about",
+       "6,550 a month",
+       "in thirty years to buy the same things."
+      ]
+     ],
+     "cap": "Retirement money comes down to four decisions: the monthly income you need, which account to draw from, how to keep up with rising prices, and how to protect the first years from a market fall.\n\nIf you need 2,700 a month in today's money, then with 3% inflation you would need about 6,550 a month in thirty years to buy the same things. Over 20 years, something that costs 1,000 today costs about 1,806.\n\nA bad market in the first years can hurt more than the same fall later, because you are selling while prices are low. Some people keep a cash buffer for a year or two of spending.",
+     "x1": "Retirement money comes down to four decisions: the monthly income you need, which account to draw from, rising prices, and the first years.",
+     "x2": "At 3% inflation, 2,700 a month today needs about 6,550 a month in thirty years.",
+     "tags": [
+      "#retirement",
+      "#retirees",
+      "#inflation",
+      "#personalfinance",
+      "#retirementincome"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "single",
+     "time": "19:00",
+     "slug": "guides/money-tips-for-retirees",
+     "kind": "Guide",
+     "title": "The UK minimum pension age rises from 55 to 57 on April 6, 2028",
+     "panel": {
+      "caption": "UK pensions",
+      "stats": [
+       [
+        "55",
+        "UK minimum pension age today",
+        "LI"
+       ],
+       [
+        "57",
+        "from April 6, 2028",
+        "BL"
+       ]
+      ]
+     },
+     "note": "Canada RRSP: convert by the year you turn 71.",
+     "cap": "The UK minimum pension age is 55 today and rises to 57 on April 6, 2028.\n\nThe same 1,000 can be worth different amounts after tax, depending on the account it comes from. A UK pension is usually up to 25% tax-free, with the rest taxed as income, while a UK ISA is tax-free and can be taken any time. In Canada, an RRSP must be converted to a retirement income option by the year you turn 71. A US Roth IRA gives tax-free qualified withdrawals, which need the five-year period and generally age 59 and a half.\n\nHaving both a taxed account and a tax-free one gives you a choice each year.",
+     "x1": "The UK minimum pension age is 55 today. It rises to 57 on April 6, 2028.",
+     "x2": "A UK pension is usually up to 25% tax-free, the rest taxed as income. A UK ISA is tax-free and can be taken any time.",
+     "tags": [
+      "#ukpension",
+      "#retirement",
+      "#isa",
+      "#personalfinance",
+      "#retirementplanning"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    }
+   ],
+   "pins": [
+    {
+     "slug": "guides/money-tips-for-retirees",
+     "kind": "Guide",
+     "title": "Financial Tips for Retirees: Income, Withdrawals, Tax and Inflation",
+     "line": "Four decisions, each with a number",
+     "board": "Investing and Retirement",
+     "desc": "Four retirement money decisions in order: the monthly income you need, which account to draw from, keeping up with rising prices and protecting the first years from a market fall. Free guide for readers in the US, UK and Canada.",
+     "time": "15:00"
+    },
+    {
+     "slug": "guides/money-tips-for-retirees",
+     "kind": "Guide",
+     "title": "Retirement Withdrawals: 401(k), Roth, UK Pension, RRSP and TFSA",
+     "line": "How each account is taxed when you take money out",
+     "board": "Investing and Retirement",
+     "desc": "How withdrawals are taxed from a US traditional 401(k) or IRA, a Roth, a UK pension and ISA, and a Canada RRSP and TFSA, with the rule to know for each. Free guide for readers in the US, UK and Canada.",
+     "time": "23:00"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-02",
+   "items": [
+    {
+     "type": "single",
+     "time": "13:00",
+     "slug": "guides/money-tips-for-19-year-olds",
+     "kind": "Guide",
+     "title": "A 300 secured card and one 50 bill build a year of history",
+     "panel": {
+      "caption": "After 12 months on a secured card",
+      "stats": [
+       [
+        "17%",
+        "of a 300 limit used with a 50 monthly bill",
+        "LI"
+       ],
+       [
+        "12",
+        "on-time payments, an account 12 months old, no interest",
+        "BL"
+       ]
+      ]
+     },
+     "note": "The CFPB cites 30% of the limit as the ceiling.",
+     "cap": "A secured card with a 300 deposit is the usual start for a credit record. Use it for one regular bill of 50 a month, about 17% of the 300 limit, and pay the full balance before the due date. After 12 months you have 12 on-time payments, an account 12 months old and no interest.\n\nThe CFPB cites 30% of the limit, which is 90 on this card, as the ceiling. In the US, a score usually appears about six months after you open your first account. In the UK, registering on the electoral roll helps lenders confirm who you are. In Canada, Equifax and TransUnion start your report when you first borrow or apply for credit.",
+     "x1": "A 300 secured card used for one 50 bill is about 17% of the limit.\n\nAfter 12 months: 12 on-time payments, an account 12 months old and no interest.",
+     "x2": "The CFPB cites 30% of the limit as the ceiling. Pay the full balance before the due date.",
+     "tags": [
+      "#buildcredit",
+      "#creditscore",
+      "#securedcard",
+      "#personalfinance",
+      "#financialtips"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "carousel",
+     "time": "16:00",
+     "slug": "guides/money-tips-for-19-year-olds",
+     "kind": "Guide",
+     "country": "US, UK, Canada",
+     "title": "Financial tips for 19 year olds: first pay, first credit, first savings",
+     "sub": "Six small moves with their numbers",
+     "S": [
+      [
+       "Six small moves at 19. Split your first pay, build a starter fund, take any employer match, build credit, use a card without a balance, invest a fixed amount.",
+       "At 19",
+       "Time does most of the work, so the start matters more than the size."
+      ],
+      [
+       "Take any employer match. A 50% match on the first 6% of a 60,000 salary adds",
+       "1,800",
+       "a year to a 3,600 contribution."
+      ],
+      [
+       "Saving 300 a month from 25 to 35, then stopping, gives about",
+       "296,093",
+       "at 65. Saving for 30 years from 35 gives 301,355, at an assumed 6% a year."
+      ]
+     ],
+     "cap": "Six small moves at 19: split your first pay, build a starter fund, take any employer match, build credit with one small account, use a card without carrying a balance, and invest a fixed amount every month.\n\nA 50% match on the first 6% of a 60,000 salary adds 1,800 a year to a 3,600 contribution. Saving 300 a month from 25 to 35 and then stopping gives about 296,093 at 65, close to the 301,355 from saving for 30 years starting at 35, at an assumed 6% a year. Starting at 19 gives the money more years than either.",
+     "x1": "Six small moves at 19: split first pay, starter fund, employer match, one small credit account, no carried balance, a fixed amount invested each month.",
+     "x2": "Saving 300 a month from 25 to 35, then stopping, gives about 296,093 at 65, at an assumed 6% a year.",
+     "tags": [
+      "#moneyat19",
+      "#youngadults",
+      "#personalfinance",
+      "#firstjob",
+      "#financialtips"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "single",
+     "time": "19:00",
+     "slug": "take-home-pay-calculator",
+     "kind": "Calculator",
+     "title": "A 40,000 salary in England leaves about 32,320",
+     "panel": {
+      "caption": "Take-home pay, a year",
+      "stats": [
+       [
+        "40,000",
+        "gross salary in England",
+        "BL"
+       ],
+       [
+        "32,320",
+        "after income tax and National Insurance",
+        "LI"
+       ]
+      ]
+     },
+     "note": "US: a 60,000 salary leaves around 4,200 a month before state tax.",
+     "cap": "A 40,000 salary in England leaves about 32,320 after income tax and National Insurance. A 60,000 salary in the US leaves around 4,200 a month before state tax.\n\nYour gross salary is not what reaches your bank account, so work out take-home pay first and then split it. On 3,000 a month, the 50/30/20 rule gives 1,500 for needs, 900 for wants and 600 for savings and extra debt payments.",
+     "x1": "A 40,000 salary in England leaves about 32,320 after income tax and National Insurance.\n\nA 60,000 salary in the US leaves around 4,200 a month before state tax.",
+     "x2": "Work out take-home pay first, then split it. On 3,000 a month, 50/30/20 gives 1,500, 900 and 600.",
+     "tags": [
+      "#takehomepay",
+      "#salary",
+      "#personalfinance",
+      "#budgeting",
+      "#firstjob"
+     ],
+     "cta": "The free calculator is on the Sumly Money site. The link is in our bio."
+    }
+   ],
+   "pins": [
+    {
+     "slug": "guides/money-tips-for-19-year-olds",
+     "kind": "Guide",
+     "title": "Financial Tips for 19 Year Olds: First Pay, Credit and Savings",
+     "line": "Six small moves with their numbers",
+     "board": "Budgeting and Saving",
+     "desc": "Six habits for a first job and a first account: split your first pay, build a starter fund, take the employer match, build credit, avoid carrying a balance and invest a fixed amount. Free guide for readers in the US, UK and Canada.",
+     "time": "15:00"
+    },
+    {
+     "slug": "guides/money-tips-for-19-year-olds",
+     "kind": "Guide",
+     "title": "How to Build Credit at 19 with a 300 Secured Card",
+     "line": "One small bill, paid in full, for 12 months",
+     "board": "Credit and Credit Cards",
+     "desc": "A secured card with a 300 deposit, used for one regular bill and paid in full, is the usual start for a credit record. See the numbers for the US, UK and Canada. Free guide for readers in the US, UK and Canada.",
+     "time": "23:00"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-03",
+   "items": [
+    {
+     "type": "single",
+     "time": "13:00",
+     "slug": "guides/money-moves-by-age",
+     "kind": "Guide",
+     "title": "The same 300 a month from four starting ages",
+     "panel": {
+      "caption": "Balance at 65 at an assumed 6% a year",
+      "bars": [
+       [
+        "Start at 25",
+        597447,
+        "597,447",
+        "LI"
+       ],
+       [
+        "Start at 35",
+        301355,
+        "301,355",
+        "LI"
+       ],
+       [
+        "Start at 45",
+        138612,
+        "138,612",
+        "BL"
+       ],
+       [
+        "Start at 55",
+        49164,
+        "49,164",
+        "BL"
+       ]
+      ]
+     },
+     "note": "Returns are not guaranteed. 6% is an assumption.",
+     "cap": "Saving 300 a month at an assumed 6% a year until 65 gives about 597,447 from a start at 25, about 301,355 from a start at 35, about 138,612 from a start at 45 and about 49,164 from a start at 55.\n\nTo match the result of a start at 25, a start at 35 needs 595 a month, a start at 45 needs 1,293 and a start at 55 needs 3,646. Returns are not guaranteed, and 6% is an assumption. No age is too late, and a higher monthly amount raises the result.",
+     "x1": "300 a month at an assumed 6% a year, balance at 65.\n\nStart at 25: 597,447. Start at 35: 301,355. Start at 45: 138,612. Start at 55: 49,164.",
+     "x2": "To match a start at 25, a start at 35 needs 595 a month, a start at 45 needs 1,293 and a start at 55 needs 3,646.",
+     "tags": [
+      "#compoundinterest",
+      "#investing",
+      "#retirementsavings",
+      "#personalfinance",
+      "#startearly"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "carousel",
+     "time": "16:00",
+     "slug": "guides/money-moves-by-age",
+     "kind": "Guide",
+     "country": "US, UK, Canada",
+     "title": "Money tips by age: what matters most in your 20s, 30s, 40s and 50s",
+     "sub": "The same steps, a different priority",
+     "S": [
+      [
+       "The steps are the same at every age. The age decides which one is worth the most.",
+       "By age",
+       "20s: start. 30s: the home and your dependants. 40s: catch up. 50s: extra contributions and a cash buffer."
+      ],
+      [
+       "Your 30s. A 15-year mortgage on 300,000 costs 717 a month more than a 30-year one and saves about",
+       "212,000",
+       "in interest, at 6.5% with principal and interest only."
+      ],
+      [
+       "Your 40s. To match the result of a start at 25, a start at 45 needs",
+       "1,293 a month",
+       "That is 4.3 times as much. A smaller target needs less."
+      ]
+     ],
+     "cap": "The money steps are the same at every age, and the age decides which one is worth the most. In your 20s it is starting, even small. In your 30s it is the home and the people who depend on you. In your 40s it is catching up deliberately. From 50 it is the extra contributions the rules allow, and a cash buffer before retirement.\n\nA 15-year mortgage on 300,000 costs 717 a month more than a 30-year one and saves about 212,000 in interest, at 6.5% with principal and interest only. To match a start at 25, a start at 45 needs 1,293 a month, which is 4.3 times as much.",
+     "x1": "The money steps are the same at every age. The age decides which one is worth the most.\n\n20s: start. 30s: the home and the people who depend on you. 40s: catch up. 50s: extra contributions and a cash buffer.",
+     "x2": "A start at 45 needs 1,293 a month to match a start at 25, which is 4.3 times as much.",
+     "tags": [
+      "#moneybyage",
+      "#personalfinance",
+      "#financialplanning",
+      "#investing",
+      "#mortgage"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "single",
+     "time": "19:00",
+     "slug": "guides/money-moves-by-age",
+     "kind": "Guide",
+     "title": "No age is too late: a start at 55 turns 36,000 into 49,164",
+     "panel": {
+      "caption": "A start at 55",
+      "stats": [
+       [
+        "36,000",
+        "paid in at 300 a month for ten years",
+        "BL"
+       ],
+       [
+        "49,164",
+        "balance at 65 at an assumed 6% a year",
+        "LI"
+       ]
+      ]
+     },
+     "note": "From 50 the rules also allow extra contributions.",
+     "cap": "A start at 55 still counts. Saving 300 a month for ten years means 36,000 paid in, and at an assumed 6% a year the balance at 65 is about 49,164.\n\nFrom age 50 the rules also allow extra contributions: a US 401(k) takes 8,500 more and a US IRA 1,100 more. A cash buffer before retirement protects the first years. A higher monthly amount raises the result.",
+     "x1": "A start at 55 still counts.\n\nSaving 300 a month for ten years means 36,000 paid in. At an assumed 6% a year the balance at 65 is about 49,164.",
+     "x2": "From age 50 a US 401(k) takes 8,500 more and a US IRA 1,100 more. A higher monthly amount raises the result.",
+     "tags": [
+      "#retirementsavings",
+      "#over50",
+      "#personalfinance",
+      "#investing",
+      "#catchupcontributions"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    }
+   ],
+   "pins": [
+    {
+     "slug": "guides/money-moves-by-age",
+     "kind": "Guide",
+     "title": "Money Tips by Age: What Matters Most in Your 20s, 30s, 40s and 50s",
+     "line": "The same steps, a different priority at each age",
+     "board": "Investing and Retirement",
+     "desc": "The same money steps apply at every age, and the age decides which one is worth the most: starting in your 20s, the home in your 30s, catching up in your 40s and extra contributions from 50. Free guide for readers in the US, UK and Canada.",
+     "time": "15:00"
+    },
+    {
+     "slug": "guides/money-moves-by-age",
+     "kind": "Guide",
+     "title": "Start at 25 or 35? 300 a Month at 6% Until 65",
+     "line": "597,447 against 301,355",
+     "board": "Investing and Retirement",
+     "desc": "Saving 300 a month at an assumed 6% a year gives about 597,447 from a start at 25 and about 301,355 from a start at 35. See the table for 45 and 55 and the monthly amount needed to match. Free guide for readers in the US, UK and Canada.",
+     "time": "23:00"
+    }
+   ]
+  }
+ ]
+}

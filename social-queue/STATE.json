@@ -1,0 +1,11 @@
+{
+  "note": "Updated by the weekly routine. Dates are the last day already done on each platform.",
+  "produced_through": "2027-02-03",
+  "next_pin_base": 75,
+  "meta_scheduled_through": "2027-01-26",
+  "meta_note": "27 Jan (p59, c30, p60) is done by the daily routine on 30 Dec. If it is not scheduled yet, do it first.",
+  "x_scheduled_through": "2027-01-27",
+  "pins_scheduled_through": "2027-01-28",
+  "weeks": ["weeks/2027-01-28.json"],
+  "last_run": null
+}
