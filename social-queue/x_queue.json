@@ -1,0 +1,992 @@
+[
+ {
+  "id": "xm01",
+  "date": "2026-12-29",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post01.jpg"
+  ],
+  "t1": "Where should your paycheck go?\n\nOne simple way to start: split take-home pay into needs, wants and savings.",
+  "t2": "The 50/30/20 rule gives each bucket a share of your take-home pay. Our guide has a worked example, what counts in each bucket, and how to adjust the rule when rent is high.\n\nFull guide: https://sumlymoney.com/guides/50-30-20-budget-rule/"
+ },
+ {
+  "id": "xc01",
+  "date": "2026-12-29",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c01/s1.jpg",
+   "/home/claude/fbassets/car/c01/s2.jpg",
+   "/home/claude/fbassets/car/c01/s3.jpg",
+   "/home/claude/fbassets/car/c01/s4.jpg"
+  ],
+  "t1": "A buy-to-let lender looks at the rent before your salary.\n\nHow much rent does a 200,000 loan need?",
+  "t2": "At a 5.5% stress rate and 125% cover, the rent has to reach about 1,146 a month. At 145% it is about 1,329. https://sumlymoney.com/guides/buy-to-let-mortgage-guide/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe01",
+  "date": "2026-12-29",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post02.jpg"
+  ],
+  "t1": "Planning a home purchase?\n\nThe price is not your monthly payment.",
+  "t2": "The calculator estimates your monthly payment with property tax, insurance, HOA and PMI in the US, or CMHC insurance and payment frequency in Canada.\n\nTry the calculator: https://sumlymoney.com/mortgage-calculator/"
+ },
+ {
+  "id": "xm02",
+  "date": "2026-12-30",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post04.jpg"
+  ],
+  "t1": "Your salary is not what lands in your account.\n\nHow much is left after tax and payroll contributions?",
+  "t2": "Enter your salary and get an estimate after income tax and payroll contributions, using published rates for the US, UK and Canada.\n\nTry the calculator: https://sumlymoney.com/take-home-pay-calculator/"
+ },
+ {
+  "id": "xc02",
+  "date": "2026-12-30",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c02/s1.jpg",
+   "/home/claude/fbassets/car/c02/s2.jpg",
+   "/home/claude/fbassets/car/c02/s3.jpg",
+   "/home/claude/fbassets/car/c02/s4.jpg"
+  ],
+  "t1": "Life insurance pays when you die. Critical illness cover pays when you are diagnosed.\n\nOn a 200,000 mortgage, what is the difference?",
+  "t2": "The guide compares who gets the money, what each policy costs and when it pays, with a couple and a 200,000 mortgage as the example.\n\nFull guide: https://sumlymoney.com/guides/critical-illness-vs-life-insurance/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe02",
+  "date": "2026-12-30",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post03.jpg"
+  ],
+  "t1": "How much should an emergency fund hold?\n\nAnd where should it live?",
+  "t2": "A step-by-step guide to building one: how much to hold, and where to keep it so it is there when you need it.\n\nFull guide: https://sumlymoney.com/guides/emergency-fund/"
+ },
+ {
+  "id": "xm03",
+  "date": "2026-12-31",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post05.jpg"
+  ],
+  "t1": "APR and the interest rate are not the same thing.\n\nSo which number should you compare when you shop for a loan?",
+  "t2": "APR is the figure built for comparing loan offers. The guide explains what it includes and how to use it.\n\nFull guide: https://sumlymoney.com/guides/what-is-apr/"
+ },
+ {
+  "id": "xc03",
+  "date": "2026-12-31",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c03/s1.jpg",
+   "/home/claude/fbassets/car/c03/s2.jpg",
+   "/home/claude/fbassets/car/c03/s3.jpg",
+   "/home/claude/fbassets/car/c03/s4.jpg"
+  ],
+  "t1": "You owe 12,000 on cards at 22%. A loan at 11% cuts the cost by around 2,300.\n\nWhat is the catch?",
+  "t2": "The loan lasts 48 months against 44 on the cards, and a 3% fee is part of the cost. The guide works through the numbers and when consolidation does not make sense.\n\nFull guide: https://sumlymoney.com/guides/debt-consolidation-loan/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe03",
+  "date": "2026-12-31",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post06.jpg"
+  ],
+  "t1": "Pick a goal. Pick a deadline.\n\nWhat do you need to save each month?",
+  "t2": "Enter both and the calculator works out the monthly deposit you need to get there.\n\nTry the calculator: https://sumlymoney.com/savings-goal-calculator/"
+ },
+ {
+  "id": "xm04",
+  "date": "2027-01-01",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post08.jpg"
+  ],
+  "t1": "How long will your credit card balance really take to clear?\n\nAnd what will the interest add up to on the way?",
+  "t2": "Enter your balance and your monthly payment to see the payoff time and the total interest you would pay.\n\nTry the calculator: https://sumlymoney.com/credit-card-payoff-calculator/"
+ },
+ {
+  "id": "xc04",
+  "date": "2027-01-01",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c04/s1.jpg",
+   "/home/claude/fbassets/car/c04/s2.jpg",
+   "/home/claude/fbassets/car/c04/s3.jpg",
+   "/home/claude/fbassets/car/c04/s4.jpg"
+  ],
+  "t1": "A 300,000 mortgage costs 1,896 a month at 6.5%.\n\nWhat happens to a variable rate at 7.5% and 8.5%?",
+  "t2": "The payment goes to about 2,098 at 7.5% and 2,307 at 8.5%. The guide compares fixed and variable rates for the US, UK and Canada.\n\nFull guide: https://sumlymoney.com/guides/fixed-vs-variable-mortgage/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe04",
+  "date": "2027-01-01",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post07.jpg"
+  ],
+  "t1": "Why does paying only the minimum take so long?\n\nThe answer is in the interest.",
+  "t2": "We paid a 3,000 balance at 22% APR four ways: the shrinking minimum, a fixed minimum, 150 and 300 a month. The guide shows the time and interest for each.\n\nFull guide: https://sumlymoney.com/guides/credit-card-minimum-payment-trap/"
+ },
+ {
+  "id": "xm05",
+  "date": "2027-01-02",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post09.jpg"
+  ],
+  "t1": "Want a better credit score?\n\nStart with what works, and skip the myths.",
+  "t2": "The guide lists practical steps to improve your credit score in the US, UK and Canada, and busts some common myths.\n\nFull guide: https://sumlymoney.com/guides/improve-credit-score/"
+ },
+ {
+  "id": "xc05",
+  "date": "2027-01-02",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c05/s1.jpg",
+   "/home/claude/fbassets/car/c05/s2.jpg",
+   "/home/claude/fbassets/car/c05/s3.jpg",
+   "/home/claude/fbassets/car/c05/s4.jpg"
+  ],
+  "t1": "A higher deductible saves 250 a year but costs 1,000 more if you claim.\n\nHow many claim-free years does it take to come out ahead?",
+  "t2": "About four. The guide explains the break-even, the 25% rule of thumb and five other ways to lower a car insurance premium.\n\nFull guide: https://sumlymoney.com/guides/lower-car-insurance-premium/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe05",
+  "date": "2027-01-02",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post10.jpg"
+  ],
+  "t1": "How much house can you afford?\n\nStart with your income and your debts.",
+  "t2": "This calculator uses your income and debts with the common 36% debt-to-income guide to give you a starting figure.\n\nTry the calculator: https://sumlymoney.com/how-much-house-can-i-afford/"
+ },
+ {
+  "id": "xm06",
+  "date": "2027-01-03",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post12.jpg"
+  ],
+  "t1": "A starting amount and a small monthly deposit can grow a lot over time.\n\nHow much depends on how often interest compounds.",
+  "t2": "See how your money grows with annual, monthly or daily compounding, including the effective annual rate and the doubling time.\n\nTry the calculator: https://sumlymoney.com/compound-interest-calculator/"
+ },
+ {
+  "id": "xc06",
+  "date": "2027-01-03",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c06/s1.jpg",
+   "/home/claude/fbassets/car/c06/s2.jpg",
+   "/home/claude/fbassets/car/c06/s3.jpg",
+   "/home/claude/fbassets/car/c06/s4.jpg"
+  ],
+  "t1": "A 50% employer match on the first 6% of a 60,000 salary adds 1,800 a year.\n\nShould that come before an IRA?",
+  "t2": "Most guides say yes. The 401(k) vs IRA guide covers the 2027 limits (25,500 and 7,500), the order to save in and how fees can decide the winner.\n\nFull guide: https://sumlymoney.com/guides/401k-vs-ira/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe06",
+  "date": "2027-01-03",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post11.jpg"
+  ],
+  "t1": "Does moving into a higher tax bracket cut your pay?\n\nIt is a common worry.",
+  "t2": "A raise never cuts your take-home pay. The guide explains how tax brackets really work in the US, UK and Canada, and the difference between marginal and effective rates.\n\nFull guide: https://sumlymoney.com/guides/income-tax-brackets-explained/"
+ },
+ {
+  "id": "xm07",
+  "date": "2027-01-04",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post13.jpg"
+  ],
+  "t1": "Your savings earn interest. Prices rise too.\n\nWhat does a 10,000 deposit actually buy after 10 years?",
+  "t2": "We compare 0%, 2%, 4% and 5% interest against 2%, 3% and 5% inflation, with real value tables in the guide.\n\nFull guide: https://sumlymoney.com/guides/inflation-vs-savings-rate/"
+ },
+ {
+  "id": "xc07",
+  "date": "2027-01-04",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c07/s1.jpg",
+   "/home/claude/fbassets/car/c07/s2.jpg",
+   "/home/claude/fbassets/car/c07/s3.jpg",
+   "/home/claude/fbassets/car/c07/s4.jpg"
+  ],
+  "t1": "One mortgage point on a 300,000 loan costs 3,000.\n\nHow long until it pays you back?",
+  "t2": "In this example, about 61 months. The guide shows the position after 3, 5, 7 and 10 years, with illustrative rates that are not quotes.\n\nFull guide: https://sumlymoney.com/guides/mortgage-points-explained/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe07",
+  "date": "2027-01-04",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post14.jpg"
+  ],
+  "t1": "Buying in England or Northern Ireland?\n\nHow much Stamp Duty will you pay?",
+  "t2": "Calculate Stamp Duty Land Tax, including first-time buyer relief and the second home surcharge.\n\nTry the calculator: https://sumlymoney.com/stamp-duty-calculator/"
+ },
+ {
+  "id": "xm08",
+  "date": "2027-01-05",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post16.jpg"
+  ],
+  "t1": "Will your savings be enough to retire on?\n\nTest it before you guess.",
+  "t2": "Project your retirement savings and a sustainable monthly income using the 4% guideline, and try different savings amounts to see how they could play out.\n\nTry the calculator: https://sumlymoney.com/retirement-calculator/"
+ },
+ {
+  "id": "xc08",
+  "date": "2027-01-05",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c08/s1.jpg",
+   "/home/claude/fbassets/car/c08/s2.jpg",
+   "/home/claude/fbassets/car/c08/s3.jpg",
+   "/home/claude/fbassets/car/c08/s4.jpg"
+  ],
+  "t1": "Borrow 5,000 and pay 166 a month.\n\nA loan at 12% costs 979 in interest. What does a card at 22% cost?",
+  "t2": "About 2,341 over 45 months. The guide compares fixed payments with flexibility, and when a card is the better tool.\n\nFull guide: https://sumlymoney.com/guides/personal-loan-vs-credit-card/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe08",
+  "date": "2027-01-05",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post15.jpg"
+  ],
+  "t1": "Same monthly saving. Different starting age.\n\nWhat is the gap at 25, 35, 45 or 55?",
+  "t2": "See what the same monthly saving grows to if you start at each age, and the monthly amount needed to catch up. Worked tables are in the guide.\n\nFull guide: https://sumlymoney.com/guides/cost-of-waiting-to-invest/"
+ },
+ {
+  "id": "xm09",
+  "date": "2027-01-06",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post17.jpg"
+  ],
+  "t1": "You have a savings goal and a deadline.\n\nHow much do you need to put away each month?",
+  "t2": "The guide has worked tables for 50,000 and 100,000 over 5, 10, 15 and 20 years at 3%, 5% and 7% a year.\n\nFull guide: https://sumlymoney.com/guides/monthly-savings-for-a-goal/"
+ },
+ {
+  "id": "xc09",
+  "date": "2027-01-06",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c09/s1.jpg",
+   "/home/claude/fbassets/car/c09/s2.jpg",
+   "/home/claude/fbassets/car/c09/s3.jpg",
+   "/home/claude/fbassets/car/c09/s4.jpg"
+  ],
+  "t1": "A repair costs 3,000. Your insurer pays 2,500 with a 500 deductible and 1,500 with a 1,500 deductible.\n\nWhat if the repair costs 800?",
+  "t2": "Then the insurer pays nothing on a 1,500 deductible. The guide explains premium, deductible, limit and exclusions in plain words.\n\nFull guide: https://sumlymoney.com/guides/insurance-basics/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe09",
+  "date": "2027-01-06",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post18.jpg"
+  ],
+  "t1": "A shorter loan costs more each month.\n\nBut how much less interest do you pay?",
+  "t2": "Calculate your monthly payment, total interest and payoff time, and compare 3, 5 and 7 year terms side by side.\n\nTry the calculator: https://sumlymoney.com/loan-calculator/"
+ },
+ {
+  "id": "xm10",
+  "date": "2027-01-07",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post20.jpg"
+  ],
+  "t1": "Lenders look at one ratio before almost anything else.\n\nDo you know your debt-to-income?",
+  "t2": "Add your monthly debt payments and gross income to see your ratio and your housing share, and how they compare with common lender guidelines.\n\nTry the calculator: https://sumlymoney.com/dti-calculator/"
+ },
+ {
+  "id": "xc10",
+  "date": "2027-01-07",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c10/s1.jpg",
+   "/home/claude/fbassets/car/c10/s2.jpg",
+   "/home/claude/fbassets/car/c10/s3.jpg",
+   "/home/claude/fbassets/car/c10/s4.jpg"
+  ],
+  "t1": "An extra 100 a month on a 300,000 mortgage saves roughly 61,000 in interest.\n\nWhat do 200 and 500 save?",
+  "t2": "About 103,000 and 180,000. The guide shows the years each extra amount removes and what to check about overpayment charges first.\n\nFull guide: https://sumlymoney.com/guides/pay-off-mortgage-early/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe10",
+  "date": "2027-01-07",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post19.jpg"
+  ],
+  "t1": "15-year or 30-year mortgage?\n\nThe lower payment is not the whole story.",
+  "t2": "The guide compares both with a worked example of payments and total interest, so you can see which suits your budget.\n\nFull guide: https://sumlymoney.com/guides/15-year-vs-30-year-mortgage/"
+ },
+ {
+  "id": "xm11",
+  "date": "2027-01-08",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post21.jpg"
+  ],
+  "t1": "One percentage point on a mortgage sounds small.\n\nWhat does it do to a 300,000 loan?",
+  "t2": "The guide shows the monthly payment and total interest at 4% to 8% over 15, 25 and 30 years.\n\nFull guide: https://sumlymoney.com/guides/mortgage-rate-1-percent-cost/"
+ },
+ {
+  "id": "xc11",
+  "date": "2027-01-08",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c11/s1.jpg",
+   "/home/claude/fbassets/car/c11/s2.jpg",
+   "/home/claude/fbassets/car/c11/s3.jpg",
+   "/home/claude/fbassets/car/c11/s4.jpg"
+  ],
+  "t1": "You owe 35,000 at 6.5% with 10 years left. Refinancing to 5% saves about 3,150 in interest.\n\nWhat does 7 years save?",
+  "t2": "About 6,100, with a payment of about 495 a month. The guide also lists the federal protections you give up when you refinance.\n\nFull guide: https://sumlymoney.com/guides/refinance-student-loans/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe11",
+  "date": "2027-01-08",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post22.jpg"
+  ],
+  "t1": "Less than 20% down on a Canadian home?\n\nWhat will the insurance add?",
+  "t2": "Estimate the CMHC premium, the mortgage amount with the premium added and the minimum down payment.\n\nTry the calculator: https://sumlymoney.com/cmhc-calculator/"
+ },
+ {
+  "id": "xm12",
+  "date": "2027-01-09",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post24.jpg"
+  ],
+  "t1": "Several cards, several loans, one monthly budget.\n\nWhich should you pay off first?",
+  "t2": "Enter up to four debts and compare the avalanche and snowball methods: months to debt-free, total interest, payoff order and a minimum-payments baseline.\n\nTry the calculator: https://sumlymoney.com/debt-payoff-planner/"
+ },
+ {
+  "id": "xc12",
+  "date": "2027-01-09",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c12/s1.jpg",
+   "/home/claude/fbassets/car/c12/s2.jpg",
+   "/home/claude/fbassets/car/c12/s3.jpg",
+   "/home/claude/fbassets/car/c12/s4.jpg"
+  ],
+  "t1": "To save 100,000 in 10 years at an assumed 5% a year, you need about 644 a month.\n\nWhat about 20 years?",
+  "t2": "About 244 a month, because growth does more of the work. The guide has tables for 50,000 and 100,000 at 3%, 5% and 7%.\n\nFull guide: https://sumlymoney.com/guides/monthly-savings-for-a-goal/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe12",
+  "date": "2027-01-09",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post23.jpg"
+  ],
+  "t1": "Paying PMI on your mortgage?\n\nIt does not have to last forever.",
+  "t2": "The guide explains what private mortgage insurance is, how much it can cost, when it ends and the ways to avoid or remove it.\n\nFull guide: https://sumlymoney.com/guides/what-is-pmi/"
+ },
+ {
+  "id": "xm13",
+  "date": "2027-01-10",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post25.jpg"
+  ],
+  "t1": "Biweekly mortgage payments are often sold as a money saver.\n\nDo they really save anything?",
+  "t2": "We compared them with an extra monthly payment on a 300,000 loan at 6.5%: time to repay, interest saved and what to ask your lender.\n\nFull guide: https://sumlymoney.com/guides/biweekly-mortgage-payments/"
+ },
+ {
+  "id": "xc13",
+  "date": "2027-01-10",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c13/s1.jpg",
+   "/home/claude/fbassets/car/c13/s2.jpg",
+   "/home/claude/fbassets/car/c13/s3.jpg",
+   "/home/claude/fbassets/car/c13/s4.jpg"
+  ],
+  "t1": "Your fixed deal ends and you fall onto 7.0%. On 200,000, that is about 1,414 a month.\n\nWhat does a new 4.5% deal change?",
+  "t2": "The payment drops by around 302 a month, and a 1,500 fee is recovered in about five months. The rates are illustrations, not offers.\n\nFull guide: https://sumlymoney.com/guides/remortgage-guide/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe13",
+  "date": "2027-01-10",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post26.jpg"
+  ],
+  "t1": "Rent or buy?\n\nThe monthly payment alone will not tell you.",
+  "t2": "Compare the long-term net worth of both with mortgage costs, rent increases, home price growth and a break-even point.\n\nTry the calculator: https://sumlymoney.com/rent-vs-buy-calculator/"
+ },
+ {
+  "id": "xm14",
+  "date": "2027-01-11",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post28.jpg"
+  ],
+  "t1": "The same purchase costs more every year.\n\nBy how much?",
+  "t2": "See how inflation reduces the value of money and what the same purchases could cost in the future.\n\nTry the calculator: https://sumlymoney.com/inflation-calculator/"
+ },
+ {
+  "id": "xc14",
+  "date": "2027-01-11",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c14/s1.jpg",
+   "/home/claude/fbassets/car/c14/s2.jpg",
+   "/home/claude/fbassets/car/c14/s3.jpg",
+   "/home/claude/fbassets/car/c14/s4.jpg"
+  ],
+  "t1": "A laptop worth 1,200 is stolen. You have renters insurance with a 500 deductible.\n\nHow much does the insurer pay?",
+  "t2": "700 with replacement-cost cover. The guide explains what renters insurance covers, what it leaves out and how much cover to choose.\n\nFull guide: https://sumlymoney.com/guides/renters-insurance-explained/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe14",
+  "date": "2027-01-11",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post27.jpg"
+  ],
+  "t1": "In Canada, TFSA or RRSP first?\n\nIt depends on how each is taxed.",
+  "t2": "The guide compares tax treatment, flexibility and contribution room, and shows how to choose between them.\n\nFull guide: https://sumlymoney.com/guides/tfsa-vs-rrsp/"
+ },
+ {
+  "id": "xm15",
+  "date": "2027-01-12",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post29.jpg"
+  ],
+  "t1": "In the UK, should your next pound go into an ISA or a pension?\n\nThe answer depends on tax relief, access and your employer.",
+  "t2": "The guide compares tax relief, access and employer contributions, and gives a sensible order for using each.\n\nFull guide: https://sumlymoney.com/guides/isa-vs-pension/"
+ },
+ {
+  "id": "xc15",
+  "date": "2027-01-12",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c15/s1.jpg",
+   "/home/claude/fbassets/car/c15/s2.jpg",
+   "/home/claude/fbassets/car/c15/s3.jpg",
+   "/home/claude/fbassets/car/c15/s4.jpg"
+  ],
+  "t1": "Leave 10,000 in cash that earns nothing and inflation runs at 3%.\n\nWhat does it buy after 10 years?",
+  "t2": "What 7,441 buys today, about 26% less. The guide compares four interest rates against three inflation rates.\n\nFull guide: https://sumlymoney.com/guides/inflation-vs-savings-rate/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe15",
+  "date": "2027-01-12",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post30.jpg"
+  ],
+  "t1": "Where does each mortgage payment actually go?\n\nHow much of it is interest?",
+  "t2": "See every payment on a loan or mortgage, how much goes to interest and when it ends. Add extra payments, then download the schedule as CSV or print it.\n\nTry the calculator: https://sumlymoney.com/amortization-calculator/"
+ },
+ {
+  "id": "xm16",
+  "date": "2027-01-13",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post32.jpg"
+  ],
+  "t1": "Small regular deposits can add up.\n\nHow far could yours go?",
+  "t2": "See how regular deposits and compound interest grow your savings over time. Change the amount or the timeline and watch the result move.\n\nTry the calculator: https://sumlymoney.com/savings-calculator/"
+ },
+ {
+  "id": "xc16",
+  "date": "2027-01-13",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c16/s1.jpg",
+   "/home/claude/fbassets/car/c16/s2.jpg",
+   "/home/claude/fbassets/car/c16/s3.jpg",
+   "/home/claude/fbassets/car/c16/s4.jpg"
+  ],
+  "t1": "A rental brings in 2,400 a month and the mortgage is 1,422. That looks like 978 of cash flow.\n\nWhat is it after real costs?",
+  "t2": "About zero, in this worked example. The guide counts vacancy, taxes, insurance, maintenance and management, and shows how a 1-point change in the mortgage rate moves the result by about 150 a month.\n\nFull guide: https://sumlymoney.com/guides/rental-property-cash-flow/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe16",
+  "date": "2027-01-13",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post31.jpg"
+  ],
+  "t1": "Roth IRA or traditional IRA?\n\nIt is a tax trade-off, today or later.",
+  "t2": "The guide covers the 2027 limits and income ranges, a worked example of the tax trade-off, withdrawal rules and a simple way to decide.\n\nFull guide: https://sumlymoney.com/guides/roth-vs-traditional-ira/"
+ },
+ {
+  "id": "xm17",
+  "date": "2027-01-14",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post33.jpg"
+  ],
+  "t1": "Saving for a UK home?\n\nThe deposit is only part of the bill.",
+  "t2": "The guide explains how big a deposit lenders want, what else you have to pay for, and how a Lifetime ISA, gifts and shared ownership can help.\n\nFull guide: https://sumlymoney.com/guides/uk-house-deposit/"
+ },
+ {
+  "id": "xc17",
+  "date": "2027-01-14",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c17/s1.jpg",
+   "/home/claude/fbassets/car/c17/s2.jpg",
+   "/home/claude/fbassets/car/c17/s3.jpg",
+   "/home/claude/fbassets/car/c17/s4.jpg"
+  ],
+  "t1": "Loan A has a 7.5% rate. Loan B has 8.5%.\n\nWhich one costs less over five years on 10,000?",
+  "t2": "Loan B, at about 12,310 against 12,420, because Loan A has a 4% fee. The guide explains APR, what it leaves out and the difference from APY.\n\nFull guide: https://sumlymoney.com/guides/what-is-apr/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe17",
+  "date": "2027-01-14",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post34.jpg"
+  ],
+  "t1": "Before you visit the dealership, know your numbers.\n\nWhat will the car really cost?",
+  "t2": "Estimate your monthly payment and total interest from the price, down payment, rate and loan term.\n\nTry the calculator: https://sumlymoney.com/car-loan-calculator/"
+ },
+ {
+  "id": "xm18",
+  "date": "2027-01-15",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post36.jpg"
+  ],
+  "t1": "What are you worth on paper?\n\nIt is a simple sum: what you own minus what you owe.",
+  "t2": "Add up your assets and your debts to see your net worth. Checking it every so often shows the direction you are heading.\n\nTry the calculator: https://sumlymoney.com/net-worth-calculator/"
+ },
+ {
+  "id": "xc18",
+  "date": "2027-01-15",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c18/s1.jpg",
+   "/home/claude/fbassets/car/c18/s2.jpg",
+   "/home/claude/fbassets/car/c18/s3.jpg",
+   "/home/claude/fbassets/car/c18/s4.jpg"
+  ],
+  "t1": "A solar battery costs 4,000 and saves about 190 a year with solar alone.\n\nHow long does it take to pay back?",
+  "t2": "About 21 years with solar alone and about 14 on a time-of-use tariff, using example numbers. The guide explains where the savings come from.\n\nFull guide: https://sumlymoney.com/guides/solar-battery-storage-worth-it/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe18",
+  "date": "2027-01-15",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post35.jpg"
+  ],
+  "t1": "Canadian lenders check you against a qualifying rate.\n\nHow is it set, and what does it do to your budget?",
+  "t2": "The guide shows how the qualifying rate is set, what it does to your budget, and what you can do if you are close.\n\nFull guide: https://sumlymoney.com/guides/mortgage-stress-test-canada/"
+ },
+ {
+  "id": "xm19",
+  "date": "2027-01-16",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post37.jpg"
+  ],
+  "t1": "Buying a home in Canada with less than 20% down?\n\nYou will probably need mortgage default insurance.",
+  "t2": "The guide explains how it works, what the premium costs at 5%, 10% and 15% down, and how it is paid and added to your mortgage.\n\nFull guide: https://sumlymoney.com/guides/cmhc-mortgage-insurance/"
+ },
+ {
+  "id": "xc19",
+  "date": "2027-01-16",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c19/s1.jpg",
+   "/home/claude/fbassets/car/c19/s2.jpg",
+   "/home/claude/fbassets/car/c19/s3.jpg",
+   "/home/claude/fbassets/car/c19/s4.jpg"
+  ],
+  "t1": "On a 300,000 mortgage, one extra point of rate adds 197 a month at 6% to 7%.\n\nHow much more interest is that over 30 years?",
+  "t2": "71,012. The guide has tables for rates from 4% to 8% and terms of 15, 25 and 30 years, so you can see what one point does against the effect of the term.\n\nFull guide: https://sumlymoney.com/guides/mortgage-rate-1-percent-cost/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe19",
+  "date": "2027-01-16",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post38.jpg"
+  ],
+  "t1": "Buying in Ontario or British Columbia?\n\nThere is a tax to plan for on closing.",
+  "t2": "Calculate land transfer tax in Ontario, the extra Toronto municipal tax and British Columbia property transfer tax, with first-time buyer refunds and exemptions.\n\nTry the calculator: https://sumlymoney.com/land-transfer-tax-calculator/"
+ },
+ {
+  "id": "xm20",
+  "date": "2027-01-17",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post40.jpg"
+  ],
+  "t1": "You could lower your rate by refinancing.\n\nBut closing costs are not free.",
+  "t2": "Compare your monthly saving with the closing costs and find your break-even point.\n\nTry the calculator: https://sumlymoney.com/refinance-calculator/"
+ },
+ {
+  "id": "xc20",
+  "date": "2027-01-17",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c20/s1.jpg",
+   "/home/claude/fbassets/car/c20/s2.jpg",
+   "/home/claude/fbassets/car/c20/s3.jpg",
+   "/home/claude/fbassets/car/c20/s4.jpg"
+  ],
+  "t1": "A 5,000 card balance at 22% costs about 1,286 in interest at 250 a month.\n\nWhat does a 0% transfer with a 3% fee cost?",
+  "t2": "Roughly 240 in total in this example. The guide also shows the payment that clears the balance inside the offer, and what to watch for.\n\nFull guide: https://sumlymoney.com/guides/balance-transfer-cards/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe20",
+  "date": "2027-01-17",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post39.jpg"
+  ],
+  "t1": "Why do Canadian mortgage payments look lower?\n\nPart of the answer is how interest compounds.",
+  "t2": "We compare a 300,000 mortgage with monthly and semi-annual compounding and see how much the convention changes the payment.\n\nFull guide: https://sumlymoney.com/guides/same-mortgage-three-countries/"
+ },
+ {
+  "id": "xm21",
+  "date": "2027-01-18",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post41.jpg"
+  ],
+  "t1": "Two ways to pay off debt, and both are popular.\n\nWhich one will you actually stick to?",
+  "t2": "The guide compares the avalanche and snowball methods with a worked example, so you can choose the plan that fits you.\n\nFull guide: https://sumlymoney.com/guides/debt-avalanche-vs-snowball/"
+ },
+ {
+  "id": "xc21",
+  "date": "2027-01-18",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c21/s1.jpg",
+   "/home/claude/fbassets/car/c21/s2.jpg",
+   "/home/claude/fbassets/car/c21/s3.jpg",
+   "/home/claude/fbassets/car/c21/s4.jpg"
+  ],
+  "t1": "On a 40,000 salary, you pay 2,000 a year into your pension and your employer adds 1,200.\n\nIs that before or after an ISA?",
+  "t2": "Before, in the order the guide suggests. It compares tax relief, access and employer money, with an example split of 400 a month.\n\nFull guide: https://sumlymoney.com/guides/isa-vs-pension/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe21",
+  "date": "2027-01-18",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post42.jpg"
+  ],
+  "t1": "Do you save first, spend first, or somewhere in between?\n\nFour quick questions will tell you.",
+  "t2": "No sign-up, and nothing is saved. See where you land.\n\nTake the quiz: https://sumlymoney.com/money-personality-quiz/"
+ },
+ {
+  "id": "xm22",
+  "date": "2027-01-19",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post44.jpg"
+  ],
+  "t1": "The down payment is not the only cash you need on closing day.\n\nWhat else is on the list?",
+  "t2": "Estimate the cash you need: down payment, closing costs, transfer tax, moving and a reserve. Covers the US and Canada, with typical ranges.\n\nTry the calculator: https://sumlymoney.com/closing-costs-calculator/"
+ },
+ {
+  "id": "xc22",
+  "date": "2027-01-19",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c22/s1.jpg",
+   "/home/claude/fbassets/car/c22/s2.jpg",
+   "/home/claude/fbassets/car/c22/s3.jpg",
+   "/home/claude/fbassets/car/c22/s4.jpg"
+  ],
+  "t1": "Paying half your mortgage every two weeks sounds like a trick.\n\nOn 300,000 at 6.5%, what does it save?",
+  "t2": "About 88,122 in interest and 5 years 10 months. Adding one twelfth to each monthly payment saves 87,256. The guide compares five ways to pay.\n\nFull guide: https://sumlymoney.com/guides/biweekly-mortgage-payments/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe22",
+  "date": "2027-01-19",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post43.jpg"
+  ],
+  "t1": "You have extra money this month.\n\nShould it pay off debt or be invested?",
+  "t2": "The guide compares what a debt costs with what savings can earn, and gives a step-by-step order for the emergency fund, employer match, high-interest debt and investing.\n\nFull guide: https://sumlymoney.com/guides/pay-off-debt-or-invest/"
+ },
+ {
+  "id": "xm23",
+  "date": "2027-01-20",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post45.jpg"
+  ],
+  "t1": "A 0% balance transfer offer sounds simple.\n\nWhat are the traps?",
+  "t2": "The guide explains how balance transfer cards work, what the fee costs, a worked example, and the traps, such as missed payments and the rate after the offer ends.\n\nFull guide: https://sumlymoney.com/guides/balance-transfer-cards/"
+ },
+ {
+  "id": "xc23",
+  "date": "2027-01-20",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c23/s1.jpg",
+   "/home/claude/fbassets/car/c23/s2.jpg",
+   "/home/claude/fbassets/car/c23/s3.jpg",
+   "/home/claude/fbassets/car/c23/s4.jpg"
+  ],
+  "t1": "A family with 60,000 of income, a 200,000 mortgage and two young children needs how much life insurance?\n\nThe worked example gives 815,000.",
+  "t2": "The guide adds up income, debts and future costs, subtracts what the family already has, and then picks the term length.\n\nFull guide: https://sumlymoney.com/guides/term-life-insurance-for-young-families/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe23",
+  "date": "2027-01-20",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post46.jpg"
+  ],
+  "t1": "Extra payments on a student loan add up.\n\nHow much time do they take off?",
+  "t2": "Estimate your student loan payment and see how extra monthly payments cut interest and shorten your payoff time.\n\nTry the calculator: https://sumlymoney.com/student-loan-calculator/"
+ },
+ {
+  "id": "xm24",
+  "date": "2027-01-21",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post48.jpg"
+  ],
+  "t1": "Is that rental property actually a good deal?\n\nThe asking price will not tell you.",
+  "t2": "Calculate gross yield, net yield, monthly cash flow and cash-on-cash return for a rental or buy-to-let property.\n\nTry the calculator: https://sumlymoney.com/rental-yield-calculator/"
+ },
+ {
+  "id": "xc24",
+  "date": "2027-01-21",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c24/s1.jpg",
+   "/home/claude/fbassets/car/c24/s2.jpg",
+   "/home/claude/fbassets/car/c24/s3.jpg",
+   "/home/claude/fbassets/car/c24/s4.jpg"
+  ],
+  "t1": "Three cards, a 500 monthly budget and two payoff methods.\n\nThe avalanche costs about 1,230 in interest. What does the snowball cost?",
+  "t2": "About 1,350, with the first card gone in month 3. The guide compares both methods on the same three cards.\n\nFull guide: https://sumlymoney.com/guides/debt-avalanche-vs-snowball/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe24",
+  "date": "2027-01-21",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post47.jpg"
+  ],
+  "t1": "One number on your credit report moves fast.\n\nDo you know your credit utilization?",
+  "t2": "The guide explains what it is, how to calculate it, what a good ratio looks like, and the fastest ways to lower it before you apply for credit.\n\nFull guide: https://sumlymoney.com/guides/credit-utilization/"
+ },
+ {
+  "id": "xm25",
+  "date": "2027-01-22",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post49.jpg"
+  ],
+  "t1": "No credit history can feel like a locked door.\n\nHow do you build credit from zero?",
+  "t2": "The guide gives a first-year plan: secured cards, credit-builder loans, the UK electoral roll, and how long it takes to get a score.\n\nFull guide: https://sumlymoney.com/guides/build-credit-from-scratch/"
+ },
+ {
+  "id": "xc25",
+  "date": "2027-01-22",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c25/s1.jpg",
+   "/home/claude/fbassets/car/c25/s2.jpg",
+   "/home/claude/fbassets/car/c25/s3.jpg",
+   "/home/claude/fbassets/car/c25/s4.jpg"
+  ],
+  "t1": "On a 250,000 home, a 5% deposit is 12,500 and a 10% deposit is 25,000.\n\nWhat does the extra deposit do to the monthly payment?",
+  "t2": "About 73 less a month at the same rate, and often more because of rate bands. The guide also covers the Lifetime ISA and the costs on top.\n\nFull guide: https://sumlymoney.com/guides/uk-house-deposit/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe25",
+  "date": "2027-01-22",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post50.jpg"
+  ],
+  "t1": "Buying in Scotland or Wales?\n\nThe property tax is not the one used in England.",
+  "t2": "Calculate Land and Buildings Transaction Tax or Land Transaction Tax, with first-time buyer relief and higher rates for additional homes.\n\nTry the calculator: https://sumlymoney.com/lbtt-ltt-calculator/"
+ },
+ {
+  "id": "xm26",
+  "date": "2027-01-23",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post52.jpg"
+  ],
+  "t1": "A lower deductible costs more every month.\n\nWhen does a higher one make sense?",
+  "t2": "Compare a lower and a higher deductible (excess) and find your break-even chance of claiming.\n\nTry the calculator: https://sumlymoney.com/insurance-deductible-calculator/"
+ },
+ {
+  "id": "xc26",
+  "date": "2027-01-23",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c26/s1.jpg",
+   "/home/claude/fbassets/car/c26/s2.jpg",
+   "/home/claude/fbassets/car/c26/s3.jpg",
+   "/home/claude/fbassets/car/c26/s4.jpg"
+  ],
+  "t1": "Take-home pay of 3,000 a month. The 50/30/20 rule gives 1,500 to needs, 900 to wants and 600 to savings.\n\nWhat if rent takes 70%?",
+  "t2": "Change the split, for example to 70/10/20, and keep the idea. The guide shows what goes in each bucket.\n\nFull guide: https://sumlymoney.com/guides/50-30-20-budget-rule/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe26",
+  "date": "2027-01-23",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post51.jpg"
+  ],
+  "t1": "Do you know what you are paying for on your electricity bill?\n\nkWh, unit rate, standing charge, delivery.",
+  "t2": "The guide explains each term with worked examples for the US, UK and Canada, and what to check each month.\n\nFull guide: https://sumlymoney.com/guides/how-to-read-your-electricity-bill/"
+ },
+ {
+  "id": "xm27",
+  "date": "2027-01-24",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post53.jpg"
+  ],
+  "t1": "Do you need life insurance?\n\nFor some people the answer is yes. For others, not really.",
+  "t2": "The guide shows who usually needs it, who may not, and a simple way to work out a sensible amount.\n\nFull guide: https://sumlymoney.com/guides/do-i-need-life-insurance/"
+ },
+ {
+  "id": "xc27",
+  "date": "2027-01-24",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c27/s1.jpg",
+   "/home/claude/fbassets/car/c27/s2.jpg",
+   "/home/claude/fbassets/car/c27/s3.jpg",
+   "/home/claude/fbassets/car/c27/s4.jpg"
+  ],
+  "t1": "A parent needs about 800,000 of cover until the mortgage ends and the children are independent.\n\nTerm or whole life?",
+  "t2": "Term insurance is usually far cheaper for the same payout, and whole life suits lifelong needs. The guide compares both and lists what to ask before you buy.\n\nFull guide: https://sumlymoney.com/guides/term-vs-whole-life-insurance/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe27",
+  "date": "2027-01-24",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post54.jpg"
+  ],
+  "t1": "Your home may let you borrow against it.\n\nHow much, and what would it cost each month?",
+  "t2": "Estimate how much you could borrow with a HELOC or home equity loan, with the interest-only payment during the draw period and the payment once repayment starts.\n\nTry the calculator: https://sumlymoney.com/heloc-calculator/"
+ },
+ {
+  "id": "xm28",
+  "date": "2027-01-25",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post56.jpg"
+  ],
+  "t1": "Solar panels cost a lot up front.\n\nHow long until they pay for themselves?",
+  "t2": "Estimate your payback time using your system cost, electricity bill, incentives and price rises.\n\nTry the calculator: https://sumlymoney.com/solar-panel-payback-calculator/"
+ },
+ {
+  "id": "xc28",
+  "date": "2027-01-25",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c28/s1.jpg",
+   "/home/claude/fbassets/car/c28/s2.jpg",
+   "/home/claude/fbassets/car/c28/s3.jpg",
+   "/home/claude/fbassets/car/c28/s4.jpg"
+  ],
+  "t1": "A 15-year mortgage on 300,000 costs 717 a month more than a 30-year one.\n\nHow much interest does it save?",
+  "t2": "About 212,000, at 6.5% and principal and interest only. The guide compares both terms and a middle route with extra payments.\n\nFull guide: https://sumlymoney.com/guides/15-year-vs-30-year-mortgage/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe28",
+  "date": "2027-01-25",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post55.jpg"
+  ],
+  "t1": "Two rental properties. Which one earns more?\n\nYou need the right yield formula.",
+  "t2": "The guide covers the formulas for gross and net rental yield, a worked example with vacancy and costs, and what to include so you can compare properties fairly.\n\nFull guide: https://sumlymoney.com/guides/how-to-calculate-rental-yield/"
+ },
+ {
+  "id": "xm29",
+  "date": "2027-01-26",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post57.jpg"
+  ],
+  "t1": "Home solar has real advantages and real drawbacks.\n\nSee both before you decide.",
+  "t2": "The guide covers what incentives still exist in the US, UK and Canada, and a worked payback example you can test.\n\nFull guide: https://sumlymoney.com/guides/solar-panels-pros-and-cons/"
+ },
+ {
+  "id": "xc29",
+  "date": "2027-01-26",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c29/s1.jpg",
+   "/home/claude/fbassets/car/c29/s2.jpg",
+   "/home/claude/fbassets/car/c29/s3.jpg",
+   "/home/claude/fbassets/car/c29/s4.jpg"
+  ],
+  "t1": "Save 300 a month from age 25 at an assumed 6% and you have about 597,447 at 65.\n\nWhat if you start at 35?",
+  "t2": "About 301,355, roughly half, for a quarter less paid in. The guide also shows the monthly amount needed to catch up.\n\nFull guide: https://sumlymoney.com/guides/cost-of-waiting-to-invest/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe29",
+  "date": "2027-01-26",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post58.jpg"
+  ],
+  "t1": "How much life insurance does your family need?\n\nStart with what they would have to cover.",
+  "t2": "Estimate the cover you need using your income, debts, mortgage and future costs.\n\nTry the calculator: https://sumlymoney.com/life-insurance-calculator/"
+ },
+ {
+  "id": "xm30",
+  "date": "2027-01-27",
+  "time": "13:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post60.jpg"
+  ],
+  "t1": "Your home may hold more cash than you think.\n\nBut taking it out has a cost.",
+  "t2": "Work out how much cash you could take from your home, the new monthly payment with closing costs added, and how the interest compares with your current loan.\n\nTry the calculator: https://sumlymoney.com/cash-out-refinance-calculator/"
+ },
+ {
+  "id": "xc30",
+  "date": "2027-01-27",
+  "time": "16:00",
+  "images": [
+   "/home/claude/fbassets/car/c30/s1.jpg",
+   "/home/claude/fbassets/car/c30/s2.jpg",
+   "/home/claude/fbassets/car/c30/s3.jpg",
+   "/home/claude/fbassets/car/c30/s4.jpg"
+  ],
+  "t1": "A 3,000 card balance at 22% with the minimum payment takes 15 years to clear.\n\nWhat if you pay a fixed 85 each month instead?",
+  "t2": "4 years 10 months, and 2,560 less interest. The guide compares four ways to pay the same balance. The minimum rule here is an example.\n\nFull guide: https://sumlymoney.com/guides/credit-card-minimum-payment-trap/?utm_source=x&utm_medium=social&utm_campaign=carousel"
+ },
+ {
+  "id": "xe30",
+  "date": "2027-01-27",
+  "time": "19:00",
+  "images": [
+   "/home/claude/fbassets/cards45/post59.jpg"
+  ],
+  "t1": "What does home insurance actually cover?\n\nAnd what does it leave out?",
+  "t2": "The guide explains what it usually covers, what it leaves out, how replacement cost differs from actual cash value, and how to choose the right limits.\n\nFull guide: https://sumlymoney.com/guides/what-does-home-insurance-cover/"
+ }
+]
