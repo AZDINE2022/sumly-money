@@ -1,24 +1,25 @@
 {
- "note": "Updated by the weekly routine. Dates are the last day already done on each platform.",
- "produced_through": "2027-02-03",
- "next_pin_base": 75,
- "meta_scheduled_through": "2027-01-26",
- "meta_note": "27 Jan (p59, c30, p60) is done by the daily routine on 30 Dec. If it is not scheduled yet, do it first.",
- "x_scheduled_through": "2027-01-27",
- "pins_scheduled_through": "2027-01-28",
- "weeks": [
-  "weeks/2027-01-28.json"
- ],
- "last_run": null,
- "articles_covered": [
-  "money-checklist-2027",
-  "money-moves-by-age",
-  "which-account-first",
-  "money-basics-explained",
-  "monthly-money-routine",
-  "money-tips-for-retirees",
-  "money-tips-for-19-year-olds"
- ],
- "ads_campaign_note": "Extra ad creatives 30 Dec 2026 to 26 Jan 2027, already scheduled: Meta 22:00 (28), X threads 22:00 (28), Pinterest 17:00 and 21:00 (56, social-queue/ads-2026-12-30.pins.csv, uploaded 30 Dec). Never schedule these again. Threads two-part threads 20:00: 25 scheduled (30 Dec to 23 Jan); 24-26 Jan pending because Threads allows 25 scheduled (follow-up 2 Jan 2027).",
- "calculators_campaign_note": "29 calculator posts PREPARED, NOT scheduled (user will say when): calculators-2026-12-30.json (Meta, X, Threads texts) and calculators-2026-12-30.pins.csv; images public/pins/ig01-ig29.jpg. Dates inside are placeholders from 30 Dec; shift them to the real start before scheduling."
+  "note": "Updated by the weekly routine. Dates are the last day already done on each platform.",
+  "produced_through": "2027-02-03",
+  "next_pin_base": 75,
+  "meta_scheduled_through": "2027-01-26",
+  "meta_note": "27 Jan (p59, c30, p60) is done by the daily routine on 30 Dec. If it is not scheduled yet, do it first.",
+  "x_scheduled_through": "2027-01-27",
+  "pins_scheduled_through": "2027-01-28",
+  "weeks": [
+    "weeks/2027-01-28.json"
+  ],
+  "last_run": null,
+  "articles_covered": [
+    "money-checklist-2027",
+    "money-moves-by-age",
+    "which-account-first",
+    "money-basics-explained",
+    "monthly-money-routine",
+    "money-tips-for-retirees",
+    "money-tips-for-19-year-olds"
+  ],
+  "ads_campaign_note": "Extra ad creatives 30 Dec 2026 to 26 Jan 2027, already scheduled: Meta 22:00 (28), X threads 22:00 (28), Pinterest 17:00 and 21:00 (56, social-queue/ads-2026-12-30.pins.csv, uploaded 30 Dec). Never schedule these again. Threads two-part threads 20:00: 25 scheduled (30 Dec to 23 Jan); 24-26 Jan pending because Threads allows 25 scheduled (follow-up 2 Jan 2027).",
+  "calculators_campaign_note": "29 calculator posts PREPARED, NOT scheduled (user will say when): calculators-2026-12-30.json (Meta, X, Threads texts) and calculators-2026-12-30.pins.csv; images public/pins/ig01-ig29.jpg. Dates inside are placeholders from 30 Dec; shift them to the real start before scheduling.",
+  "stories_note": "Meta stories (FB+IG) SCHEDULED: 24 days, 2026-12-30 to 2027-01-22 at 11:00 Africa/Casablanca. Odd days = 3-frame calculator set, even days = single image. Do not schedule again."
 }
