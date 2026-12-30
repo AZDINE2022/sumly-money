@@ -24,12 +24,12 @@ Status: proposed on 30 Dec 2026, waiting for the owner's approval. Each batch is
 02-19 Assets and liabilities (approved, scheduled)
 02-22 A 30-day no-spend month (approved, scheduled)
 02-24 Managing money as a couple (approved, scheduled)
-02-26 First-time buyer costs: US, UK, Canada (drafted)
-03-01 Take-home pay on the same salary: US, UK, Canada (drafted)
-03-03 Income tax compared: US, UK, Canada (drafted)
-03-05 Employer pension match: US, UK, Canada (drafted)
-03-08 Lease or buy a car (drafted)
-03-10 New car or used car (drafted)
+02-26 First-time buyer costs: US, UK, Canada (approved, scheduled)
+03-01 Take-home pay on the same salary: US, UK, Canada (approved, scheduled)
+03-03 Income tax compared: US, UK, Canada (approved, scheduled)
+03-05 Employer pension match: US, UK, Canada (approved, scheduled)
+03-08 Lease or buy a car (approved, scheduled)
+03-10 New car or used car (approved, scheduled)
 03-12 What would you do with $50,000
 03-15 UK tax year end checklist (before 5 April)
 03-17 What to do with a tax refund
