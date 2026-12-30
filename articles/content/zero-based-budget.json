@@ -1,0 +1,123 @@
+{
+ "id": "zero-based-budget",
+ "il": "Zero budget",
+ "t": "Zero-based budget: give every dollar a job",
+ "h": "<div class='tip'><b>Key takeaway</b>A zero-based budget gives every dollar of take-home pay a job before the month starts, until income minus the plan equals zero. On $3,200 a month, that means all $3,200 has a named line, including savings.</div><figure class=\"fg2\"></figure><figure class=\"ph\" style=\"margin:16px 0\"><img src=\"/photos/savings.webp\" width=\"1080\" height=\"480\" alt=\"A young woman looking thoughtfully at a bicycle\" style=\"width:100%;height:auto;border-radius:16px\"></figure><p>Many budgets set limits for a few categories and leave the rest loose. A zero-based budget assigns the whole amount. The money left after bills goes to a line you chose, such as an emergency fund or a holiday, so you know what it is for before you spend it. This page shows the method with a full example.</p><h2>How do you make a zero-based budget?</h2><p>Start with the money that reaches your account in a month. Use take-home pay, after tax and payroll deductions. The <a href=\"#takehome\">take-home pay calculator</a> gives an estimate if you only know your salary. Add other regular income you can count on.</p><p>Then list every use for the money. Begin with rent or mortgage, utilities, food, transport and minimum debt payments. Add yearly bills divided by 12. Next come savings, extra debt payments and spending for enjoyment. Keep adjusting until the lines add up to your income.</p><p><b>One month on $3,200 of take-home pay</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Line</th><th scope=\"col\">Amount</th><th scope=\"col\">Share of income</th></tr></thead><tbody><tr><th scope=\"row\">Rent and utilities</th><td data-l=\"Amount\">$1,400</td><td data-l=\"Share of income\">44%</td></tr><tr><th scope=\"row\">Food</th><td data-l=\"Amount\">$400</td><td data-l=\"Share of income\">13%</td></tr><tr><th scope=\"row\">Transport</th><td data-l=\"Amount\">$250</td><td data-l=\"Share of income\">8%</td></tr><tr><th scope=\"row\">Minimum debt payments</th><td data-l=\"Amount\">$200</td><td data-l=\"Share of income\">6%</td></tr><tr><th scope=\"row\">Yearly bills set aside</th><td data-l=\"Amount\">$150</td><td data-l=\"Share of income\">5%</td></tr><tr><th scope=\"row\">Emergency fund</th><td data-l=\"Amount\">$300</td><td data-l=\"Share of income\">9%</td></tr><tr><th scope=\"row\">Everyday and fun spending</th><td data-l=\"Amount\">$500</td><td data-l=\"Share of income\">16%</td></tr><tr><th scope=\"row\">Total</th><td data-l=\"Amount\">$3,200</td><td data-l=\"Share of income\">100%</td></tr></tbody></table></div><figure class=\"ig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1080 960\" role=\"img\" aria-label=\"Where $3,200 goes before the month starts\"><rect width=\"1080\" height=\"960\" rx=\"32\" fill=\"#0F2640\"/><text x=\"50\" y=\"76\" font-size=\"46\" font-weight=\"800\" fill=\"#EAF1F8\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Where $3,200 goes before the month starts</text><text x=\"50\" y=\"154\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Rent and utilities</text><text x=\"1030\" y=\"154\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$1,400</text><rect x=\"50\" y=\"172\" width=\"980\" height=\"34\" rx=\"12\" fill=\"#6AA6FF\"/><text x=\"50\" y=\"274\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Spending and fun</text><text x=\"1030\" y=\"274\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$500</text><rect x=\"50\" y=\"292\" width=\"350\" height=\"34\" rx=\"12\" fill=\"#F5B544\"/><text x=\"50\" y=\"394\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Food</text><text x=\"1030\" y=\"394\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$400</text><rect x=\"50\" y=\"412\" width=\"280\" height=\"34\" rx=\"12\" fill=\"#6AA6FF\"/><text x=\"50\" y=\"514\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Emergency fund</text><text x=\"1030\" y=\"514\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$300</text><rect x=\"50\" y=\"532\" width=\"210\" height=\"34\" rx=\"12\" fill=\"#C6F432\"/><text x=\"50\" y=\"634\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Transport</text><text x=\"1030\" y=\"634\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$250</text><rect x=\"50\" y=\"652\" width=\"175\" height=\"34\" rx=\"12\" fill=\"#6AA6FF\"/><text x=\"50\" y=\"754\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Debt minimums</text><text x=\"1030\" y=\"754\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$200</text><rect x=\"50\" y=\"772\" width=\"140\" height=\"34\" rx=\"12\" fill=\"#F5B544\"/><text x=\"50\" y=\"874\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Yearly bills</text><text x=\"1030\" y=\"874\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$150</text><rect x=\"50\" y=\"892\" width=\"105\" height=\"34\" rx=\"12\" fill=\"#C6F432\"/></svg><figcaption>An example. Your own lines and amounts will differ.</figcaption></figure><h2>Track a month before you plan</h2><p>A plan built on guesses breaks in the first week. The CFPB publishes a spending tracker that asks you to record what you earn and everything you spend for a month. Your bank and card statements show most of it, and a note on your phone catches cash.</p><p>Sort the results into the lines you will use. Look for payments that surprised you. Those are the ones a first budget usually misses, such as an annual renewal or several small app charges.</p><h2>What happens when a line runs out</h2><p>A budget is a forecast, and forecasts miss. If food costs $460 in a month that planned $400, move $60 from another line the same day. Taking it from everyday spending keeps the total at $3,200. Writing the move down shows you which line was set too low.</p><p>After three months, change the lines that keep failing. A food line that runs over every time needs a higher number, and another line has to give up the difference.</p><h2>Handle yearly and irregular costs</h2><p>Insurance, school costs, gifts and car repairs arrive at odd times. Add them up for a year and divide by 12. A total of $1,800 needs $150 a month. Keep that money in a separate savings space so it does not get spent in a quiet month. The guide to <a href=\"#sinking-funds-for-yearly-bills\">sinking funds</a> works through this.</p><h2>If your income changes each month</h2><p>Plan with the lowest month you can reasonably expect. When more arrives, give the extra a job the day it lands: buffer first, then debt or goals. The guide to <a href=\"#budgeting-on-an-irregular-income\">an irregular income</a> shows a buffer account that evens out the months.</p><h2>Zero-based or 50/30/20</h2><p>The <a href=\"#50-30-20-budget-rule\">50/30/20 rule</a> splits pay into three broad groups and takes a few minutes. A zero-based budget takes longer and shows each line. It suits someone who wants to find money for a goal or who often reaches the end of the month unsure where it went. You can also start with three groups and add detail where spending surprises you.</p><h2>A zero balance does not mean an empty account</h2><p>The zero is on paper. Every dollar has a job, and some of those jobs are saving. Keep a small cushion in your current account, for example $100, as its own line, so a payment that clears early does not send you into an overdraft.</p><h2>A worked change mid-month</h2><p>Suppose a $90 car repair arrives on the 12th and no line covers it. You could take $50 from fun spending and $40 from this month’s emergency contribution. The contribution falls from $300 to $260, and the total stays at $3,200. Next month, a small car repair line of $40 would cover $480 over a year.</p><h2>Couples and shared homes</h2><p>Two people can build one budget for shared costs and keep separate lines for personal spending. Agree the amounts together and look at them on the same day each month. The guide to <a href=\"#money-as-a-couple\">money as a couple</a> compares three ways to split bills.</p><h2>Common mistakes</h2><p>People often budget gross salary, which is money they never receive. Others forget yearly bills or plan no spending for enjoyment, then give up after two weeks. Some copy another person’s percentages when their rent is very different. Use your own statements and leave room for ordinary life.</p><h2>Your first budget in one evening</h2><ul><li>Write your monthly take-home pay at the top.</li><li>List fixed bills from your last statement.</li><li>Divide yearly costs by 12 and add them.</li><li>Set food, transport and everyday spending from last month.</li><li>Give what is left to savings or debt until the total matches your income.</li></ul><p>Check it once a week for the first month. Ten minutes is enough: compare what you spent with each line and move money where needed.</p><h2>Related guides and tools</h2><p>Set a savings line with the <a href=\"#goal\">savings goal calculator</a> and plan card balances with the <a href=\"#debt\">debt payoff calculator</a>.</p><p>Read <a href=\"#monthly-money-routine\">a monthly money routine</a>, <a href=\"#pay-yourself-first\">pay yourself first</a>, <a href=\"#emergency-fund\">how to build an emergency fund</a> and <a href=\"#how-to-save-200-dollars-a-month\">where $200 a month can come from</a>.</p><h2>What this leaves out</h2><p>Budgeting apps and bank tools differ in how they sort spending. The example is for one adult and ignores benefits and tax credits that vary by country.</p><h2>How I checked the numbers</h2><p>The tracking advice follows the CFPB spending tracker and its note on separating needs from wants. I calculated the example lines and shares, rounded to whole percentages.</p><p>This guide is general information to help you understand and compare your options. For your own situation, a qualified adviser can review the details.</p><h2>Common questions</h2><h3>What does zero-based budgeting mean?</h3><p>Income minus everything you have planned equals zero. Savings counts as one of the plans.</p><h3>Is a zero-based budget good for beginners?</h3><p>It can be. Start with a few lines and add detail after the first month.</p><h3>What do I do with money left over?</h3><p>Give it a job the same day, such as the emergency fund or an extra debt payment.</p><h3>How often should I update it?</h3><p>Make a new plan before each month and check it weekly at first.</p>",
+ "tools": [
+  "goal",
+  "takehome",
+  "debt"
+ ],
+ "src": [
+  "CFPBTRK",
+  "CFPBSPND"
+ ],
+ "dt": [
+  "Zero budget",
+  "coins",
+  "steps"
+ ],
+ "seo": [
+  "Zero-Based Budget: How to Make One, With an Example",
+  "How to make a zero-based budget: give every dollar of take-home pay a job, with a full monthly example on $3,200 and what to do when a line runs out.",
+  "zero-based budget; how to budget; give every dollar a job"
+ ],
+ "ig": {
+  "title": "A zero-based budget",
+  "sub": "$3,200 a month",
+  "file": "zero-based-budget",
+  "secs": [
+   {
+    "t": "bars",
+    "head": "Where it goes",
+    "bw": 300,
+    "items": [
+     [
+      "Home",
+      1400,
+      "BL",
+      "$1,400"
+     ],
+     [
+      "Fun",
+      500,
+      "AM",
+      "$500"
+     ],
+     [
+      "Savings",
+      450,
+      "LI",
+      "$450"
+     ],
+     [
+      "Travel, debt",
+      450,
+      "BL",
+      "$450"
+     ],
+     [
+      "Food",
+      400,
+      "BL",
+      "$400"
+     ]
+    ]
+   },
+   {
+    "t": "stats",
+    "head": "Three steps",
+    "items": [
+     [
+      "1",
+      [
+       "List",
+       "income"
+      ],
+      "LI"
+     ],
+     [
+      "2",
+      [
+       "Give each",
+       "dollar a job"
+      ],
+      "BL"
+     ]
+    ]
+   }
+  ],
+  "strip": [
+   "Plan it first,",
+   "then spend."
+  ],
+  "cap": "Example figures."
+ },
+ "og": {
+  "kicker": "Saving and retirement",
+  "title": "Zero budget",
+  "sub": "Every dollar has a job.",
+  "num": "0",
+  "line": "left unplanned",
+  "fs": 84
+ },
+ "seq": 52,
+ "date": "2027-04-02",
+ "c": 3,
+ "verified_numbers": {
+  "3,200": "sumly calculation",
+  "1,400": "sumly calculation",
+  "400": "sumly calculation",
+  "250": "sumly calculation",
+  "200": "sumly calculation",
+  "150": "sumly calculation",
+  "300": "sumly calculation",
+  "500": "sumly calculation",
+  "100%": "sumly calculation",
+  "460": "sumly calculation",
+  "1,800": "sumly calculation",
+  "100": "sumly calculation",
+  "260": "sumly calculation",
+  "480": "sumly calculation"
+ }
+}
