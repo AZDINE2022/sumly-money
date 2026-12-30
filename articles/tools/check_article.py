@@ -54,6 +54,7 @@ def check(id_):
         if sec['t'] not in IG_TYPES: P.append('ig section type ' + sec['t'])
     for sec in a['ig']['secs']:
         if sec['t'] == 'line' and not all(isinstance(y, (int, float)) for y in sec.get('yticks', [])): P.append('ig line yticks must be plain numbers')
+    if a['date'] >= '2027-01-01' and re.search(r'\b(and not|not only|not just)\b', re.sub('<[^>]+>', ' ', h)): P.append('style: state what is true instead of "and not", "not only" or "not just"')
     if len(a['ig']['secs']) < 2: P.append('ig needs at least 2 sections')
     for k in 'num line sub kicker'.split():
         if k not in a['og']: P.append('og missing ' + k)

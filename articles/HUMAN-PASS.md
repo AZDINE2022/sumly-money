@@ -39,3 +39,11 @@ EXAMPLE
 Before: "Experts agree that saving is crucial. It's not about earning more, it's about keeping more, serving as a game-changer for your future."
 After: "Keeping more of each paycheck matters more than earning a little extra. [Add the real figure and where it comes from.]"
 (The brackets mark where a real fact goes. Replace this example with a paragraph of your own writing. A real sample teaches more than any rule.)
+
+ADDED 30 DECEMBER 2026 (owner's instruction for every article)
+- Do not write "X and not Y" or "X, not Y" either. State what is true.
+- Review the draft as an editor reading another writer's text.
+- Delete any sentence you would not say to a person sitting in front of you.
+- Give the reader the facts, the figures and the source before writing around them.
+- When a fact is missing, research it. If it cannot be confirmed, leave the claim out.
+- Show the effect with a number where one exists.
