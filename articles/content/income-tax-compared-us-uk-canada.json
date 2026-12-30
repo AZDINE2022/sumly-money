@@ -1,0 +1,119 @@
+{
+ "id": "income-tax-compared-us-uk-canada",
+ "il": "Income tax compared",
+ "t": "Income tax compared: US, UK and Canada",
+ "h": "<div class='tip'><b>Key takeaway</b>National income tax takes a smaller share at 40,000 than at 150,000 in all three countries. At 80,000 the estimate is $8,490 in the US, £19,432 in England and C$9,918 in Canada.</div><figure class=\"fg2\"></figure><figure class=\"ph\" style=\"margin:16px 0\"><img src=\"/photos/cards.webp\" width=\"1080\" height=\"480\" alt=\"A man holding a bank card and thinking\" style=\"width:100%;height:auto;border-radius:16px\"></figure><p>All three countries tax income in bands, and each band has its own rate. The bands, the tax-free amounts and the local taxes differ. This page shows income tax alone at four salaries, so payroll contributions are kept out of the main table.</p><h2>How does income tax compare?</h2><p><b>Estimated income tax a year, single worker</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Salary</th><th scope=\"col\">US 2027</th><th scope=\"col\">England 2026/27</th><th scope=\"col\">Canada 2027</th></tr></thead><tbody><tr><th scope=\"row\">40,000</th><td data-l=\"US 2027\">$2,552</td><td data-l=\"England 2026/27\">£5,486</td><td data-l=\"Canada 2027\">C$3,021</td></tr><tr><th scope=\"row\">60,000</th><td data-l=\"US 2027\">$4,952</td><td data-l=\"England 2026/27\">£11,432</td><td data-l=\"Canada 2027\">C$5,821</td></tr><tr><th scope=\"row\">80,000</th><td data-l=\"US 2027\">$8,490</td><td data-l=\"England 2026/27\">£19,432</td><td data-l=\"Canada 2027\">C$9,918</td></tr><tr><th scope=\"row\">150,000</th><td data-l=\"US 2027\">$24,375</td><td data-l=\"England 2026/27\">£53,703</td><td data-l=\"Canada 2027\">C$25,914</td></tr></tbody></table></div><figure class=\"ig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1080 480\" role=\"img\" aria-label=\"Income tax on 80,000, share of salary\"><rect width=\"1080\" height=\"480\" rx=\"32\" fill=\"#0F2640\"/><text x=\"50\" y=\"76\" font-size=\"46\" font-weight=\"800\" fill=\"#EAF1F8\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Income tax on 80,000, share of salary</text><text x=\"50\" y=\"154\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">US</text><text x=\"1030\" y=\"154\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">10.6%</text><rect x=\"50\" y=\"172\" width=\"427\" height=\"34\" rx=\"12\" fill=\"#6AA6FF\"/><text x=\"50\" y=\"274\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Canada</text><text x=\"1030\" y=\"274\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">12.4%</text><rect x=\"50\" y=\"292\" width=\"500\" height=\"34\" rx=\"12\" fill=\"#F5B544\"/><text x=\"50\" y=\"394\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">England</text><text x=\"1030\" y=\"394\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">24.3%</text><rect x=\"50\" y=\"412\" width=\"980\" height=\"34\" rx=\"12\" fill=\"#C6F432\"/></svg><figcaption>National or federal income tax only.</figcaption></figure><h2>The tax-free amount</h2><p><b>Income not taxed at the start</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Country</th><th scope=\"col\">Name</th><th scope=\"col\">Amount</th></tr></thead><tbody><tr><th scope=\"row\">US</th><td data-l=\"Name\">Standard deduction, single</td><td data-l=\"Amount\">$16,600</td></tr><tr><th scope=\"row\">England</th><td data-l=\"Name\">Personal allowance</td><td data-l=\"Amount\">£12,570</td></tr><tr><th scope=\"row\">Canada</th><td data-l=\"Name\">Federal basic personal amount</td><td data-l=\"Amount\">up to C$16,879</td></tr></tbody></table></div><p>The US deducts its amount from income before the bands. Canada applies it as a credit at the lowest rate. The UK allowance shrinks by £1 for every £2 of income above £100,000, so it is gone at £125,140.</p><h2>The bands</h2><p><b>Main income tax rates</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Country</th><th scope=\"col\">Rates</th><th scope=\"col\">Number of bands</th></tr></thead><tbody><tr><th scope=\"row\">US federal</th><td data-l=\"Rates\">10% to 37%</td><td data-l=\"Number of bands\">7</td></tr><tr><th scope=\"row\">England</th><td data-l=\"Rates\">20%, 40%, 45%</td><td data-l=\"Number of bands\">3</td></tr><tr><th scope=\"row\">Canada federal</th><td data-l=\"Rates\">14% to 33%</td><td data-l=\"Number of bands\">5</td></tr></tbody></table></div><p>A higher band only taxes the income inside it. A pay rise that moves you into a new band does not raise the tax on the money below. The guide to <a href=\"#income-tax-brackets-explained\">income tax brackets</a> works through this with numbers.</p><h2>What the table leaves out</h2><p>US states set their own income taxes, and some have none. Canadian provinces add a second layer that is often as large as the federal one at middle incomes. Scotland has separate bands. A table of national tax alone therefore favours Canada and parts of the US.</p><p>Payroll contributions come on top: Social Security and Medicare, National Insurance, or CPP and EI. They are listed in the guide on <a href=\"#same-salary-take-home-us-uk-canada\">take-home pay on the same salary</a>.</p><h2>Where England rises fastest</h2><p>The 40% band starts above £50,270. Between £100,000 and £125,140 the loss of the allowance pushes the effective rate on each extra pound to 60%. A pension contribution can lower the income counted, which is why many people in that range look at it closely.</p><h2>One salary, step by step</h2><p>Take 80,000. In the US, $16,600 is deducted and $63,400 is taxed: 10% on the first $12,800, 12% up to $52,025 and 22% on the rest. In England, £12,570 is free, £37,700 is taxed at 20% and £29,730 at 40%.</p><p>In Canada, the first C$60,044 is taxed at 14% and the rest at 20.5%, then the basic personal and employment credits come off. The three results are $8,490, £19,432 and C$9,918.</p><h2>From one salary to the next</h2><p><b>Extra income tax when salary doubles from 40,000 to 80,000</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Country</th><th scope=\"col\">Tax at 40,000</th><th scope=\"col\">Tax at 80,000</th></tr></thead><tbody><tr><th scope=\"row\">US</th><td data-l=\"Tax at 40,000\">$2,552</td><td data-l=\"Tax at 80,000\">$8,490</td></tr><tr><th scope=\"row\">England</th><td data-l=\"Tax at 40,000\">£5,486</td><td data-l=\"Tax at 80,000\">£19,432</td></tr><tr><th scope=\"row\">Canada</th><td data-l=\"Tax at 40,000\">C$3,021</td><td data-l=\"Tax at 80,000\">C$9,918</td></tr></tbody></table></div><p>In each country the tax more than triples while the salary doubles. The reason is that the added income falls into higher bands, while the tax-free amount stays the same.</p><h2>Ways people lower taxable income</h2><ul><li>Contributing to a workplace pension, 401(k) or RRSP.</li><li>Using tax-free accounts for savings growth, such as an ISA or TFSA.</li><li>Claiming credits and reliefs that apply to you.</li><li>Keeping records of deductible expenses where the rules allow.</li></ul><p>Each has limits and conditions. An accountant or the tax authority can confirm what applies to you.</p><h2>Read your own numbers</h2><p>Take last year’s return or your latest payslip and find the taxable income. Compare the tax with the estimate here. A large gap often points to a local tax, a benefit taxed as income or a missed relief.</p><h2>Before a pay rise or a second job</h2><p>Estimate the tax on the old and the new total and subtract one from the other. That difference is the tax on the extra pay. A second job can have tax withheld at a rate that does not match your total income, so check after a few months and correct the code or the form your employer holds.</p><h2>Deadlines differ</h2><p>The US and Canadian tax years follow the calendar. The UK tax year runs from 6 April to 5 April. A contribution or a claim made a day late can fall into the next year, so note the dates that apply to you.</p><h2>Keep the estimate current</h2><p>Bands and allowances change most years. Return to the figures when a new tax year starts in your country and run your salary again.</p><h2>Why the shares rise with pay</h2><p>The first slice of income is not taxed, and each later slice is taxed at its own rate. At 40,000 much of the salary sits in the tax-free and lowest bands. At 150,000 far more of it sits in higher bands. This is what people mean by a progressive tax.</p><h2>Compare with care</h2><p>A lower tax bill does not tell you which country leaves you better off. Health care, university fees, childcare and public pensions are paid for in different ways. Count the costs you would pay yourself before drawing a conclusion.</p><h2>Related guides and tools</h2><p>Estimate your own figure with the <a href=\"#takehome\">take-home pay calculator</a>. A pension contribution can be tested in the <a href=\"#retirement\">retirement calculator</a> and its growth in the <a href=\"#compound\">compound interest calculator</a>.</p><p>Read <a href=\"#gross-pay-vs-net-pay\">gross pay and net pay</a>, <a href=\"#60000-vs-100000-salary-take-home-pay\">two salaries compared</a>, <a href=\"#isa-vs-pension\">ISA or pension</a>, <a href=\"#roth-vs-traditional-ira\">Roth or traditional IRA</a>, <a href=\"#tfsa-vs-rrsp\">TFSA or RRSP</a> and <a href=\"#money-changes-2027-us-uk-canada\">what changes in 2027</a>.</p><h2>What this leaves out</h2><p>The figures are estimates for employment income of a single person with no children and no other reliefs. State, provincial, Scottish and local taxes are excluded.</p><h2>How I checked the numbers</h2><p>US bands and the standard deduction come from the IRS release for 2027, UK rates from GOV.UK and Canadian amounts from the Canada Revenue Agency payroll formulas. I computed each result from those figures.</p><p>This guide is general information to help you understand and compare your options. For your own situation, a qualified adviser can review the details.</p><h2>Common questions</h2><h3>Does a pay rise ever reduce take-home pay?</h3><p>Ordinary band rates do not cause that, since only the extra income is taxed at the higher rate. Benefits with income limits can.</p><h3>Which country taxes income the least?</h3><p>It depends on the salary and on where you live inside the country.</p><h3>What is a marginal rate?</h3><p>The rate on your next unit of income.</p><h3>Is England the same as the whole UK?</h3><p>No. Scotland sets its own income tax bands.</p>",
+ "tools": [
+  "takehome",
+  "retirement",
+  "compound"
+ ],
+ "src": [
+  "IRSINF",
+  "GOVITR",
+  "CRAPAY"
+ ],
+ "dt": [
+  "Income tax",
+  "percent",
+  "scale"
+ ],
+ "seo": [
+  "Income Tax Compared: US, UK and Canada",
+  "Estimated income tax at 40,000 to 150,000 in the US, England and Canada, with tax-free amounts, band rates and what national figures leave out.",
+  "income tax comparison US UK Canada; tax brackets 2027; tax on 80000"
+ ],
+ "ig": {
+  "title": "Income tax at 80,000",
+  "sub": "National tax only",
+  "file": "income-tax-compared-us-uk-canada",
+  "secs": [
+   {
+    "t": "bars",
+    "head": "Tax a year, local currency",
+    "bw": 300,
+    "items": [
+     [
+      "US 2027",
+      8490,
+      "BL",
+      "$8,490"
+     ],
+     [
+      "England 26/27",
+      19432,
+      "LI",
+      "£19,432"
+     ],
+     [
+      "Canada 2027",
+      9918,
+      "AM",
+      "C$9,918"
+     ]
+    ]
+   },
+   {
+    "t": "list",
+    "head": "Not included",
+    "items": [
+     "US state tax",
+     "Canadian provincial tax",
+     "Scottish bands",
+     "Payroll contributions"
+    ]
+   }
+  ],
+  "strip": [
+   "Check where you",
+   "live too."
+  ],
+  "cap": "Single worker, estimate."
+ },
+ "og": {
+  "kicker": "Saving and retirement",
+  "title": "Income tax",
+  "sub": "Three systems side by side.",
+  "num": "80,000",
+  "line": "salary compared",
+  "fs": 84
+ },
+ "seq": 39,
+ "date": "2027-03-03",
+ "c": 3,
+ "verified_numbers": {
+  "40,000": "sumly calculation",
+  "150,000": "sumly calculation",
+  "80,000": "sumly calculation",
+  "8,490": "sumly calculation",
+  "19,432": "sumly calculation",
+  "9,918": "sumly calculation",
+  "2,552": "sumly calculation",
+  "5,486": "sumly calculation",
+  "3,021": "sumly calculation",
+  "60,000": "sumly calculation",
+  "4,952": "sumly calculation",
+  "11,432": "sumly calculation",
+  "5,821": "sumly calculation",
+  "24,375": "sumly calculation",
+  "53,703": "sumly calculation",
+  "25,914": "sumly calculation",
+  "10.6%": "sumly calculation",
+  "12.4%": "sumly calculation",
+  "24.3%": "sumly calculation",
+  "16,600": "sumly calculation",
+  "12,570": "sumly calculation",
+  "16,879": "sumly calculation",
+  "100,000": "https://www.gov.uk/income-tax-rates",
+  "125,140": "https://www.gov.uk/income-tax-rates",
+  "50,270": "https://www.gov.uk/income-tax-rates",
+  "63,400": "sumly calculation",
+  "12,800": "sumly calculation",
+  "52,025": "sumly calculation",
+  "37,700": "sumly calculation",
+  "29,730": "sumly calculation",
+  "60,044": "sumly calculation",
+  "20.5%": "sumly calculation",
+  "401": "sumly calculation"
+ }
+}
