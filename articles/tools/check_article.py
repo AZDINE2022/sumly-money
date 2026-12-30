@@ -52,6 +52,8 @@ def check(id_):
     if not (len(seo) == 3 and len(seo[0]) <= 72 and 70 <= len(seo[1]) <= 170): P.append('seo: title <=72 chars, description 70 to 170 chars, 3 items (title, description, keywords)')
     for sec in a['ig']['secs']:
         if sec['t'] not in IG_TYPES: P.append('ig section type ' + sec['t'])
+    for sec in a['ig']['secs']:
+        if sec['t'] == 'line' and not all(isinstance(y, (int, float)) for y in sec.get('yticks', [])): P.append('ig line yticks must be plain numbers')
     if len(a['ig']['secs']) < 2: P.append('ig needs at least 2 sections')
     for k in 'num line sub kicker'.split():
         if k not in a['og']: P.append('og missing ' + k)

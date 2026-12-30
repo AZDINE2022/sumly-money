@@ -18,12 +18,12 @@ Status: proposed on 30 Dec 2026, waiting for the owner's approval. Each batch is
 02-05 Money rules of thumb, tested (approved, scheduled)
 02-08 Five hidden costs of buying a home (approved, scheduled)
 02-10 Pay yourself first (approved, scheduled)
-02-12 The 52-week saving challenge
-02-15 Money in your 30s
-02-17 Save $10,000 in 12 months
-02-19 Assets and liabilities
-02-22 A 30-day no-spend month
-02-24 Managing money as a couple
+02-12 The 52-week saving challenge (drafted)
+02-15 Money in your 30s (drafted)
+02-17 Save $10,000 in 12 months (drafted)
+02-19 Assets and liabilities (drafted)
+02-22 A 30-day no-spend month (drafted)
+02-24 Managing money as a couple (drafted)
 02-26 First-time buyer costs: US, UK, Canada
 03-01 Take-home pay on the same salary: US, UK, Canada
 03-03 Income tax compared: US, UK, Canada
