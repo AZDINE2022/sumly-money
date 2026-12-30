@@ -42,12 +42,12 @@ Status: proposed on 30 Dec 2026, waiting for the owner's approval. Each batch is
 
 # April to June 2027
 Titles proposed on 30 Dec 2026. Each batch is published only after the owner approves it in chat.
-04-02 zero-based-budget (drafted)
-04-05 envelope-budgeting-method (drafted)
-04-07 needs-vs-wants (drafted)
-04-09 how-to-stop-impulse-buying (drafted)
-04-12 lifestyle-inflation (drafted)
-04-14 cancel-unused-subscriptions (drafted)
+04-02 zero-based-budget (approved, scheduled)
+04-05 envelope-budgeting-method (approved, scheduled)
+04-07 needs-vs-wants (approved, scheduled)
+04-09 how-to-stop-impulse-buying (approved, scheduled)
+04-12 lifestyle-inflation (approved, scheduled)
+04-14 cancel-unused-subscriptions (approved, scheduled)
 04-16 Grocery budget
 04-19 How buy now pay later works
 04-21 What to do if you cannot pay a bill
