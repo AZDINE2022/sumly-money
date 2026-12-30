@@ -1,0 +1,115 @@
+{
+ "id": "how-credit-card-interest-is-calculated",
+ "il": "Card interest",
+ "t": "How credit card interest is calculated",
+ "h": "<div class='tip'><b>Key takeaway</b>Most card issuers charge interest daily on your balance. At 22.99% APR, a $3,000 balance costs about $1.89 a day, or about $57 in a 30 day cycle.</div><figure class=\"fg2\"></figure><figure class=\"ph\" style=\"margin:16px 0\"><img src=\"/photos/cards.webp\" width=\"1080\" height=\"480\" alt=\"A man holding a bank card and thinking\" style=\"width:100%;height:auto;border-radius:16px\"></figure><p>The APR on a card statement is a yearly rate, yet interest is usually worked out every day. Knowing the steps lets you check a charge and see why the date of a payment matters.</p><h2>How is credit card interest calculated?</h2><p>First, the issuer turns the APR into a daily periodic rate by dividing it by 365, or by 360 with some issuers. At 22.99% and 365 days, the daily rate is about 0.063%. Next, it multiplies that rate by the balance for each day. Many issuers use the average daily balance for the billing cycle.</p><p><b>A 30 day cycle at 22.99%</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Step</th><th scope=\"col\">Figure</th></tr></thead><tbody><tr><th scope=\"row\">Average daily balance</th><td data-l=\"Figure\">$3,000</td></tr><tr><th scope=\"row\">Daily rate</th><td data-l=\"Figure\">0.063%</td></tr><tr><th scope=\"row\">Interest per day</th><td data-l=\"Figure\">$1.89</td></tr><tr><th scope=\"row\">Interest for 30 days</th><td data-l=\"Figure\">$56.69</td></tr></tbody></table></div><h2>What is the average daily balance?</h2><p>Add the balance at the end of each day in the cycle and divide by the number of days. Suppose you owe $3,000 for the first 15 days and pay $1,000 on day 16. The balance is $2,000 for the other 15 days. The average is $2,500, and interest is about $47.24 instead of $56.69. An earlier payment lowers the average more.</p><h2>The grace period</h2><p>Many cards charge no interest on purchases if you pay the statement balance in full by the due date. If you carry a balance, you usually lose that period, and new purchases start to collect interest at once. Paying in full again may take a cycle or two before the grace period returns. Your card agreement gives the exact rule.</p><h2>Different rates on one card</h2><p>Purchases, cash advances and balance transfers can each have their own APR. Cash advances often start charging from the day you take them and carry a fee. A missed payment can raise the rate. In the US, when you pay more than the minimum, the extra generally goes to the balance with the highest rate first.</p><h2>What a fixed payment does</h2><p>The minimum payment is often small compared with the interest. With a $3,000 balance at 22.99% and no new spending, the results for three fixed payments are below. The calculation adds interest monthly.</p><p><b>Paying off $3,000 at 22.99%</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Monthly payment</th><th scope=\"col\">Months</th><th scope=\"col\">Total interest</th></tr></thead><tbody><tr><th scope=\"row\">$90</th><td data-l=\"Months\">54</td><td data-l=\"Total interest\">$1,827</td></tr><tr><th scope=\"row\">$150</th><td data-l=\"Months\">26</td><td data-l=\"Total interest\">$819</td></tr><tr><th scope=\"row\">$300</th><td data-l=\"Months\">12</td><td data-l=\"Total interest\">$363</td></tr></tbody></table></div><figure class=\"ig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1080 480\" role=\"img\" aria-label=\"Total interest on $3,000\"><rect width=\"1080\" height=\"480\" rx=\"32\" fill=\"#0F2640\"/><text x=\"50\" y=\"76\" font-size=\"46\" font-weight=\"800\" fill=\"#EAF1F8\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Total interest on $3,000</text><text x=\"50\" y=\"154\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$90 a month</text><text x=\"1030\" y=\"154\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$1,827</text><rect x=\"50\" y=\"172\" width=\"980\" height=\"34\" rx=\"12\" fill=\"#F5B544\"/><text x=\"50\" y=\"274\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$150 a month</text><text x=\"1030\" y=\"274\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$819</text><rect x=\"50\" y=\"292\" width=\"439\" height=\"34\" rx=\"12\" fill=\"#6AA6FF\"/><text x=\"50\" y=\"394\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$300 a month</text><text x=\"1030\" y=\"394\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$363</text><rect x=\"50\" y=\"412\" width=\"195\" height=\"34\" rx=\"12\" fill=\"#C6F432\"/></svg><figcaption>No new purchases, interest added monthly.</figcaption></figure><h2>How to pay less</h2><ul><li>Pay the statement balance in full when you can.</li><li>Pay early in the cycle if you carry a balance.</li><li>Stop new spending on a card with a balance.</li><li>Ask your issuer for a lower rate.</li><li>Compare a balance transfer offer, including its fee and end date.</li></ul><h2>Check your statement</h2><p>Look for the APR for each type of balance, the number of days in the cycle and the interest charged. Multiply the daily rate by your average balance and the days. A small difference can come from rounding or the order of transactions. Ask the issuer to explain a large one.</p><h2>A balance transfer example</h2><p>A transfer to a card with a 0% offer for 12 months and a 3% fee costs $90 on $3,000. To clear $3,090 in 12 months you would pay about $258 a month. Miss that pace and the rate after the offer applies to what is left.</p><h2>A few words about other countries</h2><p>Card agreements in the UK and Canada also state how interest is charged, often daily or monthly, with their own grace periods. The method above helps you read them, and the agreement decides the detail.</p><h2>If you cannot pay</h2><p>Call the issuer early and ask about hardship options. Free debt advice is available from nonprofit services in the US, the UK and Canada. Paying at least the minimum on time protects your credit record while you make a plan.</p><h2>Set up a safety net against late fees</h2><p>Turn on an automatic payment for at least the minimum, then pay extra by hand. Put the due date in your calendar a few days early. A late payment can add a fee and may change your rate, so the automatic payment is worth the two minutes it takes to set up.</p><h2>Cash withdrawals and fees</h2><p>Taking cash on a credit card is usually one of the dearest ways to borrow. There is often a fee on the day, a higher rate and no grace period. Buying foreign currency or some gambling payments may be treated the same way. Read the list in your agreement before you use the card for them.</p><h2>A monthly check</h2><p>Once a month, write down the balance, the interest charged and the amount you paid. Watching the interest figure fall is a simple way to see whether the plan is working. If it does not fall, new spending or a higher rate is usually the reason.</p><h2>Why the date you buy matters</h2><p>When you carry a balance, a large purchase early in the cycle stays in the daily average for longer than one made at the end. It costs more interest in that cycle. When you pay in full each month and keep the grace period, the date changes the time you have to pay, and no interest is charged.</p><h2>Related guides and tools</h2><p>Plan the payoff in the <a href=\"#debt\">credit card payoff calculator</a> and compare a loan in the <a href=\"#loan\">loan calculator</a>. Once the card is clear, set a target in the <a href=\"#goal\">savings goal calculator</a>.</p><p>Read <a href=\"#credit-card-minimum-payment-trap\">the minimum payment trap</a>, <a href=\"#balance-transfer-cards\">balance transfer cards</a>, <a href=\"#personal-loan-vs-credit-card\">loan or card</a>, <a href=\"#debt-avalanche-vs-snowball\">avalanche or snowball</a> and <a href=\"#credit-utilization\">credit utilisation</a>.</p><h2>What this leaves out</h2><p>Fees, penalty rates and promotional terms are set by each card agreement. Some cards use methods other than the average daily balance.</p><h2>How I checked the numbers</h2><p>The daily rate and grace period rules come from the Consumer Financial Protection Bureau. I calculated the examples, using 365 days and monthly interest for the payoff table.</p><p>This guide is general information to help you understand and compare your options. For your own situation, a qualified adviser can review the details.</p><h2>Common questions</h2><h3>Is interest charged if I pay in full?</h3><p>On purchases, usually not, when your card has a grace period.</p><h3>Why was I charged after paying off the balance?</h3><p>Interest can build between the statement date and the day your payment arrives.</p><h3>Does paying twice a month help?</h3><p>Yes, if it lowers the average daily balance while you carry one.</p><h3>Is the APR the same as the daily rate?</h3><p>No. The daily rate is the APR divided by 365 or 360.</p>",
+ "tools": [
+  "debt",
+  "loan",
+  "goal"
+ ],
+ "src": [
+  "CFPBAPR",
+  "CFPBDPR"
+ ],
+ "dt": [
+  "Card interest",
+  "percent",
+  "clock"
+ ],
+ "seo": [
+  "How Credit Card Interest Is Calculated, Step by Step",
+  "The daily periodic rate, average daily balance and grace period explained, with a $3,000 example at 22.99% and three payment plans.",
+  "how credit card interest is calculated; daily periodic rate; average daily balance"
+ ],
+ "ig": {
+  "title": "Card interest",
+  "sub": "$3,000 at 22.99% APR",
+  "file": "how-credit-card-interest-is-calculated",
+  "secs": [
+   {
+    "t": "bars",
+    "head": "Total interest",
+    "bw": 300,
+    "items": [
+     [
+      "$90/month",
+      1827,
+      "AM",
+      "$1,827"
+     ],
+     [
+      "$150/month",
+      819,
+      "BL",
+      "$819"
+     ],
+     [
+      "$300/month",
+      363,
+      "LI",
+      "$363"
+     ]
+    ]
+   },
+   {
+    "t": "stats",
+    "head": "Daily",
+    "items": [
+     [
+      "0.063%",
+      [
+       "Daily",
+       "rate"
+      ],
+      "LI"
+     ],
+     [
+      "$1.89",
+      [
+       "Interest",
+       "per day"
+      ],
+      "BL"
+     ]
+    ]
+   }
+  ],
+  "strip": [
+   "Pay early,",
+   "pay in full."
+  ],
+  "cap": "Example figures."
+ },
+ "og": {
+  "kicker": "Loans, debt and credit",
+  "title": "Card interest",
+  "sub": "Worked out day by day.",
+  "num": "365",
+  "line": "days in the daily rate",
+  "fs": 84
+ },
+ "seq": 48,
+ "date": "2027-03-24",
+ "c": 1,
+ "verified_numbers": {
+  "22.99%": "sumly calculation",
+  "3,000": "sumly calculation",
+  "1.89": "sumly calculation",
+  "365": "sumly calculation",
+  "360": "sumly calculation",
+  "0.063%": "sumly calculation",
+  "56.69": "sumly calculation",
+  "1,000": "sumly calculation",
+  "2,000": "sumly calculation",
+  "2,500": "sumly calculation",
+  "47.24": "sumly calculation",
+  "1,827": "sumly calculation",
+  "150": "sumly calculation",
+  "819": "sumly calculation",
+  "300": "sumly calculation",
+  "363": "sumly calculation",
+  "3,090": "sumly calculation",
+  "258": "sumly calculation"
+ }
+}
