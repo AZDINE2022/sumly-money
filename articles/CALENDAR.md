@@ -12,12 +12,12 @@ Status: proposed on 30 Dec 2026, waiting for the owner's approval. Each batch is
 01-22 How long until your first $100,000 (approved, scheduled)
 01-25 Can you retire with $500,000 (approved, scheduled)
 01-27 Your first $1,000 emergency fund (approved, scheduled)
-01-29 Gross pay and net pay (drafted)
-02-01 A 5% return and a 7% return (drafted)
-02-03 What $100,000 will buy in 20 years (drafted)
-02-05 Money rules of thumb, tested (drafted)
-02-08 Five hidden costs of buying a home (drafted)
-02-10 Pay yourself first (drafted)
+01-29 Gross pay and net pay (approved, scheduled)
+02-01 A 5% return and a 7% return (approved, scheduled)
+02-03 What $100,000 will buy in 20 years (approved, scheduled)
+02-05 Money rules of thumb, tested (approved, scheduled)
+02-08 Five hidden costs of buying a home (approved, scheduled)
+02-10 Pay yourself first (approved, scheduled)
 02-12 The 52-week saving challenge
 02-15 Money in your 30s
 02-17 Save $10,000 in 12 months
