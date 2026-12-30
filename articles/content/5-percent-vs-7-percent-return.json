@@ -1,0 +1,204 @@
+{
+ "id": "5-percent-vs-7-percent-return",
+ "il": "5% or 7% return",
+ "t": "A 5% or a 7% return: how big is the difference?",
+ "h": "<div class='tip'><b>Key takeaway</b>$10,000 grows to about $43,219 in 30 years at 5% a year and to $76,123 at 7%. Two extra points of return add $32,904, and the gap widens every decade.</div><figure class=\"fg2\"></figure><figure class=\"ph\" style=\"margin:16px 0\"><img src=\"/photos/savings.webp\" width=\"1080\" height=\"480\" alt=\"A young woman looking thoughtfully at a bicycle\" style=\"width:100%;height:auto;border-radius:16px\"></figure><p>A 7% return sounds only a little higher than 5%. Over 30 years it leaves about 76% more money from the same starting sum. This page shows the difference for a lump sum and for a monthly deposit, what inflation and fees do to it, and why neither rate is promised.</p><h2>How much difference does 2% make over time?</h2><p>Each year the return is added to the balance, and the next year earns a return on the larger amount. A higher rate therefore raises both the gain and the base it is earned on.</p><p><b>$10,000 left invested</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Years</th><th scope=\"col\">At 5%</th><th scope=\"col\">At 7%</th><th scope=\"col\">Difference</th></tr></thead><tbody><tr><th scope=\"row\">10</th><td data-l=\"At 5%\">$16,289</td><td data-l=\"At 7%\">$19,672</td><td data-l=\"Difference\">$3,383</td></tr><tr><th scope=\"row\">20</th><td data-l=\"At 5%\">$26,533</td><td data-l=\"At 7%\">$38,697</td><td data-l=\"Difference\">$12,164</td></tr><tr><th scope=\"row\">30</th><td data-l=\"At 5%\">$43,219</td><td data-l=\"At 7%\">$76,123</td><td data-l=\"Difference\">$32,904</td></tr><tr><th scope=\"row\">40</th><td data-l=\"At 5%\">$70,400</td><td data-l=\"At 7%\">$149,745</td><td data-l=\"Difference\">$79,345</td></tr></tbody></table></div><p>After 10 years the gap is $3,383. After 40 years it is $79,345, which is more than the whole 5% balance. Time does most of the work, so the choice of rate matters far more to someone investing for decades than to someone saving for two years.</p><h2>What if you add $500 a month?</h2><p>Most people build a balance from monthly deposits. The table assumes $500 at the end of each month and monthly compounding.</p><p><b>$500 a month</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Years</th><th scope=\"col\">You deposit</th><th scope=\"col\">At 5%</th><th scope=\"col\">At 7%</th></tr></thead><tbody><tr><th scope=\"row\">10</th><td data-l=\"You deposit\">$60,000</td><td data-l=\"At 5%\">$77,641</td><td data-l=\"At 7%\">$86,542</td></tr><tr><th scope=\"row\">20</th><td data-l=\"You deposit\">$120,000</td><td data-l=\"At 5%\">$205,517</td><td data-l=\"At 7%\">$260,463</td></tr><tr><th scope=\"row\">30</th><td data-l=\"You deposit\">$180,000</td><td data-l=\"At 5%\">$416,129</td><td data-l=\"At 7%\">$609,985</td></tr><tr><th scope=\"row\">40</th><td data-l=\"You deposit\">$240,000</td><td data-l=\"At 5%\">$763,010</td><td data-l=\"At 7%\">$1,312,407</td></tr></tbody></table></div><figure class=\"ig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1080 480\" role=\"img\" aria-label=\"$500 a month after 30 years\"><rect width=\"1080\" height=\"480\" rx=\"32\" fill=\"#0F2640\"/><text x=\"50\" y=\"76\" font-size=\"46\" font-weight=\"800\" fill=\"#EAF1F8\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$500 a month after 30 years</text><text x=\"50\" y=\"154\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Your deposits</text><text x=\"1030\" y=\"154\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$180,000</text><rect x=\"50\" y=\"172\" width=\"289\" height=\"34\" rx=\"12\" fill=\"#F5B544\"/><text x=\"50\" y=\"274\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Balance at 5%</text><text x=\"1030\" y=\"274\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$416,129</text><rect x=\"50\" y=\"292\" width=\"669\" height=\"34\" rx=\"12\" fill=\"#6AA6FF\"/><text x=\"50\" y=\"394\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Balance at 7%</text><text x=\"1030\" y=\"394\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$609,985</text><rect x=\"50\" y=\"412\" width=\"980\" height=\"34\" rx=\"12\" fill=\"#C6F432\"/></svg><figcaption>The returns are assumptions. Before fees and tax.</figcaption></figure><p>Over 30 years the deposits are $180,000. At 5% the growth on top is $236,129. At 7% it is $429,985. To reach the 7% balance at a 5% return you would need to deposit about $733 a month.</p><h2>The rule of 72</h2><p>Divide 72 by the yearly return to estimate how many years money takes to double. Investor.gov teaches this shortcut. At 5% the answer is about 14 years, and at 7% about 10 years. Over 40 years that is close to three doublings against nearly four.</p><h2>After inflation the figures are smaller</h2><p>Prices also rise. If inflation averages 3% a year, the $43,219 reached after 30 years at 5% buys what about $17,806 buys today. The $76,123 reached at 7% buys what about $31,361 buys today. The <a href=\"#inflation\">inflation calculator</a> lets you test another rate.</p><h2>Fees can turn 7% into 5%</h2><p>A yearly fee comes straight off the return. A fund that earns 7% before a 2% fee leaves you with 5%. The guide on <a href=\"#what-a-1-percent-fee-costs-over-30-years\">what a 1% fee costs</a> shows the effect of smaller charges. Fees are one of the few parts of the result you can choose, so compare them before you invest.</p><h2>Why a higher return is not free</h2><p>Investor.gov explains that the chance of a higher return comes with more risk. Shares have had the highest returns over long periods and also the largest falls. Cash is steadier and usually earns less, and inflation can outrun it.</p><p>Returns also arrive unevenly. An average of 7% can include years with losses. A fall just before you need the money hurts more than a fall early on, because you have no time to wait for a recovery.</p><p>Spreading money across different kinds of investment reduces the damage that one of them can do. It does not remove the risk of loss.</p><h2>Comparing two offers</h2><p>When a product advertises a higher return, ask three questions. Is the figure promised or only past performance? What fee is taken before you receive it? How much could the value fall in a bad year? A savings account with a stated rate and an investment fund with a hoped-for rate are different products, even when the two percentages look alike.</p><h2>What you can control</h2><ul><li>Start earlier. The last ten years of a 40-year plan add more than the first twenty.</li><li>Raise the monthly amount when your pay rises.</li><li>Check the yearly fee on every fund.</li><li>Use a tax-advantaged account if you qualify for one.</li><li>Match the risk to the date you need the money.</li></ul><p>A plan built on 5% gives you room if results are weaker than hoped. If returns turn out higher, you reach the goal sooner.</p><h2>The same rates and a goal</h2><p>Suppose you want $200,000 in 20 years. At 5% you would need to deposit about $487 a month, and at 7% about $384. The higher assumption asks for $103 less each month. If you save $384 and the return is only 5%, you finish with about $157,819, which is well short of the goal.</p><p>For this reason it helps to check the balance against the plan once a year. A shortfall found in year five can be closed with a small change. The same shortfall found in year eighteen needs a large one.</p><h2>Choosing a rate for your own plan</h2><p>Run the numbers twice, once with a cautious rate and once with a hopeful one. If the plan only works at the higher rate, increase the deposit or give it more years. Money for a date in the next few years belongs in savings, where the balance does not fall with markets.</p><h2>Related guides and tools</h2><p>Test your own figures in the <a href=\"#compound\">compound interest calculator</a> and the <a href=\"#retirement\">retirement calculator</a>. The guide on <a href=\"#cost-of-waiting-to-invest\">the cost of waiting</a> shows what a late start changes.</p><p>Choose where to hold the money with <a href=\"#which-account-first\">which account to use first</a>, <a href=\"#tfsa-vs-rrsp\">TFSA and RRSP</a> or <a href=\"#isa-vs-pension\">ISA and pension</a>. Keep an <a href=\"#emergency-fund\">emergency fund</a> outside your investments.</p><h2>What this leaves out</h2><p>The tables hold one rate fixed and ignore tax, fees and changing deposits. Real returns vary from year to year and can be negative. The same arithmetic works in pounds or Canadian dollars.</p><h2>How I checked the numbers</h2><p>I calculated lump sums with yearly compounding and monthly deposits with monthly compounding in code. The rule of 72 and the points on risk come from Investor.gov, the investor education site of the US Securities and Exchange Commission. The 3% inflation rate is an assumption.</p><p>This guide is general information to help you understand and compare your options. For your own situation, a qualified adviser can review the details.</p><h2>Common questions</h2><h3>How much is $10,000 at 7% for 30 years?</h3><p>About $76,123 with yearly compounding, before fees and tax.</p><h3>Is 7% a realistic return?</h3><p>Nobody can say for your period. Use it as one scenario and test a lower one too.</p><h3>How long does money take to double at 5%?</h3><p>About 14 years by the rule of 72.</p><h3>Does a 1% difference in return matter?</h3><p>Yes, over long periods. The effect grows with every year the money stays invested.</p>",
+ "tools": [
+  "compound",
+  "retirement",
+  "inflation"
+ ],
+ "src": [
+  "SECRULE",
+  "SECRISK"
+ ],
+ "dt": [
+  "5% vs 7%",
+  "percent",
+  "up"
+ ],
+ "seo": [
+  "5% vs 7% Return: The Difference Over 30 Years",
+  "A 5% vs 7% return on $10,000 and on $500 a month over 10 to 40 years, with the rule of 72, inflation, fees and the risk behind the higher rate.",
+  "5 vs 7 percent return; difference 2 percent return; 10000 at 7 percent 30 years"
+ ],
+ "ig": {
+  "title": "5% against 7%",
+  "sub": "$10,000 left invested",
+  "file": "5-percent-vs-7-percent-return",
+  "secs": [
+   {
+    "t": "line",
+    "head": "Balance over 40 years",
+    "h": 380,
+    "xmax": 40,
+    "ymin": 0,
+    "ymax": 160000,
+    "yticks": [
+     [
+      0,
+      "0"
+     ],
+     [
+      80000,
+      "80,000"
+     ],
+     [
+      160000,
+      "160,000"
+     ]
+    ],
+    "xticks": [
+     [
+      0,
+      "0"
+     ],
+     [
+      20,
+      "20 yrs"
+     ],
+     [
+      40,
+      "40 yrs"
+     ]
+    ],
+    "lg": [
+     [
+      "BL",
+      "5% a year"
+     ],
+     [
+      "LI",
+      "7% a year"
+     ]
+    ],
+    "series": [
+     {
+      "c": "BL",
+      "pts": [
+       [
+        0,
+        10000
+       ],
+       [
+        10,
+        16289
+       ],
+       [
+        20,
+        26533
+       ],
+       [
+        30,
+        43219
+       ],
+       [
+        40,
+        70400
+       ]
+      ]
+     },
+     {
+      "c": "LI",
+      "pts": [
+       [
+        0,
+        10000
+       ],
+       [
+        10,
+        19672
+       ],
+       [
+        20,
+        38697
+       ],
+       [
+        30,
+        76123
+       ],
+       [
+        40,
+        149745
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "stats",
+    "head": "Years to double",
+    "items": [
+     [
+      "14",
+      [
+       "years at 5%"
+      ],
+      "BL"
+     ],
+     [
+      "10",
+      [
+       "years at 7%"
+      ],
+      "LI"
+     ]
+    ]
+   }
+  ],
+  "strip": [
+   "Time widens",
+   "the gap."
+  ],
+  "cap": "Assumed returns. Before fees and tax."
+ },
+ "og": {
+  "kicker": "Saving and retirement",
+  "title": "5% or 7%?",
+  "sub": "What two points do in 30 years.",
+  "num": "$32,904",
+  "line": "more on $10,000 after 30 years",
+  "fs": 84
+ },
+ "seq": 26,
+ "date": "2027-02-01",
+ "c": 3,
+ "verified_numbers": {
+  "10,000": "sumly calculation",
+  "43,219": "sumly calculation",
+  "76,123": "sumly calculation",
+  "32,904": "sumly calculation",
+  "16,289": "sumly calculation",
+  "19,672": "sumly calculation",
+  "3,383": "sumly calculation",
+  "26,533": "sumly calculation",
+  "38,697": "sumly calculation",
+  "12,164": "sumly calculation",
+  "70,400": "sumly calculation",
+  "149,745": "sumly calculation",
+  "79,345": "sumly calculation",
+  "500": "sumly calculation",
+  "60,000": "sumly calculation",
+  "77,641": "sumly calculation",
+  "86,542": "sumly calculation",
+  "120,000": "sumly calculation",
+  "205,517": "sumly calculation",
+  "260,463": "sumly calculation",
+  "180,000": "sumly calculation",
+  "416,129": "sumly calculation",
+  "609,985": "sumly calculation",
+  "240,000": "sumly calculation",
+  "763,010": "sumly calculation",
+  "1,312,407": "sumly calculation",
+  "236,129": "sumly calculation",
+  "429,985": "sumly calculation",
+  "733": "sumly calculation",
+  "17,806": "sumly calculation",
+  "31,361": "sumly calculation",
+  "200,000": "sumly calculation",
+  "487": "sumly calculation",
+  "384": "sumly calculation",
+  "103": "sumly calculation",
+  "157,819": "sumly calculation"
+ }
+}
