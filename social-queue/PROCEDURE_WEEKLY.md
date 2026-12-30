@@ -57,3 +57,6 @@ Window: about 30 days ahead. Todo: rows of weeks/*.pins.csv whose Publish date i
 ## 5. Finish
 1. Update STATE.json (last_run = today, the *_scheduled_through values) and commit with "Social state <date>"; push.
 2. Report to the owner in Arabic, short: what was produced (week and topics), what was scheduled on each platform (counts and last date), what was left for next time and why, any problem. Do not paste long lists.
+
+## Pinterest scheduled-pin cap (learned 30 Dec)
+Pinterest holds at most 100 scheduled pins. Check the Scheduled Pins count before any upload and only add up to the free slots; a CSV that would exceed the cap creates nothing. Manual scheduling: one pin at a time in the pin creation tool; the description box can look empty after scripted input, so read it back from the reopened draft if in doubt, and always confirm the selected board before clicking Schedule.
