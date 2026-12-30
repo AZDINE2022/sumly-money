@@ -30,12 +30,12 @@ Status: proposed on 30 Dec 2026, waiting for the owner's approval. Each batch is
 03-05 Employer pension match: US, UK, Canada (approved, scheduled)
 03-08 Lease or buy a car (approved, scheduled)
 03-10 New car or used car (approved, scheduled)
-03-12 What would you do with $50,000
-03-15 UK tax year end checklist (before 5 April)
-03-17 What to do with a tax refund
-03-19 Retire early or work less today
-03-22 How compound interest works
-03-24 How credit card interest is calculated
-03-26 Sinking funds for yearly bills
-03-29 Budgeting on an irregular income
-03-31 Student loan first or savings first
+03-12 What would you do with $50,000 (drafted)
+03-15 UK tax year end checklist (before 5 April) (drafted)
+03-17 What to do with a tax refund (drafted)
+03-19 Retire early or work less today (drafted)
+03-22 How compound interest works (drafted)
+03-24 How credit card interest is calculated (drafted)
+03-26 Sinking funds for yearly bills (drafted)
+03-29 Budgeting on an irregular income (drafted)
+03-31 Student loan first or savings first (drafted)
