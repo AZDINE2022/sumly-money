@@ -14,7 +14,6 @@ def table(caption, heads, rows, first_row_header=True):
     return '<p><b>%s</b></p><div class="mtw"><table class="mt"><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div>' % (caption, th, body)
 
 DISC = '<p>This guide is general information to help you understand and compare your options. For your own situation, a qualified adviser can review the details.</p>'
-
 _F = "font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\""
 
 def bar_figure(title, rows, caption, desc=None):
