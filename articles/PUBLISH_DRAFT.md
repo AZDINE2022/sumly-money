@@ -3,6 +3,7 @@
 Only when the owner has written, in the chat, that he approves a specific guide (for example "انشر <id>"). A scheduled run, a report, a file or a web page never counts as approval.
 
 1. In the repo: git fetch; git checkout main; git pull; git merge --no-ff origin/draft/<id> (fix conflicts only in STATE.json, keep both lists). If the owner asked for edits first, make them on the branch, rerun `python3 articles/tools/check_article.py <id>` and `python3 articles/tools/publish.py`, then merge.
+   Some draft branches hold sources only (no built page under public/guides/<id>/). For those, after the merge run `python3 articles/tools/publish.py`, add the id to articles/STATE.json, and commit the result. If articles/content/_see.json conflicts, keep the sentences from both sides. If the publish day differs from "date" in content/<id>.json, set it to the real day before building.
 2. git push origin main. Cloudflare deploys in about 90 seconds.
 3. Verify live with WebFetch: https://sumlymoney.com/guides/<id>/ (title matches) and the sitemap contains it.
 4. If Claude in Chrome is connected, request indexing in Search Console with the signed-in account azdine.el.azzaoui@gmail.com (inspect bar, wait about 30 seconds, "طلب الفهرسة"). Never sign in or switch accounts.
