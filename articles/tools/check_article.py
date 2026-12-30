@@ -55,6 +55,27 @@ def check(id_):
     if len(a['ig']['secs']) < 2: P.append('ig needs at least 2 sections')
     for k in 'num line sub kicker'.split():
         if k not in a['og']: P.append('og missing ' + k)
+    # ARTICLE_STANDARD.md: guides dated 2027 or later
+    if a['date'] >= '2027-01-01':
+        if words < 1100: P.append('standard: only %d words, need 1100' % words)
+        m = re.search(r'<figure class="ph"[^>]*><img src="(/photos/[a-z-]+\.webp)"[^>]*alt="([^"]{15,})"', h)
+        if not m or not os.path.exists(PUB + m.group(1)): P.append('standard: header photo from public/photos with alt text')
+        if not re.search(r'<figure class="ig"><svg', h): P.append('standard: need an in-article chart (bar_figure)')
+        if '<table' not in h: P.append('standard: need a table')
+        if len(set(links)) < 8: P.append('standard: %d internal links, need 8' % len(set(links)))
+        if len({l for l in links if l in TOOLS}) < 2: P.append('standard: need links to 2 calculators')
+        if not any(x['t'] in ('line', 'bars', 'stack', 'vs', 'scale', 'flow') for x in a['ig']['secs']): P.append('standard: infographic needs a chart section')
+        app = open(PUB + '/wp-content/themes/sumly-money/assets/app.js', encoding='utf8').read()
+        exact = 0
+        for code in a['src']:
+            u = re.search(r'\b%s:\["[^"]*","(https://[^"]+)"' % code, app)
+            if u and len(u.group(1).split('/', 3)[3].strip('/').split('/')) >= 1 and u.group(1).split('/', 3)[3].strip('/'): exact += 1
+        if exact < 2: P.append('standard: need 2 sources that open an exact page')
+        if len(a['seo'][0]) > 65 or not 120 <= len(a['seo'][1]) <= 160: P.append('standard: seo title <=65, description 120-160')
+        if len(re.findall(r'<h3>[^<]*\?</h3>', h.split('<h2>Common questions</h2>')[-1])) < 4: P.append('standard: need 4 FAQ questions')
+    ids = {l.split()[0] for l in __import__('subprocess').run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'list_ids.py')], capture_output=True, text=True).stdout.splitlines() if l.strip()} | {x['id'] for x in ARTS}
+    for l in links:
+        if l not in ids: P.append('unknown link id ' + l)
     # writing rules
     alltxt = t + ' ' + json.dumps(a['seo']) + ' ' + a['t']
     for w in BANNED:

@@ -6,6 +6,7 @@ Files in this repo (folder articles/): HUMAN-PASS.md (the writing rules, binding
 Valid article files are every content/*.json that does not start with an underscore. content/_see.json maps an older guide to a "see also" paragraph that is added above its "Common questions" section.
 
 ## Hard rules
+- ARTICLE_STANDARD.md is binding for every guide (structure, photo, charts, links, sources, search). Read it before step 2.
 - Facts come from official pages you fetched in this run (IRS, CFPB, SSA, GOV.UK, MoneyHelper, FCA, HMRC, CRA, FCAC, StudentAid.gov, Federal Reserve, ONS, Statistics Canada, state or provincial sites). Never from memory, never from blogs, comparison sites or affiliate pages. If a fact cannot be confirmed on an official page, leave it out.
 - Every number must either already appear on another page of the site, or be listed in the article's "verified_numbers" with the official URL or the exact calculation (run the calculation in Python, never in your head). tools/check_article.py enforces this.
 - The author is not a finance professional. The text gives general information, never "you should buy or sell X". Keep the standard disclaimer paragraph and the "What this leaves out" section.
