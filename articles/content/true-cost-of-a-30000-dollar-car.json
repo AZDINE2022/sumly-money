@@ -1,0 +1,137 @@
+{
+ "id": "true-cost-of-a-30000-dollar-car",
+ "seq": 23,
+ "date": "2027-01-04",
+ "il": "$30,000 car",
+ "t": "How much does a $30,000 car really cost?",
+ "h": "<div class='tip'><b>Key takeaway</b>A $30,000 car bought with $3,000 down and a 7% loan costs $34,034 in car and interest over 48 months, or $36,143 over 72 months. Insurance, fuel, repairs, taxes and the fall in the car's value come on top.</div><figure class=\"fg2\"></figure><p>The sticker price is one part of the bill. Here is a worked example of the loan, then the costs that sit outside it. The 7% rate is an assumption for the example, and your offer may be higher or lower.</p><h2>The loan at four lengths</h2><p>The example borrows $27,000 after a $3,000 down payment.</p><p><b>$27,000 borrowed at 7%</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Loan length</th><th scope=\"col\">Monthly payment</th><th scope=\"col\">Total interest</th><th scope=\"col\">Down payment plus all payments</th></tr></thead><tbody><tr><th scope=\"row\">36 months</th><td data-l=\"Monthly payment\">$834</td><td data-l=\"Total interest\">$3,013</td><td data-l=\"Down payment plus all payments\">$33,013</td></tr><tr><th scope=\"row\">48 months</th><td data-l=\"Monthly payment\">$647</td><td data-l=\"Total interest\">$4,034</td><td data-l=\"Down payment plus all payments\">$34,034</td></tr><tr><th scope=\"row\">60 months</th><td data-l=\"Monthly payment\">$535</td><td data-l=\"Total interest\">$5,078</td><td data-l=\"Down payment plus all payments\">$35,078</td></tr><tr><th scope=\"row\">72 months</th><td data-l=\"Monthly payment\">$460</td><td data-l=\"Total interest\">$6,143</td><td data-l=\"Down payment plus all payments\">$36,143</td></tr></tbody></table></div><p>Moving from 48 to 72 months lowers the payment by about $186 and adds about $2,109 in interest. The US Consumer Financial Protection Bureau shows the same pattern on a $20,000 loan at 4.75%: $1,498 of interest over 36 months and $3,024 over 72 months.</p><h2>The value falls while you pay</h2><p>A car is usually worth less each year. The Financial Consumer Agency of Canada gives an example of a new car worth $31,300 that is worth $23,475 after one year and $18,780 after two. In that example the car was financed over 8 years, and after two years the owner owes $8,520 more than it is worth.</p><p>Being in that position is called negative equity. It matters if you want to sell, or if the car is written off. In the $27,000 example above, about $19,223 is still owed after two years on the 72-month loan, against about $14,441 on the 48-month loan.</p><h2>Costs outside the loan</h2><p>Add these for your own car before you decide:</p><ul><li>Sales tax and registration fees where you live</li><li>Insurance, which can be higher for a newer car</li><li>Fuel or charging</li><li>Servicing, tyres and repairs</li><li>Yearly road tax or licence fees, and parking</li></ul><p>Ask for an insurance quote for the exact model before you sign. Then add the monthly figures to the loan payment and check the total against your budget. The <a href=\"#50-30-20-budget-rule\">50/30/20 budget rule</a> is one way to test whether it fits.</p><h2>Ways to pay less in total</h2><p>A larger down payment, a shorter loan and a lower APR each reduce what you pay. So does a cheaper car. Compare offers by total cost as well as by the monthly figure. Try your own price and rate in the <a href=\"#car\">car loan calculator</a>, and compare with a general <a href=\"#loan\">loan calculator</a>. The guide to <a href=\"#apr\">APR</a> explains what the rate includes.</p><h2>What the rate does</h2><p>Your APR depends on your credit record, the lender and the car. Here is the same $27,000 over 60 months at three rates.</p><p><b>$27,000 over 60 months</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">APR</th><th scope=\"col\">Monthly payment</th><th scope=\"col\">Total interest</th></tr></thead><tbody><tr><th scope=\"row\">5%</th><td data-l=\"Monthly payment\">$510</td><td data-l=\"Total interest\">$3,571</td></tr><tr><th scope=\"row\">7%</th><td data-l=\"Monthly payment\">$535</td><td data-l=\"Total interest\">$5,078</td></tr><tr><th scope=\"row\">10%</th><td data-l=\"Monthly payment\">$574</td><td data-l=\"Total interest\">$7,420</td></tr></tbody></table></div><p>The distance between 5% and 10% is about $3,849. That is a reason to get a quote from your own bank or credit union before you visit a dealer, so you have something to compare.</p><h2>What a cheaper car saves</h2><p>Now keep the rate at 7% for 60 months and change the amount borrowed. Borrowing $17,000, which is a $20,000 car with the same $3,000 down, means a payment of about $337 and $3,197 of interest. Against the $27,000 loan, the payment is about $198 lower each month. Over five years that difference alone is about $11,880 in payments, before any saving on insurance or tax.</p><p>A used car is one way to get there. It may have lost much of its early value already, but it can need repairs sooner. Get an independent inspection and check the service history before you buy.</p><h2>What this leaves out</h2><p>The example has no sales tax, dealer fees, trade-in or add-on products, and it does not cover leasing. Running costs are left as a list because they depend on the car, the driver and the place. Depreciation differs by model and mileage.</p><h2>How I checked the numbers</h2><p>I calculated the payments with the standard loan formula for $27,000 at 7% a year. The $20,000 comparison is from the Consumer Financial Protection Bureau, and the depreciation and negative equity figures are from the Financial Consumer Agency of Canada's illustration.</p><p>This guide is general information to help you understand and compare your options. For your own situation, a qualified adviser can review the details.</p><h2>Common questions</h2><h3>Is a longer car loan cheaper?</h3><p>The monthly payment is lower, and the total interest is higher.</p><h3>How much does the car lose in value?</h3><p>It depends on the model. The Canadian agency's example loses 25% in the first year and 40% after two.</p><h3>What is negative equity?</h3><p>It means you owe more on the loan than the car is worth.</p><h3>Should I put more money down?</h3><p>A larger down payment means less borrowing and less interest. Keep enough cash aside for repairs and emergencies.</p>",
+ "c": 1,
+ "tools": [
+  "car",
+  "loan"
+ ],
+ "src": [
+  "CFPB",
+  "FCAC"
+ ],
+ "dt": [
+  "$30,000 car",
+  "key",
+  "ring"
+ ],
+ "seo": [
+  "How Much Does a $30,000 Car Really Cost?",
+  "Loan interest at 36 to 72 months, how the value falls, and the running costs outside the payment, shown on a $30,000 car.",
+  "true cost of a 30000 car; car loan interest example; 72 month car loan cost; negative equity; cost of owning a car"
+ ],
+ "ig": {
+  "title": "A $30,000 car, total paid",
+  "sub": "$3,000 down, $27,000 borrowed at 7%",
+  "file": "true-cost-of-a-30000-dollar-car",
+  "secs": [
+   {
+    "t": "bars",
+    "head": "Down payment plus loan payments",
+    "bw": 300,
+    "items": [
+     [
+      "36 months",
+      33013,
+      "LI",
+      "$33,013"
+     ],
+     [
+      "48 months",
+      34034,
+      "BL",
+      "$34,034"
+     ],
+     [
+      "60 months",
+      35078,
+      "BL",
+      "$35,078"
+     ],
+     [
+      "72 months",
+      36143,
+      "AM",
+      "$36,143"
+     ]
+    ]
+   },
+   {
+    "t": "stats",
+    "head": "Monthly payment",
+    "items": [
+     [
+      "$647",
+      [
+       "over 48 months"
+      ],
+      "BL"
+     ],
+     [
+      "$460",
+      [
+       "over 72 months"
+      ],
+      "AM"
+     ]
+    ]
+   }
+  ],
+  "strip": [
+   "Insurance, fuel and repairs",
+   "come on top."
+  ],
+  "cap": "Example only. No sales tax or fees. Your rate and costs will differ."
+ },
+ "og": {
+  "kicker": "Loans, debt and credit",
+  "title": "What does a $30,000 car cost?",
+  "sub": "Interest, value lost and the costs outside the loan.",
+  "num": "$36,143",
+  "line": "paid over 72 months at 7%",
+  "fs": 84
+ },
+ "verified_numbers": {
+  "510": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "574": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "337": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "198": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "3,571": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "7,420": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "3,849": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "3,197": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "11,880": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "17,000": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "27,000": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "34,034": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "36,143": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "33,013": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "35,078": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "3,013": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "4,034": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "5,078": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "6,143": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "834": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "647": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "535": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "460": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "186": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "2,109": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "19,223": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "14,441": "loan calculation: 27,000 borrowed (30,000 less 3,000 down) at 7% a year, standard amortisation",
+  "30,000": "the example price in the title",
+  "3,000": "the example down payment",
+  "20,000": "https://www.consumerfinance.gov/ask-cfpb/what-do-i-need-to-know-about-auto-loans-en-753/",
+  "1,498": "https://www.consumerfinance.gov/ask-cfpb/what-do-i-need-to-know-about-auto-loans-en-753/",
+  "3,024": "https://www.consumerfinance.gov/ask-cfpb/what-do-i-need-to-know-about-auto-loans-en-753/",
+  "4.75%": "https://www.consumerfinance.gov/ask-cfpb/what-do-i-need-to-know-about-auto-loans-en-753/",
+  "31,300": "https://www.canada.ca/en/financial-consumer-agency/services/loans/financing-car/risks.html",
+  "23,475": "https://www.canada.ca/en/financial-consumer-agency/services/loans/financing-car/risks.html",
+  "18,780": "https://www.canada.ca/en/financial-consumer-agency/services/loans/financing-car/risks.html",
+  "8,520": "https://www.canada.ca/en/financial-consumer-agency/services/loans/financing-car/risks.html"
+ }
+}
