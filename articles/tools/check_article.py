@@ -5,7 +5,7 @@ import sys, os, re, json, glob, html as H
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import ROOT, PUB, CONTENT, ARTS
 APP = open(PUB + '/wp-content/themes/sumly-money/assets/app.js', encoding='utf8').read()
-SRC_KEYS = set(re.findall(r'(?:^|[{,])([A-Z]{2,8}):\["', APP[APP.index('SRC={'):APP.index('SRC={') + 6000]))
+SRC_KEYS = set(re.findall(r'(?:^|[{,])([A-Z]{2,8}):\["', APP[APP.index('SRC={'):APP.index('};', APP.index('SRC={'))]))
 _sm = APP[APP.index('const SRCMAP='):]; _sm = _sm[:_sm.index('};')]
 TOOLS = set(re.findall(r'[{,](\w+):', _sm)) | {'compound'}
 BANNED = 'quietly leverage foster multifaceted prioritize delve crucial pivotal landscape testament underscore tapestry realm robust seamless elevate unlock game-changer'.split()
