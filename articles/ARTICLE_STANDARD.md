@@ -32,6 +32,9 @@ The owner asked for this on 30 Dec 2026 so that he does not have to ask for the 
   Topics: borrow, rent-or-buy, mortgage (home), pay (salary and tax), retirement, savings (goals), cards (debt and cards), phone (general). Do not use pictures from the web.
 - Infographic (`ig`): 2 or more sections, at least one a chart (line, bars, stack, vs, scale or flow).
 - At least one more chart inside the text: `bar_figure()` in tools/helpers.py.
+- The in-article chart shows something the infographic does not. Do not draw the same figures twice.
+- Infographic title: 30 characters or fewer, so it is not cut off.
+- Photo figure: `<figure class="ph" style="margin:16px 0">`.
 - Charts show only numbers that are also in the text or a table. A caption states the assumption.
 
 ## 5. Links
