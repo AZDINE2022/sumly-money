@@ -3208,7 +3208,20 @@ html[data-theme=light] .hst li::before{color:#fff}
 .hst b{display:block;font-size:var(--fs-b);line-height:1.3;margin:3px 0 3px}
 .hst span{display:block;font-size:var(--fs-b);line-height:1.55;color:var(--mut)}
 .hiw .hby{margin:22px 0 0;padding-top:16px;border-top:1px solid var(--line);font-size:var(--fs-b);line-height:1.6;color:var(--ink)}
-@media(min-width:760px){.hiw{padding:32px 32px}.hst{grid-template-columns:repeat(3,1fr);gap:28px}}`;
+@media(min-width:760px){.hiw{padding:32px 32px}.hst{grid-template-columns:repeat(3,1fr);gap:28px}}
+.hst-ic li:nth-child(1){--ic:#78b0ff;--ic-bg:rgba(120,176,255,.16)}
+.hst-ic li:nth-child(2){--ic:#c4f82a;--ic-bg:rgba(196,248,42,.16)}
+.hst-ic li:nth-child(3){--ic:#ffb347;--ic-bg:rgba(255,179,71,.16)}
+html[data-theme=light] .hst-ic li:nth-child(1){--ic:#1d5fbf;--ic-bg:#e3eefc}
+html[data-theme=light] .hst-ic li:nth-child(2){--ic:#4a6b00;--ic-bg:#ecf6cf}
+html[data-theme=light] .hst-ic li:nth-child(3){--ic:#9a5200;--ic-bg:#fdeed8}
+html #app ol.hst.hst-ic li{display:grid;grid-template-columns:44px auto minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:14px;row-gap:2px;align-items:start;padding-left:0}
+html #app ol.hst.hst-ic li>svg{grid-column:1;grid-row:1/span 2;box-sizing:border-box;width:44px;height:44px;padding:10px;border-radius:12px;color:var(--ic);background:var(--ic-bg)}
+html #app ol.hst.hst-ic li::before{position:static;grid-column:2;grid-row:1;width:auto;height:auto;margin:0;padding:0;border:0;background:none;color:var(--lime)}
+html[data-theme=light] #app ol.hst.hst-ic li::before{color:#4a6b00}
+html #app ol.hst.hst-ic li>b{grid-column:3;grid-row:1;margin:0}
+html #app ol.hst.hst-ic li>span{grid-column:2/-1;grid-row:2}
+@media(min-width:760px) and (max-width:1099px){html #app ol.hst.hst-ic li{grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:10px}html #app ol.hst.hst-ic li>svg{grid-column:1/-1;grid-row:1;margin-bottom:12px}html #app ol.hst.hst-ic li::before{grid-column:1;grid-row:2}html #app ol.hst.hst-ic li>b{grid-column:2;grid-row:2}html #app ol.hst.hst-ic li>span{grid-column:1/-1;grid-row:3}}`;
 document.head.appendChild(st);
 const dots=el=>{if(!el||el.nextElementSibling?.classList.contains("dots"))return;const n=el.children.length;if(n<2)return;
  const d=document.createElement("div");d.className="dots";d.setAttribute("aria-hidden","true");d.innerHTML="<span></span>".repeat(n);el.after(d);
@@ -3222,7 +3235,7 @@ home=function(){const r=_h4.apply(this,arguments);try{
  dots(document.querySelector(".ft"));dots(document.querySelector(".ggr"));
  const pg=[...document.querySelectorAll("#app section.cs.ot")].find(s=>/Popular guides/.test(s.textContent.slice(0,40)));
  if(pg&&!pg.querySelector(".gbtn")){const n=typeof BLOGALL!=="undefined"?BLOGALL.length:40;pg.insertAdjacentHTML("beforeend",`<a class="gbtn" href="#blog">Browse all ${n} guides</a>`);
-  if(!document.querySelector(".hiw"))pg.insertAdjacentHTML("afterend",`<section class="hiw" aria-labelledby="hiw-h"><h2 id="hiw-h">How Sumly Money works</h2><p>Three steps from a question to a number you can check.</p><ol class="hst"><li><b>Choose a calculator</b><span>Start from your goal or search ${T.length} calculators. Defaults switch between the US, UK and Canada.</span></li><li><b>Enter your numbers</b><span>Type a figure or move a slider. Results update as you go and the arithmetic is shown, so you can check it yourself.</span></li><li><b>Read the guide</b><span>The ${n} guides explain the decision behind each number, with their sources and the date they were checked.</span></li></ol><p class="hby">Sumly Money is written and edited by <a href="#about">Azdine El Azzaoui</a>. See <a href="#method">how I calculate</a> and the <a href="#author">editorial policy</a>.</p></section>`)}
+  if(!document.querySelector(".hiw"))pg.insertAdjacentHTML("afterend",`<section class="hiw" aria-labelledby="hiw-h"><h2 id="hiw-h">How Sumly Money works</h2><p>Three steps from a question to a number you can check.</p><ol class="hst hst-ic"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2l0 -14"/><path d="M8 8a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1v1a1 1 0 0 1 -1 1h-6a1 1 0 0 1 -1 -1l0 -1"/><path d="M8 14l0 .01M12 14l0 .01M16 14l0 .01M8 17l0 .01M12 17l0 .01M16 17l0 .01"/></svg><b>Choose a calculator</b><span>Start from your goal or search ${T.length} calculators. Defaults switch between the US, UK and Canada.</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"/><path d="M4 6l8 0M16 6l4 0"/><path d="M6 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"/><path d="M4 12l2 0M10 12l10 0"/><path d="M15 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"/><path d="M4 18l11 0M19 18l1 0"/></svg><b>Enter your numbers</b><span>Type a figure or move a slider. Results update as you go and the arithmetic is shown, so you can check it yourself.</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0"/><path d="M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0"/><path d="M3 6l0 13M12 6l0 13M21 6l0 13"/></svg><b>Read the guide</b><span>The ${n} guides explain the decision behind each number, with their sources and the date they were checked.</span></li></ol><p class="hby">Sumly Money is written and edited by <a href="#about">Azdine El Azzaoui</a>. See <a href="#method">how I calculate</a> and the <a href="#author">editorial policy</a>.</p></section>`)}
 }catch(e){}return r};
 })();
 
