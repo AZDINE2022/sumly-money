@@ -39,3 +39,45 @@ Status: proposed on 30 Dec 2026, waiting for the owner's approval. Each batch is
 03-26 Sinking funds for yearly bills (approved, scheduled)
 03-29 Budgeting on an irregular income (approved, scheduled)
 03-31 Student loan first or savings first (approved, scheduled)
+
+# April to June 2027
+Titles proposed on 30 Dec 2026. Each batch is published only after the owner approves it in chat.
+04-02 zero-based-budget (drafted)
+04-05 envelope-budgeting-method (drafted)
+04-07 needs-vs-wants (drafted)
+04-09 how-to-stop-impulse-buying (drafted)
+04-12 lifestyle-inflation (drafted)
+04-14 cancel-unused-subscriptions (drafted)
+04-16 Grocery budget
+04-19 How buy now pay later works
+04-21 What to do if you cannot pay a bill
+04-23 Co-signing a loan
+04-26 How to talk to a creditor
+04-28 What is an index fund
+04-30 Diversification with examples
+05-03 Investing a fixed amount monthly
+05-05 Sequence of returns risk
+05-07 Teaching kids about money by age
+05-10 A budget for a new baby
+05-12 Moving costs checklist
+05-14 Money steps after a job loss
+05-17 Getting ready for freelance work
+05-19 How to spot a financial scam
+05-21 A family file of money documents
+05-24 How to choose an insurance deductible
+05-26 Setting money goals you can keep
+05-28 A weekly money check-in
+05-31 Good debt and bad debt
+06-02 Opportunity cost in everyday spending
+06-04 Why prices feel higher: real and nominal money
+06-07 Liquidity: how fast can you get your money
+06-09 Simple interest explained
+06-11 Bank fees and how to avoid them
+06-14 Protecting your accounts and passwords
+06-16 Marriage and money checklist
+06-18 Money after a divorce or separation
+06-21 Helping ageing parents with money
+06-23 A budget for your first home away from parents
+06-25 Saving for a holiday
+06-28 Saving for a wedding
+06-30 A midyear money review
