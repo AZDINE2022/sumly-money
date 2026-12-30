@@ -1,0 +1,128 @@
+{
+ "id": "how-compound-interest-works",
+ "il": "Compound interest",
+ "t": "How compound interest works",
+ "h": "<div class='tip'><b>Key takeaway</b>Compound interest is interest earned on your money and on the interest already added. At 5% a year, $10,000 becomes about $16,289 in ten years and $43,219 in thirty.</div><figure class=\"fg2\"></figure><figure class=\"ph\" style=\"margin:16px 0\"><img src=\"/photos/savings.webp\" width=\"1080\" height=\"480\" alt=\"A young woman looking thoughtfully at a bicycle\" style=\"width:100%;height:auto;border-radius:16px\"></figure><p>Compound interest works for savers and against borrowers. The idea is short, and the effect over many years surprises most people. This page explains it with small numbers first and larger ones after.</p><h2>How does compound interest work?</h2><p>Take $100 earning 5% a year. After one year you have $105. In the second year the 5% applies to $105, so you earn $5.25 and finish with $110.25. The extra 25 cents is interest on interest. Investor.gov uses this example, and says the same $100 passes $162 after ten years with nothing added.</p><p><b>$10,000 at 5% a year</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Years</th><th scope=\"col\">Compound</th><th scope=\"col\">Simple</th></tr></thead><tbody><tr><th scope=\"row\">10</th><td data-l=\"Compound\">$16,289</td><td data-l=\"Simple\">$15,000</td></tr><tr><th scope=\"row\">20</th><td data-l=\"Compound\">$26,533</td><td data-l=\"Simple\">$20,000</td></tr><tr><th scope=\"row\">30</th><td data-l=\"Compound\">$43,219</td><td data-l=\"Simple\">$25,000</td></tr></tbody></table></div><figure class=\"ig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1080 480\" role=\"img\" aria-label=\"$10,000 at 5%, compound interest\"><rect width=\"1080\" height=\"480\" rx=\"32\" fill=\"#0F2640\"/><text x=\"50\" y=\"76\" font-size=\"46\" font-weight=\"800\" fill=\"#EAF1F8\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$10,000 at 5%, compound interest</text><text x=\"50\" y=\"154\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">10 years</text><text x=\"1030\" y=\"154\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$16,289</text><rect x=\"50\" y=\"172\" width=\"369\" height=\"34\" rx=\"12\" fill=\"#6AA6FF\"/><text x=\"50\" y=\"274\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">20 years</text><text x=\"1030\" y=\"274\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$26,533</text><rect x=\"50\" y=\"292\" width=\"602\" height=\"34\" rx=\"12\" fill=\"#C6F432\"/><text x=\"50\" y=\"394\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">30 years</text><text x=\"1030\" y=\"394\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$43,219</text><rect x=\"50\" y=\"412\" width=\"980\" height=\"34\" rx=\"12\" fill=\"#F5B544\"/></svg><figcaption>Annual compounding, no fees or tax.</figcaption></figure><h2>Simple and compound interest</h2><p>Simple interest is paid only on the amount you put in. $10,000 at 5% simple earns $500 every year. Compound interest pays on the growing balance, so the yearly amount rises. In the first year both pay $500. In the thirtieth year the compound version pays about $2,058.</p><h2>Time matters more than the start amount</h2><p>Saving $200 a month at an assumed 7% a year gives about $162,014 after 25 years, from $60,000 paid in. After 35 years it gives about $360,211, from $84,000 paid in. Ten more years add $24,000 of your money and about $198,197 to the total.</p><p>This is why starting early helps. It also means a late start can be improved by saving more each month, or by working a few years longer.</p><h2>How often interest is added</h2><p>A bank may add interest yearly, monthly or daily. $10,000 at 5% for ten years reaches about $16,289 with yearly compounding and $16,470 with monthly compounding. When you compare savings accounts, look for the annual yield figure, such as APY in the US or AER in the UK, which already includes this effect.</p><h2>The rule of 72</h2><p>Divide 72 by the yearly rate to estimate how many years money takes to double. At 6% that is about 12 years. At 7% it is a little over 10. The rule is a shortcut, and the exact figure differs slightly, most at very high or very low rates.</p><h2>Compounding against you</h2><p>Debt compounds too. A card balance that is charged daily grows on yesterday’s interest. A $3,000 balance at 22.99% costs about $1.89 a day. Paying more than the minimum stops the interest from building. The guide to <a href=\"#credit-card-minimum-payment-trap\">the minimum payment trap</a> shows the long version.</p><h2>Returns are not steady</h2><p>A savings account pays a known rate that can change. Investments rise and fall, so an average of 7% hides good and bad years. Fees also compound. A 1% yearly fee takes a slice of every future year’s growth, which adds up over decades.</p><h2>Inflation takes part of the gain</h2><p>If prices rise 3% a year and your account earns 5%, your buying power grows about 2% a year. Over long periods the difference is large. Compare a result with what it could buy, as well as with the number on the statement.</p><h2>Put it to work</h2><ul><li>Pay off costly debt first.</li><li>Keep an emergency fund in an easy account.</li><li>Set an automatic monthly transfer.</li><li>Leave long term money in place.</li><li>Check fees once a year.</li></ul><h2>A common question about timing</h2><p>Many people wait for a better moment or a bigger salary. Each year of delay removes the last year of growth, which is the largest one. A small amount that starts now usually beats a plan that starts later.</p><h2>Check the result yourself</h2><p>You can test any figure on this page. Multiply the balance by one plus the rate, once for each year. For $10,000 at 5% over three years, that is 10,000 times 1.05 three times, which gives $11,576.25. A calculator does the longer periods quickly and also handles monthly additions.</p><h2>Adding money each month</h2><p>A lump sum grows on its own, and a monthly payment adds a new layer each time. The first payments work the longest. A payment made in the last month has almost no time to earn. Raising the monthly amount when your pay rises adds to every later year.</p><h2>Reading a bank offer</h2><p>Check whether the advertised rate is fixed or can change, how often interest is added and whether a bonus rate ends after some months. An account that pays 5% for six months and 2% afterwards earns much less over five years than the first figure suggests. Note the date the bonus ends and set a reminder to compare accounts then.</p><h2>What a small rate difference does</h2><p>At 4% a year, $10,000 becomes about $21,911 in twenty years. At 5% it becomes about $26,533. One point adds about $4,600. Over thirty years the gap widens further, which is why rates and fees deserve a yearly check.</p><h2>Children and long horizons</h2><p>Money set aside for a child has many years to grow. $1,000 left at 5% for 18 years becomes about $2,407. Adding $25 a month raises the result a great deal. Check which accounts for children exist where you live, who owns the money and when the child can use it.</p><h2>Related guides and tools</h2><p>Try your own numbers in the <a href=\"#compound\">compound interest calculator</a>, the <a href=\"#goal\">savings goal calculator</a> and the <a href=\"#inflation\">inflation calculator</a>.</p><p>Read <a href=\"#what-can-10-dollars-a-day-become\">what $10 a day can become</a>, <a href=\"#5-percent-vs-7-percent-return\">5% or 7% returns</a>, <a href=\"#what-a-1-percent-fee-costs-over-30-years\">the cost of a 1% fee</a>, <a href=\"#cost-of-waiting-to-invest\">the cost of waiting</a> and <a href=\"#what-will-100000-buy-in-20-years\">what money will buy later</a>.</p><h2>What this leaves out</h2><p>Tax on interest and gains differs by country and account. The examples assume a constant rate and no withdrawals.</p><h2>How I checked the numbers</h2><p>The definition and the $100 example come from Investor.gov and the Consumer Financial Protection Bureau. I calculated all other figures with the standard compound interest formula.</p><p>This guide is general information to help you understand and compare your options. For your own situation, a qualified adviser can review the details.</p><h2>Common questions</h2><h3>Is compound interest good or bad?</h3><p>It helps savings and increases debt. The effect depends on which side you are on.</p><h3>What is the difference between APR and APY?</h3><p>APR is a yearly rate for borrowing. APY shows yearly savings growth including compounding.</p><h3>How long does money take to double?</h3><p>Roughly 72 divided by the yearly rate, in years.</p><h3>Do investments compound?</h3><p>Gains and reinvested dividends build on each other, although values can fall.</p>",
+ "tools": [
+  "compound",
+  "goal",
+  "inflation"
+ ],
+ "src": [
+  "INVCOMP",
+  "CFPBCOMP"
+ ],
+ "dt": [
+  "Compounding",
+  "up",
+  "stairs"
+ ],
+ "seo": [
+  "How Compound Interest Works, With Examples",
+  "Compound interest explained with $100 and $10,000 examples, the rule of 72, monthly saving over 25 and 35 years, and debt.",
+  "how compound interest works; rule of 72; compound vs simple interest"
+ ],
+ "ig": {
+  "title": "Compound interest",
+  "sub": "$10,000 at 5%",
+  "file": "how-compound-interest-works",
+  "secs": [
+   {
+    "t": "bars",
+    "head": "Balance over time",
+    "bw": 300,
+    "items": [
+     [
+      "10 years",
+      16289,
+      "BL",
+      "$16,289"
+     ],
+     [
+      "20 years",
+      26533,
+      "LI",
+      "$26,533"
+     ],
+     [
+      "30 years",
+      43219,
+      "AM",
+      "$43,219"
+     ]
+    ]
+   },
+   {
+    "t": "stats",
+    "head": "Monthly saving",
+    "items": [
+     [
+      "$162,014",
+      [
+       "25 years",
+       "$200 a month"
+      ],
+      "LI"
+     ],
+     [
+      "$360,211",
+      [
+       "35 years",
+       "$200 a month"
+      ],
+      "BL"
+     ]
+    ]
+   }
+  ],
+  "strip": [
+   "Start early,",
+   "leave it growing."
+  ],
+  "cap": "Example figures."
+ },
+ "og": {
+  "kicker": "Saving and retirement",
+  "title": "Compound interest",
+  "sub": "Interest on interest.",
+  "num": "72",
+  "line": "divided by the rate",
+  "fs": 84
+ },
+ "seq": 47,
+ "date": "2027-03-22",
+ "c": 3,
+ "verified_numbers": {
+  "10,000": "sumly calculation",
+  "16,289": "sumly calculation",
+  "43,219": "sumly calculation",
+  "100": "sumly calculation",
+  "105": "sumly calculation",
+  "5.25": "sumly calculation",
+  "110.25": "sumly calculation",
+  "162": "sumly calculation",
+  "15,000": "sumly calculation",
+  "26,533": "sumly calculation",
+  "20,000": "sumly calculation",
+  "25,000": "sumly calculation",
+  "500": "sumly calculation",
+  "2,058": "sumly calculation",
+  "200": "sumly calculation",
+  "162,014": "sumly calculation",
+  "60,000": "sumly calculation",
+  "360,211": "sumly calculation",
+  "84,000": "sumly calculation",
+  "24,000": "sumly calculation",
+  "198,197": "sumly calculation",
+  "16,470": "sumly calculation",
+  "3,000": "sumly calculation",
+  "22.99%": "sumly calculation",
+  "1.89": "sumly calculation",
+  "1.05": "sumly calculation",
+  "11,576.25": "sumly calculation",
+  "21,911": "sumly calculation",
+  "4,600": "sumly calculation",
+  "1,000": "sumly calculation",
+  "2,407": "sumly calculation"
+ }
+}
