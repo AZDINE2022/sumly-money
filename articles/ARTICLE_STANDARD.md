@@ -47,7 +47,7 @@ The owner asked for this on 30 Dec 2026 so that he does not have to ask for the 
 - A figure that depends on a year states the year.
 
 ## 7. Search
-- Title up to 65 characters. Description 120 to 160 characters. The target phrase's main words appear in the title or description and in the opening.
+- Title 45 to 60 characters. Description 120 to 155 characters. The target phrase's main words appear in the title or description and in the opening.
 - Short id that contains the search words. FAQ questions worded as people ask them.
 
 ## 8. Checks before showing the owner
