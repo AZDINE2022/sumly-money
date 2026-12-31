@@ -60,12 +60,12 @@ Titles proposed on 30 Dec 2026. Each batch is published only after the owner app
 05-07 teaching-kids-about-money-by-age (approved, scheduled)
 05-10 a-budget-for-a-new-baby (approved, scheduled)
 05-12 moving-costs-checklist (approved, scheduled)
-05-14 money-steps-after-a-job-loss (drafted)
-05-17 getting-ready-for-freelance-work (drafted)
-05-19 how-to-spot-a-financial-scam (drafted)
-05-21 a-family-file-of-money-documents (drafted)
-05-24 how-to-choose-an-insurance-deductible (drafted)
-05-26 setting-money-goals-you-can-keep (drafted)
+05-14 money-steps-after-a-job-loss (approved, scheduled)
+05-17 getting-ready-for-freelance-work (approved, scheduled)
+05-19 how-to-spot-a-financial-scam (approved, scheduled)
+05-21 a-family-file-of-money-documents (approved, scheduled)
+05-24 how-to-choose-an-insurance-deductible (approved, scheduled)
+05-26 setting-money-goals-you-can-keep (approved, scheduled)
 05-28 A weekly money check-in
 05-31 Good debt and bad debt
 06-02 Opportunity cost in everyday spending
