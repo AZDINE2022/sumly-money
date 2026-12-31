@@ -1,24 +1,30 @@
 {
-  "published": [
-    "money-checklist-2027",
-    "money-moves-by-age",
-    "which-account-first",
-    "money-basics-explained",
-    "monthly-money-routine",
-    "money-tips-for-retirees",
-    "money-tips-for-19-year-olds",
-    "how-much-house-can-you-afford",
-    "mortgage-amortization-schedule-explained",
-    "when-does-refinancing-pay-off",
-    "closing-costs-us-uk-canada-explained",
-    "heloc-vs-home-equity-loan-vs-cash-out-refinance"
-  ],
-  "topics_done": [
-    "how-much-house-can-you-afford",
-    "mortgage-amortization-schedule-explained",
-    "when-does-refinancing-pay-off",
-    "closing-costs-us-uk-canada-explained",
-    "heloc-vs-home-equity-loan-vs-cash-out-refinance"
-  ],
-  "last_run": null
+ "published": [
+  "money-checklist-2027",
+  "money-moves-by-age",
+  "which-account-first",
+  "money-basics-explained",
+  "monthly-money-routine",
+  "money-tips-for-retirees",
+  "money-tips-for-19-year-olds",
+  "how-much-house-can-you-afford",
+  "mortgage-amortization-schedule-explained",
+  "when-does-refinancing-pay-off",
+  "closing-costs-us-uk-canada-explained",
+  "heloc-vs-home-equity-loan-vs-cash-out-refinance",
+  "does-a-401k-loan-count-in-debt-to-income",
+  "salary-sacrifice-and-mortgage-borrowing",
+  "weekly-pay-monthly-bills"
+ ],
+ "topics_done": [
+  "how-much-house-can-you-afford",
+  "mortgage-amortization-schedule-explained",
+  "when-does-refinancing-pay-off",
+  "closing-costs-us-uk-canada-explained",
+  "heloc-vs-home-equity-loan-vs-cash-out-refinance",
+  "does-a-401k-loan-count-in-debt-to-income",
+  "salary-sacrifice-and-mortgage-borrowing",
+  "weekly-pay-monthly-bills"
+ ],
+ "last_run": null
 }
