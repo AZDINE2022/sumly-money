@@ -6,11 +6,15 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import PUB
 APP = PUB + '/wp-content/themes/sumly-money/assets/app.js'
 URL = 'https://www.google.com/preferences/favorites?q=sumlymoney.com'
-STAR = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor" style="flex:none"><path d="m12 2.8 2.8 5.8 6.4.9-4.6 4.4 1.1 6.3-5.7-3-5.7 3 1.1-6.3L2.8 9.5l6.4-.9z"/></svg>'
+STAR = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="currentColor" style="flex:none"><path d="m12 2.8 2.8 5.8 6.4.9-4.6 4.4 1.1 6.3-5.7-3-5.7 3 1.1-6.3L2.8 9.5l6.4-.9z"/></svg>'
 def link(cls):
-    return ('<p class="%s" style="margin:16px 0"><a href="%s" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;'
-            'min-height:44px;padding:8px 18px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);'
-            'font-weight:700;text-decoration:none">%s<span>Add Sumly Money to your Google favorites</span></a></p>') % (cls, URL, STAR)
+    return ('<p class="%s" style="margin:16px 0"><a href="%s" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:14px;'
+            'padding:14px 16px;border:1px solid rgba(198,244,50,.55);border-radius:18px;background:linear-gradient(135deg,rgba(198,244,50,.16),rgba(106,166,255,.14)),var(--card);'
+            'color:var(--ink);text-decoration:none;text-align:left">'
+            '<span aria-hidden="true" style="display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:50%%;background:#C6F432;color:#06111C">%s</span>'
+            '<span style="flex:1;min-width:0"><b style="display:block;font-size:16px;line-height:1.3">Add to Google favorites</b>'
+            '<small style="display:block;font-size:13px;line-height:1.4;color:var(--mut)">See Sumly Money more often on Google</small></span>'
+            '<span aria-hidden="true" style="flex:none;font-size:26px;line-height:1;color:var(--mut)">&rsaquo;</span></a></p>') % (cls, URL, STAR)
 ART, FT = link('gfav'), link('gfav gfav-ft')
 OLD = re.compile(r'<p class="gfav[^"]*".*?</p>', re.S)
 n = 0
