@@ -23,5 +23,10 @@
  "calculators_campaign_note": "Calculator campaign 30 Dec-28 Jan. Meta (FB+IG): 29/29 scheduled 17:30 (30 Dec-27 Jan), verified. X: 29/29 two-post threads 17:30, verified. Pinterest: 29/29 pins 19:00 (30 Dec-27 Jan), verified 29 distinct dates. Threads: n=2 scheduled for 31 Dec (30 Dec check), 1 of 29; daily 20:15 check fills free slots; calculator n goes on 29 Dec+n from n=2, calculator 1 on 28 Jan. Do not schedule any of these again.",
  "stories_note": "Meta stories (FB+IG) SCHEDULED: 24 days, 2026-12-30 to 2027-01-22 at 11:00 Africa/Casablanca. Odd days = 3-frame calculator set, even days = single image. Do not schedule again.",
  "pinterest_cap_note": "Pinterest allows at most 100 scheduled pins (seen 30 Dec; the earlier CSV bulk uploads of ads pins created nothing, most likely for this reason). Ads pins (ads-2026-12-30.pins.csv, sorted by date, 0-based): 0-10 scheduled (30 Dec 17:00 to 4 Jan 17:00); 11-55 still to add as slots free, never past 100. A leftover draft of pin 11 may exist in the pin creation tool.",
- "library150_note": "Owner approved 31 Dec 2026: library-150/schedule-meta.csv (FB+IG only). 40 stories 11:00 UTC 23 Jan-3 Mar, 110 posts 15:00 and 23:00 UTC from 4 Feb. Mark status=scheduled per row; never schedule a row twice. Weekly routine posts keep their own times."
+ "library150_note": "Owner approved 31 Dec 2026: library-150/schedule-meta.csv (FB+IG only). 40 stories 11:00 UTC 23 Jan-3 Mar, 110 posts 15:00 and 23:00 UTC from 4 Feb. Mark status=scheduled per row; never schedule a row twice. Weekly routine posts keep their own times.",
+ "articles_posted_meta": [
+  "does-a-401k-loan-count-in-debt-to-income",
+  "salary-sacrifice-and-mortgage-borrowing",
+  "weekly-pay-monthly-bills"
+ ]
 }
