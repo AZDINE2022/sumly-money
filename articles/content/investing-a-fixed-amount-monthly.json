@@ -1,0 +1,112 @@
+{
+ "id": "investing-a-fixed-amount-monthly",
+ "il": "Monthly investing",
+ "t": "Investing a fixed amount monthly: how it works",
+ "h": "<div class='tip'><b>Key takeaway</b>Investing a fixed sum each month buys more units when prices are low and fewer when they are high. Four payments of $200 at prices of $20, $10, $16 and $25 give an average cost of $15.84 a unit.</div><figure class=\"fg2\"></figure><figure class=\"ph\" style=\"margin:16px 0\"><img src=\"/photos/pay.webp\" width=\"1080\" height=\"480\" alt=\"A barista reading a phone and a paper slip at work\" style=\"width:100%;height:auto;border-radius:16px\"></figure><p>Most people invest from their pay, a bit at a time. This page shows how the method works with real arithmetic, when putting in a lump sum comes out ahead and how to set up a monthly plan you can keep.</p><h2>What is dollar-cost averaging?</h2><p>Investor.gov defines dollar-cost averaging as investing your money in equal portions at regular intervals, whatever the market is doing. In the UK the same habit is often called pound-cost averaging. The amount and the date are fixed, and the price is whatever it is that day.</p><h2>A four month example</h2><p>You invest $200 on the first of each month in the same fund. The unit price moves like this.</p><p><b>Four payments of $200</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Month</th><th scope=\"col\">Unit price</th><th scope=\"col\">Units bought</th></tr></thead><tbody><tr><th scope=\"row\">1</th><td data-l=\"Unit price\">$20</td><td data-l=\"Units bought\">10</td></tr><tr><th scope=\"row\">2</th><td data-l=\"Unit price\">$10</td><td data-l=\"Units bought\">20</td></tr><tr><th scope=\"row\">3</th><td data-l=\"Unit price\">$16</td><td data-l=\"Units bought\">12.5</td></tr><tr><th scope=\"row\">4</th><td data-l=\"Unit price\">$25</td><td data-l=\"Units bought\">8</td></tr></tbody></table></div><p>You paid $800 and hold 50.5 units. Your average cost is about $15.84. The plain average of the four prices is $17.75. The gap comes from buying twice as many units in the month when the price was $10. At the month four price your units are worth $1,262.50.</p><h2>When a lump sum wins</h2><p>Now suppose you had the whole $800 at the start and the price rose every month: $20, $22, $25, $28. A single purchase buys 40 units, worth $1,120 at the end. Monthly purchases buy about 34.2 units, worth about $959. Money waiting in cash missed the rise.</p><figure class=\"ig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1080 360\" role=\"img\" aria-label=\"Value of $800 when prices rise\"><rect width=\"1080\" height=\"360\" rx=\"32\" fill=\"#0F2640\"/><text x=\"50\" y=\"76\" font-size=\"46\" font-weight=\"800\" fill=\"#EAF1F8\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Value of $800 when prices rise</text><text x=\"50\" y=\"154\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">All at once</text><text x=\"1030\" y=\"154\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$1,120</text><rect x=\"50\" y=\"172\" width=\"980\" height=\"34\" rx=\"12\" fill=\"#C6F432\"/><text x=\"50\" y=\"274\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Spread over 4 months</text><text x=\"1030\" y=\"274\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$959</text><rect x=\"50\" y=\"292\" width=\"839\" height=\"34\" rx=\"12\" fill=\"#F5B544\"/></svg><figcaption>Prices of $20, $22, $25 and $28. No fees.</figcaption></figure><p>FINRA, the US brokerage regulator, says spreading purchases often gives lower returns than investing a lump sum, particularly over long periods. It also lists what spreading can offer: less emotional decision making and less money exposed to a sudden fall.</p><h2>Saving from pay is a different case</h2><p>If money arrives monthly, there is no lump sum to hold back. You invest it as you earn it. FINRA notes that the lost-opportunity point does not apply in the same way to workplace plans funded from each pay. The real choice then is between investing this month and waiting.</p><h2>What $200 a month can grow to</h2><p>The figures below assume a steady 6% a year, added monthly. Real returns change from year to year and can be negative.</p><p><b>$200 a month at 6% a year</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Years</th><th scope=\"col\">Paid in</th><th scope=\"col\">Value</th></tr></thead><tbody><tr><th scope=\"row\">10</th><td data-l=\"Paid in\">$24,000</td><td data-l=\"Value\">$32,776</td></tr><tr><th scope=\"row\">20</th><td data-l=\"Paid in\">$48,000</td><td data-l=\"Value\">$92,408</td></tr></tbody></table></div><p>Change the amount, rate and term in the <a href=\"#compound\">compound interest calculator</a>.</p><h2>Watch the dealing fees</h2><p>Many small purchases can cost more than one large one if each carries a charge. A $5 fee on a $200 purchase is 2.5% gone on day one. FINRA lists these repeated costs among the drawbacks. Look for a plan with no dealing fee for regular investing, then check the yearly charge of the fund.</p><h2>How to set it up</h2><ul><li>Keep a cash cushion for surprises first.</li><li>Pay off expensive debt, or decide why you will wait.</li><li>Choose an amount that survives a bad month.</li><li>Set the payment for the day after pay arrives.</li><li>Pick the fund once and write down why.</li><li>Review once a year.</li></ul><h2>Choosing the amount</h2><p>Start with a figure you will not need to cancel. $50 kept up for ten years does more than $300 stopped in the fourth month. Raise it when your pay rises. A share of each raise is an easy rule, and <a href=\"#lifestyle-inflation\">lifestyle inflation</a> explains why it helps.</p><h2>When prices fall</h2><p>A falling market is the hard part. The plan buys more units at lower prices, but the value on your screen still drops. Stopping at that point removes the purchases that lower your average cost. Decide in calm weeks what would make you pause, such as losing your job. A fall in price alone should be expected.</p><h2>What it does not protect</h2><ul><li>A fund that falls and never recovers loses money however you buy it.</li><li>Money needed within a few years can be down on the day you need it.</li><li>A high yearly charge applies to every unit you own.</li></ul><p>Spreading your money across many holdings is a separate protection. See <a href=\"#diversification-with-examples\">diversification with examples</a>.</p><h2>A lump sum you already have</h2><p>An inheritance or bonus raises the question again. Investing it all at once has usually the better chance of a higher result. Spreading it over some months lowers the pain of buying just before a fall. If you spread it, set the dates in advance and finish within a period you chose at the start.</p><h2>A record that helps</h2><p>Keep a simple note of each payment: date, amount and units. After a year you can see your average cost and the fees paid. The note also shows that you carried on through the months that felt uncomfortable.</p><h2>Raising the amount over time</h2><p>A fixed sum does not have to stay the same for ever. Many people lift it once a year, for example from $200 to $220. The method works the same way at the new figure. Set the date of the rise in advance so it happens without a fresh decision.</p><h2>Where the money sits</h2><p>In many countries a tax advantaged account can hold the same fund, and the choice of account can matter as much as the choice of date. See <a href=\"#which-account-first\">which account to fill first</a>. Check the rules and limits where you live before you pay in.</p><h2>Related guides and tools</h2><p>Plan the figure with the <a href=\"#savings\">savings calculator</a> and see the long view in the <a href=\"#retirement\">retirement calculator</a>.</p><p>Read <a href=\"#what-is-an-index-fund\">what an index fund is</a>, <a href=\"#pay-off-debt-or-invest\">debt or investing</a> and <a href=\"#monthly-money-routine\">a monthly money routine</a>.</p><h2>What this leaves out</h2><p>This page does not recommend a fund or provider. Tax treatment depends on your country and account.</p><h2>How I checked the numbers</h2><p>The definition comes from Investor.gov and the benefits and limits from FINRA. The price examples are arithmetic with invented prices. Growth figures use monthly compounding of 6% a year.</p><p>This guide is general information to help you understand and compare your options. For your own situation, a qualified adviser can review the details.</p><h2>Common questions</h2><h3>Is monthly investing safer than a lump sum?</h3><p>It reduces the effect of bad timing. It can still lose money.</p><h3>What day of the month is best?</h3><p>The day after you are paid, so the money is there.</p><h3>Should I stop when the market falls?</h3><p>A plan built for many years expects falls. Stop if your own finances change.</p><h3>Can I start with a small amount?</h3><p>Yes, where the provider allows it and fees are low.</p>",
+ "tools": [
+  "compound",
+  "savings"
+ ],
+ "src": [
+  "INVDCA",
+  "FINRADCA"
+ ],
+ "dt": [
+  "Monthly investing",
+  "coins",
+  "steps"
+ ],
+ "seo": [
+  "Investing a Fixed Amount Monthly: How It Works",
+  "How investing the same amount every month works, a four month example, when a lump sum does better, fees to watch and how to set up a plan.",
+  "dollar cost averaging; invest monthly; lump sum or monthly"
+ ],
+ "ig": {
+  "title": "Monthly investing",
+  "sub": "Four payments of $200",
+  "file": "investing-a-fixed-amount-monthly",
+  "secs": [
+   {
+    "t": "bars",
+    "head": "Units bought each month",
+    "bw": 300,
+    "items": [
+     [
+      "At $10",
+      20,
+      "LI",
+      "20"
+     ],
+     [
+      "At $20",
+      10,
+      "BL",
+      "10"
+     ],
+     [
+      "At $25",
+      8,
+      "AM",
+      "8"
+     ]
+    ]
+   },
+   {
+    "t": "stats",
+    "head": "The result",
+    "items": [
+     [
+      "$15.84",
+      [
+       "Average",
+       "cost"
+      ],
+      "AM"
+     ],
+     [
+      "$17.75",
+      [
+       "Average",
+       "price"
+      ],
+      "BL"
+     ]
+    ]
+   }
+  ],
+  "strip": [
+   "Set the date,",
+   "then keep going."
+  ],
+  "cap": "Example figures."
+ },
+ "og": {
+  "kicker": "Saving and retirement",
+  "title": "Monthly investing",
+  "sub": "The same sum on the same day.",
+  "num": "200",
+  "line": "a month example",
+  "fs": 84
+ },
+ "seq": 65,
+ "date": "2027-05-03",
+ "c": 3,
+ "verified_numbers": {
+  "200": "sumly calculation",
+  "15.84": "sumly calculation",
+  "12.5": "sumly calculation",
+  "800": "sumly calculation",
+  "50.5": "sumly calculation",
+  "17.75": "sumly calculation",
+  "1,262.50": "sumly calculation",
+  "1,120": "sumly calculation",
+  "34.2": "sumly calculation",
+  "959": "sumly calculation",
+  "24,000": "sumly calculation",
+  "32,776": "sumly calculation",
+  "48,000": "sumly calculation",
+  "92,408": "sumly calculation",
+  "300": "sumly calculation",
+  "220": "sumly calculation"
+ }
+}
