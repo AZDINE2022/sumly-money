@@ -54,12 +54,12 @@ Titles proposed on 30 Dec 2026. Each batch is published only after the owner app
 04-23 co-signing-a-loan (approved, scheduled)
 04-26 how-to-talk-to-a-creditor (approved, scheduled)
 04-28 what-is-an-index-fund (approved, scheduled)
-04-30 diversification-with-examples (drafted)
-05-03 investing-a-fixed-amount-monthly (drafted)
-05-05 sequence-of-returns-risk (drafted)
-05-07 teaching-kids-about-money-by-age (drafted)
-05-10 a-budget-for-a-new-baby (drafted)
-05-12 moving-costs-checklist (drafted)
+04-30 diversification-with-examples (approved, scheduled)
+05-03 investing-a-fixed-amount-monthly (approved, scheduled)
+05-05 sequence-of-returns-risk (approved, scheduled)
+05-07 teaching-kids-about-money-by-age (approved, scheduled)
+05-10 a-budget-for-a-new-baby (approved, scheduled)
+05-12 moving-costs-checklist (approved, scheduled)
 05-14 Money steps after a job loss
 05-17 Getting ready for freelance work
 05-19 How to spot a financial scam
