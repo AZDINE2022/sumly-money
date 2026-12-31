@@ -27,7 +27,15 @@ for f in glob.glob(PUB + '/guides/*/index.html'):
     a = s.index('<article'); a = s.index('>', a) + 1; b = s.index('</article>', a)
     body = OLD.sub('', s[a:b])
     m = TIP.search(body); k = m.end() if m else 0
-    body = body[:k] + figure(i, title) + body[k:] + SRC
+    body = body[:k] + figure(i, title) + body[k:]
+    # one "Sources and further reading" + author card block only, with the image list in front of it
+    blocks = list(re.finditer(r'<h2[^>]*>Sources and further reading</h2>.*?</aside>\s*', body, re.S))
+    for x in reversed(blocks[:-1]):
+        body = body[:x.start()] + body[x.end():]
+    h = re.search(r'<h2[^>]*>Sources and further reading</h2>', body)
+    j = h.start() if h else len(body)
+    body = body[:j].rstrip() + SRC + '\n' + body[j:]
+    assert body.count('Sources and further reading</h2>') <= 1 and body.count('class="abx"') <= 1, i
     s = s[:a] + body + s[b:]
     def ld(x):
         j = json.loads(x[2])

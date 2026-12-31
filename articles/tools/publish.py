@@ -28,6 +28,7 @@ try:
     sh([sys.executable, HERE + '/apply_seo.py'])
     sh([sys.executable, HERE + '/apply_images.py'])
     sh([sys.executable, HERE + '/finalize.py'])
+    sh([sys.executable, HERE + '/check_dups.py'])
     sh(['node', HERE + '/og.js'], env=env)
     sh(['node', HERE + '/crawl.js'], env=env)
 finally:
