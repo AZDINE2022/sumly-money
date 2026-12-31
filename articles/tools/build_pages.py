@@ -30,8 +30,9 @@ def make_page(id_, article_html=None):
     seo = g['seo']
     h = re.sub(r'<title>.*?</title>', '<title>%s</title>' % esc(seo[0]), h, 1, re.S)
     h = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="%s">' % esc(seo[1]), h, 1)
-    h = h.replace('<meta property="og:title" content="How to Build an Emergency Fund"><meta property="og:description" content="How much to save, where to keep it and how to build an emergency fund step by step.">',
-                  '<meta property="og:title" content="%s"><meta property="og:description" content="%s">' % (esc(seo[0]), esc(seo[1])))
+    for attr, val in (('property="og:title"', seo[0]), ('property="og:description"', seo[1]),
+                      ('name="twitter:title"', seo[0]), ('name="twitter:description"', seo[1])):
+        h = re.sub(r'(<meta %s content=")[^"]*(")' % attr, lambda x: x[1] + esc(val) + x[2], h, count=1)
     h = h.replace('emergency-fund.jpg', id_ + '.jpg')
     h = h.replace('https://sumlymoney.com/guides/emergency-fund/', 'https://sumlymoney.com' + URL(id_))
     h = h.replace('window.SUMLY_ID="emergency-fund"', 'window.SUMLY_ID="%s"' % id_)
