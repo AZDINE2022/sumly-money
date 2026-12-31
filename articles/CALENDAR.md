@@ -48,12 +48,12 @@ Titles proposed on 30 Dec 2026. Each batch is published only after the owner app
 04-09 how-to-stop-impulse-buying (approved, scheduled)
 04-12 lifestyle-inflation (approved, scheduled)
 04-14 cancel-unused-subscriptions (approved, scheduled)
-04-16 grocery-budget (drafted)
-04-19 how-buy-now-pay-later-works (drafted)
-04-21 what-to-do-if-you-cannot-pay-a-bill (drafted)
-04-23 co-signing-a-loan (drafted)
-04-26 how-to-talk-to-a-creditor (drafted)
-04-28 what-is-an-index-fund (drafted)
+04-16 grocery-budget (approved, scheduled)
+04-19 how-buy-now-pay-later-works (approved, scheduled)
+04-21 what-to-do-if-you-cannot-pay-a-bill (approved, scheduled)
+04-23 co-signing-a-loan (approved, scheduled)
+04-26 how-to-talk-to-a-creditor (approved, scheduled)
+04-28 what-is-an-index-fund (approved, scheduled)
 04-30 Diversification with examples
 05-03 Investing a fixed amount monthly
 05-05 Sequence of returns risk
