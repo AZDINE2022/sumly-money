@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://sumlymoney.com/</loc><lastmod>2026-12-29</lastmod><priority>1.0</priority></url>
   <url><loc>https://sumlymoney.com/about/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sumlymoney.com/amortization-calculator/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
@@ -15,53 +15,53 @@
   <url><loc>https://sumlymoney.com/disclaimer/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sumlymoney.com/dti-calculator/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
   <url><loc>https://sumlymoney.com/editorial-policy/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/15-year-vs-30-year-mortgage/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/401k-vs-ira/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/50-30-20-budget-rule/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/balance-transfer-cards/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/biweekly-mortgage-payments/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/build-credit-from-scratch/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/buy-to-let-mortgage-guide/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/cmhc-mortgage-insurance/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/cost-of-waiting-to-invest/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/credit-card-minimum-payment-trap/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/credit-utilization/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/critical-illness-vs-life-insurance/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/debt-avalanche-vs-snowball/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/debt-consolidation-loan/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/do-i-need-life-insurance/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/emergency-fund/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/fixed-vs-variable-mortgage/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/how-to-calculate-rental-yield/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/how-to-read-your-electricity-bill/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/improve-credit-score/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/income-tax-brackets-explained/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/inflation-vs-savings-rate/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/insurance-basics/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/isa-vs-pension/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/lower-car-insurance-premium/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/monthly-savings-for-a-goal/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/mortgage-points-explained/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/mortgage-rate-1-percent-cost/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/mortgage-stress-test-canada/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/pay-off-debt-or-invest/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/pay-off-mortgage-early/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/personal-loan-vs-credit-card/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/refinance-student-loans/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/remortgage-guide/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/rental-property-cash-flow/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/renters-insurance-explained/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/roth-vs-traditional-ira/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/same-mortgage-three-countries/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/solar-battery-storage-worth-it/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/solar-panels-pros-and-cons/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/term-life-insurance-for-young-families/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/term-vs-whole-life-insurance/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/tfsa-vs-rrsp/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/uk-house-deposit/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/what-does-home-insurance-cover/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/what-is-apr/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/what-is-pmi/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sumlymoney.com/guides/15-year-vs-30-year-mortgage/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/looking-at-house.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/401k-vs-ira/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/florist-ledger.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/50-30-20-budget-rule/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/couple-laptop-kitchen.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/balance-transfer-cards/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/london-phone.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/biweekly-mortgage-payments/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/couple-autumn.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/build-credit-from-scratch/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/graduation.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/buy-to-let-mortgage-guide/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/edinburgh-street.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/cmhc-mortgage-insurance/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/empty-home.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/cost-of-waiting-to-invest/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/bicycle-window.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/credit-card-minimum-payment-trap/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/cards-laptop.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/credit-utilization/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/clothes-shopping.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/critical-illness-vs-life-insurance/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/father-daughter-tablet.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/debt-avalanche-vs-snowball/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/winter-paperwork.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/debt-consolidation-loan/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/couple-laptop-kitchen.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/do-i-need-life-insurance/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/father-child.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/emergency-fund/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/saving-jar-child.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/fixed-vs-variable-mortgage/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/couple-autumn.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/how-to-calculate-rental-yield/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/empty-home.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/how-to-read-your-electricity-bill/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/solar-roof.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/improve-credit-score/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/phone-cafe.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/income-tax-brackets-explained/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/letter-porch.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/inflation-vs-savings-rate/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/market-receipt.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/insurance-basics/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/father-child.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/isa-vs-pension/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/edinburgh-street.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/lower-car-insurance-premium/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/car-keys.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/monthly-savings-for-a-goal/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/bicycle-window.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/mortgage-points-explained/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/couple-autumn.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/mortgage-rate-1-percent-cost/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/looking-at-house.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/mortgage-stress-test-canada/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/winter-paperwork.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/pay-off-debt-or-invest/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/winter-paperwork.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/pay-off-mortgage-early/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/retired-couple-coast.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/personal-loan-vs-credit-card/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/cards-laptop.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/refinance-student-loans/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/graduation.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/remortgage-guide/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/london-phone.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/rental-property-cash-flow/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/paint-samples.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/renters-insurance-explained/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/couple-moving-boxes.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/roth-vs-traditional-ira/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/florist-ledger.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/same-mortgage-three-countries/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/edinburgh-street.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/solar-battery-storage-worth-it/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/solar-roof.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/solar-panels-pros-and-cons/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/solar-roof.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/term-life-insurance-for-young-families/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/father-child.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/term-vs-whole-life-insurance/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/retired-couple-coast.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/tfsa-vs-rrsp/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/winter-paperwork.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/uk-house-deposit/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/london-phone.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/what-does-home-insurance-cover/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/paint-samples.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/what-is-apr/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/cards-laptop.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/what-is-pmi/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority><image:image><image:loc>https://sumlymoney.com/photos/empty-home.webp</image:loc></image:image></url>
   <url><loc>https://sumlymoney.com/heloc-calculator/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
   <url><loc>https://sumlymoney.com/how-much-house-can-i-afford/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sumlymoney.com/how-we-calculate/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
@@ -87,16 +87,16 @@
   <url><loc>https://sumlymoney.com/student-loan-calculator/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
   <url><loc>https://sumlymoney.com/take-home-pay-calculator/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
   <url><loc>https://sumlymoney.com/terms/</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sumlymoney.com/guides/money-checklist-2027/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
-  <url><loc>https://sumlymoney.com/guides/money-moves-by-age/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
-  <url><loc>https://sumlymoney.com/guides/which-account-first/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
-  <url><loc>https://sumlymoney.com/guides/money-basics-explained/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
-  <url><loc>https://sumlymoney.com/guides/monthly-money-routine/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
-  <url><loc>https://sumlymoney.com/guides/money-tips-for-retirees/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
-  <url><loc>https://sumlymoney.com/guides/money-tips-for-19-year-olds/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
-  <url><loc>https://sumlymoney.com/guides/how-much-house-can-you-afford/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
-  <url><loc>https://sumlymoney.com/guides/mortgage-amortization-schedule-explained/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
-  <url><loc>https://sumlymoney.com/guides/when-does-refinancing-pay-off/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
-  <url><loc>https://sumlymoney.com/guides/closing-costs-us-uk-canada-explained/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
-  <url><loc>https://sumlymoney.com/guides/heloc-vs-home-equity-loan-vs-cash-out-refinance/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://sumlymoney.com/guides/money-checklist-2027/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority><image:image><image:loc>https://sumlymoney.com/photos/phone-headphones.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/money-moves-by-age/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority><image:image><image:loc>https://sumlymoney.com/photos/father-daughter-tablet.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/which-account-first/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority><image:image><image:loc>https://sumlymoney.com/photos/phone-cafe.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/money-basics-explained/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority><image:image><image:loc>https://sumlymoney.com/photos/graduation.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/monthly-money-routine/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority><image:image><image:loc>https://sumlymoney.com/photos/phone-headphones.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/money-tips-for-retirees/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority><image:image><image:loc>https://sumlymoney.com/photos/retired-couple-coast.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/money-tips-for-19-year-olds/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority><image:image><image:loc>https://sumlymoney.com/photos/friends-pizza.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/how-much-house-can-you-afford/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority><image:image><image:loc>https://sumlymoney.com/photos/looking-at-house.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/mortgage-amortization-schedule-explained/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority><image:image><image:loc>https://sumlymoney.com/photos/couple-laptop-kitchen.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/when-does-refinancing-pay-off/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority><image:image><image:loc>https://sumlymoney.com/photos/letter-porch.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/closing-costs-us-uk-canada-explained/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority><image:image><image:loc>https://sumlymoney.com/photos/couple-moving-boxes.webp</image:loc></image:image></url>
+  <url><loc>https://sumlymoney.com/guides/heloc-vs-home-equity-loan-vs-cash-out-refinance/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority><image:image><image:loc>https://sumlymoney.com/photos/couple-renovation-plans.webp</image:loc></image:image></url>
 </urlset>

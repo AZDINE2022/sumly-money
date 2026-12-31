@@ -55,3 +55,6 @@ The owner asked for this on 30 Dec 2026 so that he does not have to ask for the 
 - check_article.py prints OK. publish.py prints "OK: build verified".
 - Open /tmp/full_<id>.png and look at every part of the page: photo, both charts, tables, links, sources.
 - Send the owner the full page picture, not the text alone. Nothing goes live without his approval.
+
+## Photos
+Add every new article id to `articles/photo_map.json` (photo names are the keys of `articles/photo_alt.json`). `apply_images.py` (part of publish.py) then sets the header photo, its alt and title text, the "Image sources" list, the Article image and the image sitemap.
