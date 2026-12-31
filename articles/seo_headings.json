@@ -1,0 +1,732 @@
+{
+ "about": [
+  [
+   "What you will find here",
+   "What you will find on Sumly Money"
+  ]
+ ],
+ "amortization": [
+  [
+   "What an amortization schedule shows",
+   "What an amortization calculator shows"
+  ]
+ ],
+ "car": [
+  [
+   "Costs beyond the payment",
+   "Costs a car loan calculator leaves out"
+  ]
+ ],
+ "cashout": [
+  [
+   "What to enter",
+   "What to enter in the cash-out refinance calculator"
+  ]
+ ],
+ "closing": [
+  [
+   "What to add to the result",
+   "What to add to the closing costs calculator result"
+  ]
+ ],
+ "cmhc": [
+  [
+   "What to add to the result",
+   "What to add to the CMHC calculator result"
+  ]
+ ],
+ "compound": [
+  [
+   "What to add to the result",
+   "What to add to the compound interest calculator result"
+  ]
+ ],
+ "contact": [
+  [
+   "What I can help with",
+   "What I can help with when you contact Sumly Money"
+  ]
+ ],
+ "debt": [
+  [
+   "An example",
+   "Credit card payoff calculator: an example"
+  ]
+ ],
+ "payoff": [
+  [
+   "How the planner works each month",
+   "How the debt payoff planner works each month"
+  ]
+ ],
+ "disclaimer": [
+  [
+   "What Sumly Money is",
+   "What this financial disclaimer covers"
+  ]
+ ],
+ "dti": [
+  [
+   "How lenders use it",
+   "How lenders use a debt-to-income calculator result"
+  ]
+ ],
+ "author": [
+  [
+   "My standards",
+   "Standards in this editorial policy"
+  ]
+ ],
+ "50-30-20-budget-rule": [
+  [
+   "How the rule works",
+   "How the 50/30/20 rule works"
+  ]
+ ],
+ "balance-transfer-cards": [
+  [
+   "Who benefits most",
+   "Who benefits most from balance transfer cards"
+  ]
+ ],
+ "biweekly-mortgage-payments": [
+  [
+   "Five ways to pay the same loan",
+   "Biweekly mortgage payments: five ways to pay the same loan"
+  ]
+ ],
+ "build-credit-from-scratch": [
+  [
+   "A simple first-year plan",
+   "How to build credit from scratch: a first-year plan"
+  ]
+ ],
+ "buy-to-let-mortgage-guide": [
+  [
+   "How BTL mortgages differ",
+   "How a buy to let mortgage differs"
+  ]
+ ],
+ "cmhc-mortgage-insurance": [
+  [
+   "Who needs it",
+   "Who needs CMHC mortgage insurance"
+  ]
+ ],
+ "cost-of-waiting-to-invest": [
+  [
+   "The result by starting age",
+   "The cost of waiting to invest, by starting age"
+  ]
+ ],
+ "credit-card-minimum-payment-trap": [
+  [
+   "Four ways to pay",
+   "Credit card minimum payment compared with three other plans"
+  ]
+ ],
+ "credit-utilization": [
+  [
+   "How to calculate it",
+   "How to calculate credit utilization"
+  ]
+ ],
+ "critical-illness-vs-life-insurance": [
+  [
+   "The key differences",
+   "Critical illness vs life insurance: the key differences"
+  ]
+ ],
+ "debt-avalanche-vs-snowball": [
+  [
+   "Three cards and a 500 monthly budget",
+   "Debt avalanche vs snowball: three cards and a 500 budget"
+  ]
+ ],
+ "debt-consolidation": [
+  [
+   "How a consolidation loan works",
+   "How a debt consolidation loan works"
+  ]
+ ],
+ "fixed-vs-variable-mortgage": [
+  [
+   "Which rate suits you",
+   "Fixed vs variable mortgage: which suits you"
+  ]
+ ],
+ "how-much-house-can-you-afford": [
+  [
+   "How lenders measure what you can afford",
+   "How lenders measure how much house you can afford"
+  ]
+ ],
+ "how-to-calculate-rental-yield": [
+  [
+   "A short checklist before you trust a yield",
+   "A checklist before you calculate rental yield and trust it"
+  ]
+ ],
+ "how-to-read-your-electricity-bill": [
+  [
+   "What to check on every bill",
+   "How to read your electricity bill: what to check each time"
+  ]
+ ],
+ "credit-score": [
+  [
+   "Steps that help",
+   "Steps on how to improve a credit score"
+  ]
+ ],
+ "income-tax-brackets-explained": [
+  [
+   "How it works in the US",
+   "Income tax brackets explained for the US"
+  ]
+ ],
+ "inflation-vs-savings-rate": [
+  [
+   "What the balance buys, in today’s money",
+   "Inflation and savings: what the balance buys in today's money"
+  ]
+ ],
+ "insurance-basics": [
+  [
+   "The key terms",
+   "Insurance basics: the key terms"
+  ]
+ ],
+ "lower-car-insurance": [
+  [
+   "Compare quotes every year, like for like",
+   "How to lower your car insurance premium with yearly quotes"
+  ]
+ ],
+ "money-basics-explained": [
+  [
+   "1. Net worth",
+   "Personal finance basics start with net worth"
+  ]
+ ],
+ "money-checklist-2027": [
+  [
+   "1. Write down your budget",
+   "Money checklist 2027, step 1: write down your budget"
+  ]
+ ],
+ "money-moves-by-age": [
+  [
+   "In your 20s, and at 19 or 20",
+   "Money tips by age: your 20s, including 19 and 20"
+  ]
+ ],
+ "money-tips-for-retirees": [
+  [
+   "Start with the monthly number",
+   "Financial tips for retirees start with the monthly number"
+  ]
+ ],
+ "monthly-money-routine": [
+  [
+   "1. Split your take-home pay",
+   "How to manage your money, step 1: split your take-home pay"
+  ]
+ ],
+ "mortgage-amortization-schedule-explained": [
+  [
+   "What changes the schedule",
+   "What changes an amortization schedule"
+  ]
+ ],
+ "mortgage-points-explained": [
+  [
+   "What a point is",
+   "What mortgage points are"
+  ]
+ ],
+ "mortgage-rate-1-percent-cost": [
+  [
+   "The monthly payment",
+   "Monthly payment at each mortgage rate"
+  ]
+ ],
+ "mortgage-stress-test-canada": [
+  [
+   "How the test works",
+   "How the Canadian mortgage stress test works"
+  ]
+ ],
+ "pay-off-debt-or-invest": [
+  [
+   "A sensible order",
+   "Pay off debt or invest: a sensible order"
+  ]
+ ],
+ "pay-off-mortgage-early": [
+  [
+   "Ways to pay your mortgage off faster",
+   "Ways to pay off your mortgage early"
+  ]
+ ],
+ "personal-loan-vs-credit-card": [
+  [
+   "Key differences",
+   "Personal loan vs credit card: key differences"
+  ]
+ ],
+ "refinance-student-loans": [
+  [
+   "Comparing offers",
+   "How to refinance student loans: comparing offers"
+  ]
+ ],
+ "rental-property-cash-flow": [
+  [
+   "The cash flow formula",
+   "The rental property cash flow formula"
+  ]
+ ],
+ "same-mortgage-three-countries": [
+  [
+   "How much the convention changes the payment",
+   "How the convention changes mortgage payments"
+  ]
+ ],
+ "solar-battery-storage-worth-it": [
+  [
+   "When a battery makes more sense",
+   "When is a solar battery worth it?"
+  ]
+ ],
+ "solar-panels-pros-and-cons": [
+  [
+   "The main advantages",
+   "Solar panels pros and cons: the main advantages"
+  ]
+ ],
+ "term-life-insurance-young-family": [
+  [
+   "How much cover do you need?",
+   "How much term life insurance does a young family need?"
+  ]
+ ],
+ "term-vs-whole": [
+  [
+   "Side-by-side comparison",
+   "Term vs whole life insurance side by side"
+  ]
+ ],
+ "uk-house-deposit": [
+  [
+   "The usual minimum: 5% to 10%",
+   "The usual minimum house deposit in the UK: 5% to 10%"
+  ]
+ ],
+ "home-insurance-coverage": [
+  [
+   "What is usually covered",
+   "What does home insurance cover as standard"
+  ]
+ ],
+ "when-does-refinancing-pay-off": [
+  [
+   "The break-even sum",
+   "The refinance break even sum"
+  ]
+ ],
+ "heloc": [
+  [
+   "What to add to the result",
+   "What to add to the HELOC calculator result"
+  ]
+ ],
+ "method": [
+  [
+   "Conventions I use",
+   "Conventions in how I calculate"
+  ]
+ ],
+ "home": [
+  [
+   "Most used calculators",
+   "Most used money calculators"
+  ]
+ ],
+ "inflation": [
+  [
+   "Who is most affected",
+   "Who an inflation calculator result matters to most"
+  ]
+ ],
+ "deductible": [
+  [
+   "An example",
+   "Insurance deductible calculator: an example"
+  ]
+ ],
+ "ltt": [
+  [
+   "How to use the result",
+   "How to use the land transfer tax calculator result"
+  ]
+ ],
+ "lbtt": [
+  [
+   "Scope of this calculator",
+   "Scope of this LBTT calculator"
+  ]
+ ],
+ "lifecover": [
+  [
+   "What the calculator gives you, and what an insurer adds",
+   "What the life insurance calculator gives you, and what an insurer adds"
+  ]
+ ],
+ "loan": [
+  [
+   "Using the calculator well",
+   "Using the loan calculator well"
+  ]
+ ],
+ "mortgage": [
+  [
+   "What your payment is made of",
+   "What your mortgage calculator payment is made of"
+  ]
+ ],
+ "networth": [
+  [
+   "What your net worth really tells you",
+   "What a net worth calculator really tells you"
+  ]
+ ],
+ "privacy": [
+  [
+   "Who I am",
+   "Who I am and who this privacy policy covers"
+  ]
+ ],
+ "refinance": [
+  [
+   "An example",
+   "Refinance calculator: an example"
+  ]
+ ],
+ "rentbuy": [
+  [
+   "How the calculator works",
+   "How the rent vs buy calculator works"
+  ]
+ ],
+ "yield": [
+  [
+   "Gross yield",
+   "Rental yield calculator: gross yield"
+  ]
+ ],
+ "retirement": [
+  [
+   "An example",
+   "Retirement calculator: an example"
+  ]
+ ],
+ "savings": [
+  [
+   "An example",
+   "Savings calculator: an example"
+  ]
+ ],
+ "goal": [
+  [
+   "An example",
+   "Savings goal calculator: an example"
+  ]
+ ],
+ "solar": [
+  [
+   "How the calculator works",
+   "How the solar panel payback calculator works"
+  ]
+ ],
+ "stamp": [
+  [
+   "An example",
+   "Stamp duty calculator: an example"
+  ]
+ ],
+ "student": [
+  [
+   "An example",
+   "Student loan calculator: an example"
+  ]
+ ],
+ "takehome": [
+  [
+   "An example",
+   "Take home pay calculator: an example"
+  ]
+ ],
+ "terms": [
+  [
+   "1. Who I am and what these terms cover",
+   "1. Who I am and what these terms of use cover"
+  ]
+ ],
+ "100k-now-or-1000-a-month-for-10-years": [
+  [
+   "What the monthly payments are worth today",
+   "100,000 now or 1,000 a month: what the payments are worth today"
+  ]
+ ],
+ "5-percent-vs-7-percent-return": [
+  [
+   "How much difference does 2% make over time?",
+   "5% vs 7% return: how much difference over time?"
+  ]
+ ],
+ "60000-vs-100000-salary-take-home-pay": [
+  [
+   "United States, 2027",
+   "60,000 vs 100,000 take home in the US, 2027"
+  ]
+ ],
+ "a-family-file-of-money-documents": [
+  [
+   "What goes in it",
+   "What goes in a family file of money documents"
+  ]
+ ],
+ "cancel-unused-subscriptions": [
+  [
+   "Cancel and keep proof",
+   "Cancel subscriptions and keep proof"
+  ]
+ ],
+ "diversification-with-examples": [
+  [
+   "One holding compared with twenty",
+   "Diversification examples: one holding compared with twenty"
+  ]
+ ],
+ "employer-pension-match-us-uk-canada": [
+  [
+   "What is an employer match?",
+   "What is an employer pension match?"
+  ]
+ ],
+ "first-time-buyer-costs-us-uk-canada": [
+  [
+   "How much cash does a first-time buyer need?",
+   "How much are first time buyer costs?"
+  ]
+ ],
+ "getting-ready-for-freelance-work": [
+  [
+   "Check the rules where you live",
+   "Freelance money checklist: check the rules where you live"
+  ]
+ ],
+ "hidden-costs-of-buying-a-home": [
+  [
+   "What are the hidden costs of buying a house?",
+   "What are the hidden costs of buying a home?"
+  ]
+ ],
+ "how-to-choose-a-financial-adviser": [
+  [
+   "Decide what you need first",
+   "How to choose a financial adviser: decide what you need"
+  ]
+ ],
+ "how-to-choose-an-insurance-deductible": [
+  [
+   "What is a deductible?",
+   "What is an insurance deductible?"
+  ]
+ ],
+ "how-to-save-200-dollars-a-month": [
+  [
+   "Start with one month of spending",
+   "How to save money: start with one month of spending"
+  ]
+ ],
+ "how-to-spot-a-financial-scam": [
+  [
+   "The four signs",
+   "Four signs that help you spot a financial scam"
+  ]
+ ],
+ "income-tax-compared-us-uk-canada": [
+  [
+   "How does income tax compare?",
+   "How is income tax compared across three countries?"
+  ]
+ ],
+ "money-as-a-couple": [
+  [
+   "How should couples manage money?",
+   "Managing money as a couple: where to start"
+  ]
+ ],
+ "money-changes-2027-us-uk-canada": [
+  [
+   "When the changes start",
+   "When the money changes in 2027 start"
+  ]
+ ],
+ "money-rules-of-thumb": [
+  [
+   "When a rule of thumb misleads",
+   "When money rules of thumb mislead"
+  ]
+ ],
+ "money-steps-after-a-job-loss": [
+  [
+   "Day one: collect the facts",
+   "Day one after a job loss: collect the facts"
+  ]
+ ],
+ "moving-costs-checklist": [
+  [
+   "A sample moving budget",
+   "Moving costs checklist with a sample budget"
+  ]
+ ],
+ "new-car-or-used-car": [
+  [
+   "Is it better to buy new or used?",
+   "Is it better to buy a new or used car?"
+  ]
+ ],
+ "rent-or-buy-over-10-years": [
+  [
+   "The example",
+   "Rent vs buy over 10 years: the example"
+  ]
+ ],
+ "setting-money-goals-you-can-keep": [
+  [
+   "Make the goal SMART",
+   "Make your money goals SMART"
+  ]
+ ],
+ "teaching-kids-about-money-by-age": [
+  [
+   "Why start early",
+   "Why start teaching kids about money early"
+  ]
+ ],
+ "true-cost-of-a-30000-dollar-car": [
+  [
+   "Costs outside the loan",
+   "What adds to a $30,000 car cost outside the loan"
+  ]
+ ],
+ "what-a-1-percent-fee-costs-over-30-years": [
+  [
+   "How a small percentage grows large",
+   "How a 1% investment fee grows large"
+  ]
+ ],
+ "your-first-1000-dollar-emergency-fund": [
+  [
+   "Why start with $1,000",
+   "Why a first 1,000 emergency fund comes first"
+  ]
+ ],
+ "15-vs-30-year-mortgage": [
+  [
+   "300,000 at 6.5%: 15 years against 30",
+   "15 year vs 30 year mortgage on 300,000 at 6.5%"
+  ]
+ ],
+ "401k-vs-ira": [
+  [
+   "Key differences",
+   "401(k) vs IRA: key differences"
+  ]
+ ],
+ "closing-costs-us-uk-canada-explained": [
+  [
+   "United States: the estimate and the final bill",
+   "US closing costs: the estimate and the final bill"
+  ]
+ ],
+ "emergency-fund": [
+  [
+   "How much to save",
+   "How much to save in an emergency fund"
+  ],
+  [
+   "Where to keep it, and where not to",
+   "Where to keep your emergency fund"
+  ]
+ ],
+ "heloc-vs-home-equity-loan-vs-cash-out-refinance": [
+  [
+   "A worked example",
+   "HELOC vs home equity loan: a worked example"
+  ]
+ ],
+ "money-tips-for-19-year-olds": [
+  [
+   "1. Split your first pay",
+   "For 19 year olds, step 1: split your first pay"
+  ]
+ ],
+ "which-account-first": [
+  [
+   "What is the same everywhere",
+   "Which account first: what is the same everywhere"
+  ]
+ ],
+ "a-budget-for-a-new-baby": [
+  [
+   "Start with where you are",
+   "Start your baby budget with where you are"
+  ]
+ ],
+ "can-you-retire-with-500000": [
+  [
+   "How long $500,000 lasts",
+   "Can you retire with 500k? How long it lasts"
+  ]
+ ],
+ "how-long-to-save-100000-dollars": [
+  [
+   "Months to reach $100,000",
+   "How long to save $100,000, month by month"
+  ]
+ ],
+ "investing-a-fixed-amount-monthly": [
+  [
+   "What is dollar-cost averaging?",
+   "What is investing monthly, or dollar-cost averaging?"
+  ]
+ ],
+ "no-spend-month": [
+  [
+   "What can you buy in a no-spend month?",
+   "No spend month rules: what can you buy?"
+  ]
+ ],
+ "same-salary-take-home-us-uk-canada": [
+  [
+   "What is left from 60,000?",
+   "What is the take home pay on 60,000?"
+  ]
+ ],
+ "what-can-10-dollars-a-day-become": [
+  [
+   "The balance at three rates",
+   "What $10 a day becomes at three rates"
+  ]
+ ],
+ "quiz": [
+  [
+   "About this quiz",
+   "About this money personality quiz"
+  ]
+ ]
+}
