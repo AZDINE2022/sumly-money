@@ -1,0 +1,107 @@
+{
+ "id": "diversification-with-examples",
+ "il": "Diversification",
+ "t": "Diversification explained with simple examples",
+ "h": "<div class='tip'><b>Key takeaway</b>Diversification means spreading money across many investments so one bad result hurts less. Put $10,000 in one share that halves and you keep $5,000. Hold twenty equal shares and the same fall costs $250.</div><figure class=\"fg2\"></figure><figure class=\"ph\" style=\"margin:16px 0\"><img src=\"/photos/savings.webp\" width=\"1080\" height=\"480\" alt=\"A young woman looking thoughtfully at a bicycle\" style=\"width:100%;height:auto;border-radius:16px\"></figure><p>Nobody knows which company or market will do well next year. Spreading your money is a way of admitting that and planning for it. This page shows what spreading does with simple numbers, where it stops helping and how to check what you already own.</p><h2>What is diversification?</h2><p>Investor.gov, the investor education site of the US Securities and Exchange Commission, describes diversification as spreading money among different investments to reduce risk. Its short version is the old advice about eggs and baskets. You can spread across types of asset, such as shares, bonds and cash, and also inside each type.</p><h2>One holding compared with twenty</h2><p>Start with $10,000. In the first case it all goes into one company. In the second it goes into twenty companies, $500 each. Then one company falls by half and the others stay where they are.</p><p><b>One company falls by 50%</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">How you hold $10,000</th><th scope=\"col\">Loss</th><th scope=\"col\">What is left</th></tr></thead><tbody><tr><th scope=\"row\">1 company</th><td data-l=\"Loss\">$5,000</td><td data-l=\"What is left\">$5,000</td></tr><tr><th scope=\"row\">5 equal companies</th><td data-l=\"Loss\">$1,000</td><td data-l=\"What is left\">$9,000</td></tr><tr><th scope=\"row\">20 equal companies</th><td data-l=\"Loss\">$250</td><td data-l=\"What is left\">$9,750</td></tr><tr><th scope=\"row\">100 equal companies</th><td data-l=\"Loss\">$50</td><td data-l=\"What is left\">$9,950</td></tr></tbody></table></div><figure class=\"ig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1080 480\" role=\"img\" aria-label=\"Money left after one company halves\"><rect width=\"1080\" height=\"480\" rx=\"32\" fill=\"#0F2640\"/><text x=\"50\" y=\"76\" font-size=\"46\" font-weight=\"800\" fill=\"#EAF1F8\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Money left after one company halves</text><text x=\"50\" y=\"154\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">100 companies</text><text x=\"1030\" y=\"154\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$9,950</text><rect x=\"50\" y=\"172\" width=\"980\" height=\"34\" rx=\"12\" fill=\"#C6F432\"/><text x=\"50\" y=\"274\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">20 companies</text><text x=\"1030\" y=\"274\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$9,750</text><rect x=\"50\" y=\"292\" width=\"960\" height=\"34\" rx=\"12\" fill=\"#6AA6FF\"/><text x=\"50\" y=\"394\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">1 company</text><text x=\"1030\" y=\"394\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$5,000</text><rect x=\"50\" y=\"412\" width=\"492\" height=\"34\" rx=\"12\" fill=\"#F5B544\"/></svg><figcaption>Starting sum $10,000. Other holdings unchanged.</figcaption></figure><p>The example keeps the other prices still so you can see one effect on its own. In real markets prices move together to some degree, especially in a sharp fall.</p><h2>Spread across types of asset</h2><p>Shares, bonds and cash tend to behave differently. Take $10,000 held entirely in shares during a year when shares fall 30%. You end with $7,000. Hold $6,000 in shares and $4,000 in bonds that stay flat, and you end with $8,200. Bonds can fall too, so treat the flat figure as an illustration.</p><p>The mix you choose is called asset allocation. Investor.gov says it depends on two things: how long you plan to invest and how much loss you are willing and able to accept. Money needed next year calls for more cash than money needed in thirty years.</p><h2>Funds can do the spreading</h2><p>A mutual fund or exchange traded fund pools money from many people and buys many holdings. That gives a small saver a slice of a large basket. The same Investor.gov page warns that a fund does not guarantee diversification. A fund that holds one industry can fall as hard as a single share.</p><p>Read <a href=\"#what-is-an-index-fund\">what an index fund is</a> for the most common wide basket and what it costs.</p><h2>Check for overlap</h2><p>Owning four funds can feel safe while all four hold the same large companies. Open each fact sheet and list the top ten holdings. If the same names keep appearing, your money is more concentrated than the number of funds suggests.</p><h2>Your job and your home count too</h2><p>A person who works for a company and holds its shares relies on it twice. If trouble comes, the pay and the savings can fall in the same month. A home is also a large single asset in one town. Add these to the picture before you decide how much more to put in one place.</p><h2>Rebalancing</h2><p>A mix drifts over time. Suppose you start with $6,000 in shares and $4,000 in bonds. Shares rise by half and bonds stay flat. You now have $9,000 and $4,000, so shares make up about 69% of $13,000. To return to 60% you would move $1,200 from shares to bonds.</p><p><b>Restoring a 60 and 40 mix</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Stage</th><th scope=\"col\">Shares</th><th scope=\"col\">Bonds</th><th scope=\"col\">Share of total</th></tr></thead><tbody><tr><th scope=\"row\">Start</th><td data-l=\"Shares\">$6,000</td><td data-l=\"Bonds\">$4,000</td><td data-l=\"Share of total\">60%</td></tr><tr><th scope=\"row\">After shares rise 50%</th><td data-l=\"Shares\">$9,000</td><td data-l=\"Bonds\">$4,000</td><td data-l=\"Share of total\">69%</td></tr><tr><th scope=\"row\">After rebalancing</th><td data-l=\"Shares\">$7,800</td><td data-l=\"Bonds\">$5,200</td><td data-l=\"Share of total\">60%</td></tr></tbody></table></div><p>Investor.gov notes that some experts suggest doing this every six or twelve months, or when a part drifts past a limit you set, and that it works best done fairly rarely. New contributions can go to the smaller side, which avoids selling. Selling can bring tax and fees, so check first.</p><h2>What spreading cannot do</h2><ul><li>It cannot stop losses when whole markets fall together.</li><li>It cannot turn a short timeline into a long one.</li><li>It cannot cancel high fees.</li><li>It will always leave some part of your money behind the best performer.</li></ul><p>The last point is the price of the protection. In a year when one share triples, the person who holds hundreds earns far less than the person who held that share. You give up that chance to avoid the opposite one.</p><h2>A check you can do tonight</h2><ul><li>List every account and what each one holds.</li><li>Add up how much sits in shares, bonds and cash.</li><li>Mark any single company above 10% of the total.</li><li>Note funds that hold the same top names.</li><li>Write the mix you want and the date you will review it.</li></ul><p>The 10% mark is a simple flag I use in this list to prompt a second look. It is my own working line, and your situation may call for a different one.</p><h2>Before you change anything</h2><p>Build a cash cushion first, so a surprise bill does not force you to sell at a low point. See <a href=\"#emergency-fund\">how to build an emergency fund</a>. Costly debt usually deserves attention before new investments.</p><h2>Common mistakes</h2><p>One mistake is collecting funds as if the count were the goal. Another is adding whatever rose most last year, which piles money into the area that is already expensive. A third is holding cash for every goal because shares feel risky, so money meant for thirty years ahead barely grows.</p><h2>Related guides and tools</h2><p>Try your own figures in the <a href=\"#compound\">compound interest calculator</a> and the <a href=\"#retirement\">retirement calculator</a>.</p><p>Read <a href=\"#how-compound-interest-works\">how compound interest works</a>, <a href=\"#cost-of-waiting-to-invest\">the cost of waiting</a>, <a href=\"#pay-off-debt-or-invest\">debt or investing</a> and <a href=\"#how-to-choose-a-financial-adviser\">choosing an adviser</a>.</p><h2>What this leaves out</h2><p>This page does not suggest a mix or a product. Tax rules and account types differ by country.</p><h2>How I checked the numbers</h2><p>The definition, asset mix, fund and rebalancing points come from the Investor.gov page on asset allocation, with a look at its page on index funds for wide baskets. The loss examples are plain arithmetic with round figures.</p><p>This guide is general information to help you understand and compare your options. For your own situation, a qualified adviser can review the details.</p><h2>Common questions</h2><h3>How many shares are enough?</h3><p>There is no single number. A broad fund gives hundreds of holdings in one purchase.</p><h3>Is one index fund diversified?</h3><p>It depends on the index. A fund following a whole market is far wider than one following a single industry.</p><h3>Does diversification lower returns?</h3><p>It narrows the range of outcomes. You miss the extreme win of a single holding and also its extreme loss.</p><h3>How often should I rebalance?</h3><p>Once or twice a year suits many people. Check the tax effect before selling.</p>",
+ "tools": [
+  "compound",
+  "retirement"
+ ],
+ "src": [
+  "INVAA",
+  "SECIDX"
+ ],
+ "dt": [
+  "Diversification",
+  "coins",
+  "steps"
+ ],
+ "seo": [
+  "Diversification Explained With Simple Examples",
+  "What diversification means, what one falling share does to $10,000, how to mix shares and bonds, check fund overlap and rebalance a portfolio.",
+  "diversification examples; asset allocation; rebalancing"
+ ],
+ "ig": {
+  "title": "Spread the risk",
+  "sub": "$10,000, one company halves",
+  "file": "diversification-with-examples",
+  "secs": [
+   {
+    "t": "bars",
+    "head": "Money left",
+    "bw": 300,
+    "items": [
+     [
+      "20 firms",
+      9750,
+      "LI",
+      "$9,750"
+     ],
+     [
+      "1 firm",
+      5000,
+      "AM",
+      "$5,000"
+     ]
+    ]
+   },
+   {
+    "t": "stats",
+    "head": "The same fall",
+    "items": [
+     [
+      "$250",
+      [
+       "Loss with",
+       "20 companies"
+      ],
+      "BL"
+     ],
+     [
+      "$5,000",
+      [
+       "Loss with",
+       "one company"
+      ],
+      "AM"
+     ]
+    ]
+   }
+  ],
+  "strip": [
+   "Spread it,",
+   "then check it."
+  ],
+  "cap": "Example figures."
+ },
+ "og": {
+  "kicker": "Saving and retirement",
+  "title": "Diversification",
+  "sub": "One bad result should not sink you.",
+  "num": "20",
+  "line": "holdings compared",
+  "fs": 84
+ },
+ "seq": 64,
+ "date": "2027-04-30",
+ "c": 3,
+ "verified_numbers": {
+  "10,000": "sumly calculation",
+  "5,000": "sumly calculation",
+  "250": "sumly calculation",
+  "500": "sumly calculation",
+  "1,000": "sumly calculation",
+  "9,000": "sumly calculation",
+  "9,750": "sumly calculation",
+  "100": "sumly calculation",
+  "9,950": "sumly calculation",
+  "7,000": "sumly calculation",
+  "6,000": "sumly calculation",
+  "4,000": "sumly calculation",
+  "8,200": "sumly calculation",
+  "13,000": "sumly calculation",
+  "1,200": "sumly calculation",
+  "7,800": "sumly calculation",
+  "5,200": "sumly calculation"
+ }
+}
