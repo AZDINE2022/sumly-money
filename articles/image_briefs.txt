@@ -1,0 +1,228 @@
+emergency-fund|N|امرأة في مطبخها تنظر إلى غسالة معطلة وبقعة ماء على الأرض وهي تتصل بفني|A woman in her kitchen phoning a repair technician beside a broken washing machine with a puddle on the floor
++|برطمان مدخرات على رف منزلي بجانب مفتاح ربط|A glass savings jar half full of coins on a home shelf next to a wrench
+50-30-20-budget-rule|K
++|ثلاثة برطمانات مختلفة الامتلاء على طاولة: الأكبر للضروريات ثم الرغبات ثم الادخار|Three glass jars of coins on a kitchen table, filled to clearly different levels, largest first
+cost-of-waiting-to-invest|N|شابة في العشرين ورجل في الخمسين من العائلة نفسها يغرسان شتلة صغيرة بجانب شجرة كبيرة|A woman in her twenties and a man in his fifties planting a small sapling beside a mature tree
++|ساعة رملية على مكتب بجانب كومة عملات صغيرة|An hourglass on a desk beside a small stack of coins
+401k-vs-ira|N|موظفة أمريكية في منتصف الثلاثينات تراجع أوراق مزايا العمل في مكتبها|A woman in her thirties reviewing a benefits folder at her office desk in the US
++|رجل في المنزل يفتح حساب تقاعد خاصاً على حاسوبه مساءً|A man at home in the evening setting up a personal account on a laptop with a notebook beside him
+isa-vs-pension|N|رجل بريطاني يقف عند طاولة عليها صندوقان خشبيان منفصلان، أحدهما مقفل، يضع عملة في المفتوح|A man at a table with two separate wooden money boxes, one open and one locked with a small padlock, dropping a coin in the open one
++|زوجان متقاعدان يمشيان في حديقة إنجليزية|A retired couple walking through an English park
+tfsa-vs-rrsp|N|امرأة كندية بكنزة شتوية تقارن بين مغلفين على طاولتها وخلف النافذة ثلج|A woman in a winter sweater comparing two plain envelopes at her table with snow outside the window
++|زوجان كنديان مسنان يشربان القهوة أمام كوخ على بحيرة|An older couple with coffee on the deck of a lakeside cabin in Canada
+what-is-apr|K
++|امرأة تقارن عرضين ماليين مطبوعين جنباً إلى جنب وبيدها قلم|A woman comparing two printed loan offers side by side with a pen, no readable text
+income-tax-brackets-explained|N|سلم من صفوف عملات متدرجة الارتفاع ويد تضيف عملة إلى أعلى درجة فقط|A staircase of coin stacks rising in steps, a hand adding a coin only to the top step
++|موظف يبتسم وهو يقرأ كشف راتبه بعد زيادة|An employee smiling while reading a payslip at his desk
+inflation-vs-savings-rate|N|يدان تحملان سلتي تسوق متطابقتين: إحداهما ممتلئة والأخرى نصف فارغة|Two identical shopping baskets on a counter, one full and one half empty
++|امرأة مسنة تنظر إلى رفوف المتجر بتمعن|An older woman looking carefully at supermarket shelves
+build-credit-from-scratch|K
++|شاب يستلم أول بطاقة مصرفية له في ظرف عند باب شقته|A young man opening an envelope with his first bank card at his apartment door, card details not visible
+credit-card-minimum-payment-trap|K
++|رجل متعب ينظر إلى تقويم حائط طويل الأمد وبيده بطاقة|A tired man holding a bank card and looking at a wall of many calendar pages
+credit-utilization|K
+debt-avalanche-vs-snowball|N|امرأة ترتب عدة فواتير في صف من الأصغر إلى الأكبر على أرضية غرفتها|A woman arranging several bills in a row from smallest to largest on the floor
++|رجل يشطب بسعادة أول دين في قائمة على الثلاجة|A man happily crossing the first line off a handwritten list on his fridge
+debt-consolidation-loan|N|يدان تجمعان عدة فواتير متفرقة في ملف واحد بمشبك|Hands gathering several scattered bills into a single folder with one clip
++|رجل يجلس مع موظف قرض في فرع مصرفي|A man sitting with a loan officer at a bank branch desk
+personal-loan-vs-credit-card|K
++|زوجان يتسلمان أثاثاً كبيراً اشترياه للتو|A couple receiving a newly delivered sofa in their living room
+pay-off-debt-or-invest|N|رجل ممسك بورقة نقدية واقف أمام خيارين على الطاولة: كومة فواتير ونبتة صغيرة في وعاء عملات|A man holding cash, choosing between a pile of bills and a small plant growing from a jar of coins
+refinance-student-loans|K
++|خريجة تتصل بجهة قرضها ومعها أوراق على طاولة المطبخ|A young graduate on the phone with loan paperwork at a kitchen table
+improve-credit-score|N|امرأة تضبط تذكير دفع على هاتفها أمام تقويم معلق|A woman setting a reminder on her phone in front of a wall calendar with one day circled
++|رجل يقرأ تقريره الائتماني المطبوع بقلم تأشير|A man checking a printed report with a highlighter, no readable text
+balance-transfer-cards|K
++|يد تحمل بطاقة قديمة وأخرى جديدة فوق تقويم|Two hands holding an old bank card and a new one above a desk calendar
+monthly-savings-for-a-goal|N|زوجان يلصقان صورة هدفهما (بيت صغير) فوق برطمان ادخار|A couple sticking a photo of a small house onto a savings jar
+15-year-vs-30-year-mortgage|N|زوجان أمام منزلهما وبيدهما روزنامتان: رفيعة وسميكة|A couple at their kitchen table holding a house model, a thin calendar pad and a thick one in front of them
++|زوجان مسنان يحتفلان بآخر قسط أمام بيتهما|An older couple celebrating in front of their paid off house
+biweekly-mortgage-payments|N|يد تؤشر على تقويم حائط كل أسبوعين وبجانبه نموذج بيت صغير|A hand circling every second Friday on a wall calendar, a small model house on the table below
+buy-to-let-mortgage-guide|K
++|مالك يسلم مفاتيح شقة لمستأجرين|A landlord handing keys to two new tenants in a bright empty flat
+closing-costs-us-uk-canada-explained|N|مشترية توقع عقد شراء المنزل أمام محامية ومفاتيح على الطاولة|A home buyer signing documents with a solicitor, house keys on the table
++|زوجان يضيفان الفواتير بآلة حاسبة قبل يوم التسليم|A couple adding up invoices with a calculator among packing boxes
+cmhc-mortgage-insurance|N|زوجان كنديان مع مستشارة رهن أمام نموذج بيت تغطيه مظلة صغيرة|A couple with a mortgage adviser, a small model house under a tiny umbrella on the desk
++|منزل كندي نموذجي مغطى بالثلج|A typical Canadian suburban house in winter snow
+fixed-vs-variable-mortgage|N|نموذجا بيت على طاولة: تحت أحدهما خط مستوٍ من المكعبات وتحت الآخر مكعبات متعرجة|Two small model houses on a table, one on a level row of wooden blocks and one on a row of uneven heights
++|زوجان يستشيران مستشاراً مصرفياً|A couple discussing options with a bank adviser
+heloc-vs-home-equity-loan-vs-cash-out-refinance|K
++|مطبخ قيد التجديد وعمال يركبون الخزائن|Workers installing new cabinets in a kitchen under renovation
+how-much-house-can-you-afford|K
++|زوجان يحسبان دخلهما وديونهما بآلة حاسبة على طاولة الطعام|A couple with a calculator, payslips and bills at the dining table
+mortgage-amortization-schedule-explained|N|امرأة تتابع بإصبعها جدول أقساط طويلاً مطبوعاً وبجانبها نموذج بيت|A woman running her finger down a long printed schedule with a model house beside her, no readable text
+mortgage-points-explained|N|مشترٍ يدفع مبلغاً مقدماً عند طاولة مقرض ونموذج بيت بينهما|A buyer handing a cheque across a lender's desk with a model house between them
+mortgage-rate-1-percent-cost|N|ميزان بكفتين عليهما نموذجا بيت متماثلان وعملات أكثر قليلاً في كفة|A balance scale with two identical model houses, one side holding slightly more coins
+mortgage-stress-test-canada|N|زوجان متوتران قليلاً أمام مستشار يراجع ملفهما في مكتب كندي|A slightly anxious couple waiting while a mortgage adviser reviews their file
+pay-off-mortgage-early|N|رجل يضع ظرفاً إضافياً بجانب قسط البيت ويبتسم|A smiling man adding an extra envelope next to a model house on his desk
++|عائلة تحتفل أمام باب بيتها|A family celebrating on the doorstep of their home
+remortgage-guide|N|امرأة بريطانية تقرأ رسالة انتهاء العرض الثابت وتقويم خلفها|A woman in a British kitchen reading a letter with a calendar on the wall behind her
++|زوجان يقارنان العروض على الحاسوب ومعهما ملف البيت|A couple comparing deals on a laptop with a house folder open
+same-mortgage-three-countries|N|ثلاثة نماذج بيوت بطرز أمريكي وبريطاني وكندي مصطفة على طاولة|Three small model houses in American, British and Canadian styles lined up on a table
+uk-house-deposit|K
++|زوجان شابان يضعان مالاً في صندوق ادخار على شكل بيت|A young couple putting notes into a house shaped money box
+what-is-pmi|N|زوجان يوقعان رهن منزلهما ونموذج بيت تحت درع زجاجي على مكتب المقرض|A couple signing at a lender's desk with a model house under a glass dome
+when-does-refinancing-pay-off|N|رجل يضع كومة عملات في كفة وكومة شهرية صغيرة متتالية في الأخرى بجانب نموذج بيت|A man laying out one tall stack of coins and a row of small monthly stacks beside a model house
+rental-property-cash-flow|N|مالكة عقار تفرز إيصالات الإصلاح والضرائب ومعها مفتاح الشقة|A landlord sorting repair receipts at a table with a flat key beside her
++|سباك يصلح حنفية في شقة مؤجرة|A plumber fixing a sink in a rented flat
+how-to-calculate-rental-yield|N|رجل يقف أمام عمارة صغيرة للإيجار ومعه آلة حاسبة|A man with a calculator standing outside a small rental apartment building
+how-to-read-your-electricity-bill|N|امرأة تقرأ فاتورة وهي واقفة بجانب عداد الكهرباء|A woman holding a bill while reading the electricity meter on the wall
++|عداد ذكي قريب في مطبخ|Close view of a home smart energy monitor on a kitchen counter, no brand
+solar-panels-pros-and-cons|K
++|عامل يركب ألواحاً شمسية على سطح|An installer in safety gear fitting solar panels on a house roof
+solar-battery-storage-worth-it|N|بطارية منزلية مثبتة على جدار المرآب وصاحب البيت ينظر إليها مع الفني|A homeowner and technician looking at a wall mounted home battery in a garage, no brand
++|بيت مضاء ليلاً أثناء انقطاع الحي|One house with lights on in a dark street during a power cut
+renters-insurance-explained|K
++|مستأجرة تنظر إلى تسرب ماء أفسد أثاثها|A tenant looking at water damage on her sofa in a rented apartment
+what-does-home-insurance-cover|N|صاحب بيت يصور بهاتفه سقفاً تضرر من تسرب الماء|A homeowner photographing a water damaged ceiling with his phone
++|شجرة سقطت على سياج ومرآب بعد عاصفة|A fallen tree on a garden fence and detached garage after a storm
+insurance-basics|N|مظلة كبيرة فوق نموذج بيت وسيارة صغيرة على طاولة|A hand holding a small umbrella over a model house and toy car on a table
++|وكيل تأمين يشرح وثيقة لعميلة|An insurance agent explaining a policy document to a woman
+do-i-need-life-insurance|K
+term-life-insurance-for-young-families|K
++|أم وأب يقرآن وثيقة بعد نوم الأطفال|Two parents reading a policy at the table at night with children's drawings on the fridge
+term-vs-whole-life-insurance|N|زوجان يقارنان ملفين مع وكيل: أحدهما رفيع والآخر سميك|A couple with an agent comparing a thin folder and a thick folder
+critical-illness-vs-life-insurance|N|امرأة تتعافى في غرفة مستشفى وزوجها يمسك يدها وأوراق على الطاولة|A woman recovering in a hospital room, her partner holding her hand, papers on the side table
++|امرأة تمشي في حديقة بعد التعافي مع عائلتها|A woman walking in a park with her family after recovery
+lower-car-insurance-premium|N|سائقة تقارن عروض تأمين على هاتفها وهي تقف بجانب سيارتها|A driver comparing quotes on her phone while leaning on her parked car
++|خدش صغير في مصد سيارة وصاحبها يفحصه|A man inspecting a small dent on his car bumper
+roth-vs-traditional-ira|N|رجل أمام ميزان: كفة عليها عملات مع نبتة صغيرة والأخرى عملات مع شجرة صغيرة|A man looking at two plant pots filled with coins, one with a seedling and one with a small tree
+money-basics-explained|N|شابة تكتب ملاحظات من دفتر وحولها برطمان عملات وآلة حاسبة وبطاقة|A young woman taking notes at a desk with a coin jar, calculator and bank card
+money-checklist-2027|N|يد تضع علامة صح في قائمة مكتوبة داخل دفتر جديد مع فنجان قهوة|A hand ticking a box on a handwritten checklist in a new notebook with coffee, no readable text
+money-moves-by-age|N|أربعة أجيال من عائلة واحدة من العشرين إلى الخمسين يجلسون معاً|Four adults of one family, in their twenties, thirties, forties and fifties, talking around a table
+which-account-first|N|امرأة أمام عدة برطمانات فارغة بلا ملصقات تقرر أيها تملأ أولاً|A woman holding coins above a row of empty unlabelled jars, deciding which to fill first
+money-tips-for-19-year-olds|N|شاب في التاسعة عشرة بزي عمله الأول ينظر إلى إشعار راتبه على هاتفه|A 19 year old in a first job apron smiling at a pay notification on his phone
++|شاب يركب دراجته إلى العمل|A young adult cycling to work
+money-tips-for-retirees|K
++|امرأة متقاعدة تزرع حديقتها|A retired woman gardening at home
+monthly-money-routine|K
++|هاتف يعرض تنبيه تحويل يوم الراتب بجانب تقويم|A phone and a desk calendar with payday circled, screen content not readable
+5-percent-vs-7-percent-return|N|نبتتان في وعاءي عملات غرسا معاً وإحداهما أطول بوضوح|Two plants growing from two coin jars side by side, one clearly taller
+what-a-1-percent-fee-costs-over-30-years|N|برطمان عملات به ثقب صغير تتسرب منه العملات ببطء|A coin jar with a small crack, a few coins slipping out onto the table
++|مستثمر يقرأ كشف رسوم بعدسة مكبرة|A man reading a fund statement with a magnifying glass
+sequence-of-returns-risk|N|متقاعد يمشي على شاطئ تحت سماء عاصفة من جهة ومشمسة من الأخرى|A retiree walking a shore under a sky that is stormy on one side and sunny on the other
+how-compound-interest-works|N|صف من أكوام عملات تتضاعف ارتفاعاً وعلى كل منها نبتة أكبر|A row of coin stacks growing steeper from left to right with small plants on top
++|كرة ثلج تكبر وهي تتدحرج على منحدر|A snowball growing as it rolls down a snowy slope
+how-long-to-save-100000-dollars|N|امرأة تلون خانة في لوحة تقدم كبيرة على الحائط|A woman colouring one more square on a large blank progress chart on her wall
++|زوجان ينظران إلى برطمان كبير نصف ممتلئ|A couple looking at a large jar half full of coins
+what-would-you-do-with-50000|N|امرأة أمام طاولة عليها خمس كومات مال منفصلة وهي تفكر|A woman thoughtfully dividing banknotes into five separate piles on a table
++|عائلة تطلع على مخطط توسعة بيتها|A family looking over plans for their home
+100k-now-or-1000-a-month-for-10-years|N|رجل يختار بين حقيبة مال واحدة وصف من الأظرف الشهرية|A man choosing between one large bundle of cash and a long row of small envelopes
+can-you-retire-with-500000|K
++|متقاعد يحسب نفقاته الشهرية على طاولة المطبخ|A retired man working out monthly expenses with a calculator
+retire-early-or-work-less|K
++|رجل في الخمسينات يقضي يوم عمل عادي في ورشته الخشبية|A man in his fifties enjoying a weekday in his woodworking shed
+what-will-100000-buy-in-20-years|N|ورقة نقدية تتقلص ظلها وبجانبها رغيف خبز وقهوة وسلة صغيرة|A hand holding banknotes at a market stall while receiving a noticeably small bag of goods
++|صورة قديمة لمتجر وأخرى حديثة|A vintage grocery shop interior beside a modern one
+how-to-save-10000-in-a-year|N|امرأة تضع ظرفاً في صندوق مع تقويم من اثني عشر شهراً خلفها|A woman putting an envelope into a box in front of a twelve month wall planner
++|شخص يعمل عملاً إضافياً في توصيل الطرود|A person earning extra income delivering parcels
+52-week-saving-challenge|K
++|تقويم أسبوعي مع خانات مؤشرة وبرطمان يمتلئ|A weekly planner with many boxes ticked beside a filling coin jar
+how-to-save-200-dollars-a-month|N|رجل يطبخ غداءه في علب لأيام العمل|A man packing homemade lunches into containers for the work week
++|امرأة تتصل بمزود الإنترنت لتخفيض الفاتورة|A woman calmly phoning a provider with a bill in her hand
++|برطمان مدخرات شهري على طاولة المطبخ|A savings jar receiving banknotes on a kitchen table
+what-can-10-dollars-a-day-become|K
++|ورقة عشرة تدخل برطماناً كل صباح|A hand dropping a banknote into a jar beside a breakfast cup
+pay-yourself-first|N|امرأة تحول جزءاً من راتبها فور وصوله وهي تضع أولاً ظرفاً في صندوق الادخار|A woman placing the first envelope of her pay into a savings box before touching the bills beside it
+how-to-stop-impulse-buying|K
++|شخص يكتب قائمة مشتريات قبل الخروج|A man writing a shopping list at home before going out
++|هاتف مقلوب على الطاولة وسلة إلكترونية مؤجلة|A woman putting her phone face down and walking away from an online basket
+cancel-unused-subscriptions|K
++|امرأة تؤشر على بنود متكررة في كشف حساب|A woman highlighting repeated lines on a bank statement, no readable text
++|بطاقة نادٍ رياضي منسية في درج|A forgotten gym card and dusty trainers in a drawer
+grocery-budget|K
++|رجل يتفقد محتويات الثلاجة قبل التسوق|A man checking his fridge with a notepad before shopping
++|مقارنة علبتين بحجمين أمام الرف|A woman comparing two package sizes in a supermarket aisle, no brands
+needs-vs-wants|K
++|طاولة عليها خبز ودواء ومفتاح بيت في جهة وسماعات وحذاء أنيق في الأخرى|A table split between bread, medicine and a house key on one side and new headphones and fashion shoes on the other
+no-spend-month|N|امرأة تعد قهوتها وعشاءها في البيت وتقويم ثلاثين يوماً بعلامات على الثلاجة|A woman cooking at home beside a thirty day calendar with crossed days on the fridge
++|أصدقاء يقضون وقتاً مجانياً في نزهة بالحديقة|Friends having a homemade picnic in a public park
+envelope-budgeting-method|N|يدان توزعان نقوداً على أظرف متعددة على طاولة|Hands dividing cash into several plain envelopes laid out on a table
++|امرأة تدفع من ظرف عند بائع خضار|A woman paying a greengrocer with cash from an envelope
+zero-based-budget|N|رجل يوزع كل الأوراق النقدية على خانات حتى تفرغ يده|A man placing the last banknote from his hand into a row of labelled-free trays, hands now empty
+budgeting-on-an-irregular-income|K
++|مصورة مستقلة أمام تقويم شهر مزدحم وآخر هادئ|A freelance photographer looking at one busy and one empty month on a wall planner
+getting-ready-for-freelance-work|K
++|مصمم يصافح أول عميل في مقهى|A freelancer shaking hands with a client over a contract at a cafe
++|ثلاثة برطمانات: ضريبة ودخل ومصاريف|A freelancer splitting a payment into three jars on her desk
+gross-pay-vs-net-pay|N|موظف يفتح ظرف راتبه وكومة عملات كبيرة اقتطعت منها أجزاء صغيرة|A coin stack on a desk with a few small portions moved aside, an open payslip envelope behind
++|زميلان يقارنان كشفي راتب|Two colleagues looking at a payslip together
+60000-vs-100000-salary-take-home-pay|N|كومتا عملات مختلفتا الارتفاع وأجزاء مقتطعة أكبر من الأعلى|Two coin stacks of different heights, a larger share moved aside from the taller one
++|موظفة تقرأ عرض عمل في مدينة جديدة|A woman reading a job offer on a train to a new city
+same-salary-take-home-us-uk-canada|N|ثلاثة عمال في ثلاث مدن مختلفة (نيويورك ولندن وتورنتو) بصورة ثلاثية|A three panel image of office workers in New York, London and Toronto
+income-tax-compared-us-uk-canada|N|ثلاثة أظرف ضرائب وأعلام صغيرة للولايات المتحدة وبريطانيا وكندا على مكتب|Small US, UK and Canadian table flags beside a calculator and tax forms with no readable text
+what-to-do-with-a-tax-refund|N|امرأة سعيدة تفتح ظرفاً يحوي شيك استرداد|A happy woman opening an envelope with a refund cheque, no readable details
++|تصليح ضروري للسيارة يدفع من المبلغ|A mechanic showing a customer a worn tyre
++|برطمان طوارئ يمتلئ|Banknotes going into a savings jar
+money-changes-2027-us-uk-canada|N|تقويم مكتبي جديد يقلب على صفحة شهر يناير مع أوراق ونظارة|A new desk calendar turning to January beside glasses and documents, no readable year
++|زوجان متقاعدان يقرآن إشعاراً رسمياً|A retired couple reading an official letter
+uk-tax-year-end-checklist|N|امرأة بريطانية تؤشر على أبريل في تقويم وأمامها ملف وثائق|A woman in a British home office circling a date in early spring on a calendar, documents beside her
++|ربيع في شارع بريطاني|A British terraced street with spring blossom
+employer-pension-match-us-uk-canada|N|يدان تضعان عملتين متطابقتين في برطمان واحد: يد الموظف ويد صاحب العمل|Two hands, one in a business suit sleeve, each dropping a matching coin into the same jar
++|موظفة جديدة تسأل مسؤولة الموارد البشرية|A new employee discussing benefits with a HR manager
+lifestyle-inflation|N|رجل بعد زيادة راتبه أمام سيارة جديدة وساعة فاخرة يتردد|A man with a pay rise letter looking at a luxury watch in a shop window, hesitating
++|زوجان يرفعان التحويل الآلي للادخار|A couple raising a standing transfer on their phone and smiling
+money-as-a-couple|K
++|زوجان يضعان معاً مالاً في برطمان مشترك|Two partners each adding notes to one shared jar
++|حديث هادئ عن المال على الأريكة|A couple having a calm serious conversation on a sofa with a notebook
+money-in-your-30s|N|زوجان في الثلاثينات مع طفل صغير أمام حاسوب ودفتر|A couple in their thirties with a toddler, reviewing plans on a laptop at home
++|مهنية في الثلاثينات تطلب زيادة من مديرها|A woman in her thirties in a confident meeting with her manager
+a-budget-for-a-new-baby|N|زوجان ينتظران مولوداً يركبان سرير الطفل في الغرفة|An expectant couple assembling a cot in a nursery
++|أم تحمل رضيعها وتراجع الفواتير|A mother holding a newborn while checking bills
++|مشتريات مستعملة للرضيع|A parent choosing a second hand pram and baby clothes
+teaching-kids-about-money-by-age|K
++|طفل يدفع بنفسه ثمن شيء صغير في دكان|A child paying a shopkeeper with a few coins while a parent watches
++|مراهقة تعمل ميزانيتها على هاتفها مع والدها|A teenager planning a budget on a phone with her father
+moving-costs-checklist|K
++|عمال نقل يحملون الأثاث إلى الشاحنة|Movers loading furniture into a plain van
++|شخص ينظف الشقة القديمة قبل تسليمها|A tenant cleaning an empty flat before handing it back
+first-time-buyer-costs-us-uk-canada|K
++|زوجان مع فاحص عقار يعاين البيت|A couple with a home inspector checking a house
+hidden-costs-of-buying-a-home|K
++|فاحص يعاين السقف بمصباح|A surveyor inspecting a roof space with a torch
++|سخان ماء يتعطل في البيت الجديد|A new homeowner looking at a leaking water heater
+rent-or-buy-over-10-years|K
++|مستأجرة مرتاحة في شرفة شقتها|A renter relaxing on the balcony of a city apartment
+new-car-or-used-car|K
++|ميكانيكي يفحص سيارة مستعملة قبل شرائها|A mechanic inspecting a used car with the bonnet open beside a buyer
+lease-or-buy-a-car|K
++|عداد مسافات في سيارة|Close view of a car odometer and steering wheel, no brand
+true-cost-of-a-30000-dollar-car|K
++|تعبئة وقود|A driver refuelling a car
++|فاتورة إصلاح في ورشة|A driver looking at a repair invoice in a garage
+co-signing-a-loan|K
++|رجل قلق يقرأ رسالة مطالبة بالدفع|A worried older man reading a demand letter
+student-loan-or-savings-first|K
+how-credit-card-interest-is-calculated|K
++|تقويم يومي مع عملة على كل يوم|A monthly calendar with a single small coin placed on each day
+how-buy-now-pay-later-works|K
++|أربعة طرود متتالية عند الباب|Several delivery parcels stacked at a front door and a surprised woman
+how-to-talk-to-a-creditor|K
++|رجل يكتب ورقة دخل ومصاريف قبل المكالمة|A man writing a one page budget beside his phone before making a call
+what-to-do-if-you-cannot-pay-a-bill|K
++|امرأة تتصل بشركة الكهرباء|A woman on the phone with a utility company, bills on the table
+money-steps-after-a-job-loss|N|رجل يغادر مكتبه حاملاً صندوق أغراضه|A man leaving an office carrying a box of personal belongings
++|يكتب ميزانية الأشهر القادمة|A man planning expenses on paper at home with his partner
++|مقابلة عمل جديدة|A man at a new job interview
+your-first-1000-dollar-emergency-fund|N|شاب يضع أول ورقة في برطمان فارغ|A young adult putting the first banknote into an empty jar
++|إطار سيارة مثقوب على الطريق|A driver looking at a flat tyre by the road
+sinking-funds-for-yearly-bills|N|صف من الأظرف أو البرطمانات لمصاريف سنوية: سيارة وعطلة وهدية|Several jars each with a tiny object beside it: a toy car, a suitcase, a wrapped gift
+how-to-choose-an-insurance-deductible|N|امرأة تزن بين فاتورة إصلاح وقسط شهري أصغر|A woman holding a repair bill in one hand and a small monthly statement in the other, a model car on the table
+how-to-choose-a-financial-adviser|N|زوجان يقابلان مستشارة مالية في مكتبها ويدونان الأسئلة|A couple meeting a financial adviser in her office with a list of questions
++|شخص يتحقق من سجل رسمي على الحاسوب|A man checking an online register on a laptop, screen not readable
+a-family-file-of-money-documents|N|عائلة ترتب وثائق في ملف منظم بفواصل ملونة|Hands organising documents into an accordion file with coloured dividers
++|صندوق آمن ضد الحريق|A small fireproof document box on a shelf
++|مسح الوثائق بالهاتف|A woman scanning a document with her phone
+money-rules-of-thumb|N|رجل يقيس بمسطرة كومة عملات|A man measuring stacks of coins with a wooden ruler
+how-to-spot-a-financial-scam|K
++|رجل مسن يتلقى مكالمة مريبة وابنته تنبهه|An older man on a suspicious call while his daughter gestures to hang up
++|رسالة مزيفة على الهاتف|A thumb hovering over a suspicious message, screen text not readable
+assets-and-liabilities|N|ميزان: في كفة نموذج بيت وسيارة ومدخرات وفي الأخرى فواتير|A balance scale with a model house, toy car and coins on one side and bills on the other
+diversification-with-examples|N|يد توزع البيض على عدة سلال|Hands placing eggs into several small baskets
++|سلة واحدة مقلوبة وبيض مكسور|One dropped basket with a broken egg beside other intact baskets
+setting-money-goals-you-can-keep|K
++|دفتر بخطوات وتواريخ|A woman writing a goal with a date in a notebook, no readable text
+investing-a-fixed-amount-monthly|N|يد تضع المبلغ نفسه كل شهر في برطمان وبجانبه تقويم شهري|A hand adding the same small stack of coins to a jar beside a monthly calendar
++|سلتان بسعرين مختلفين لنفس الفاكهة|The same banknote buying a large bag of apples at one stall and a small bag at another
+what-is-an-index-fund|N|سلة كبيرة واحدة فيها أنواع كثيرة من الفواكه|One large basket holding many different fruits and vegetables
++|مستثمر يقارن رسوم صندوقين|A woman comparing two fund documents with a calculator
