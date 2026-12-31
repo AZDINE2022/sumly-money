@@ -74,7 +74,7 @@ def check(id_):
             u = re.search(r'\b%s:\["[^"]*","(https://[^"]+)"' % code, app)
             if u and len(u.group(1).split('/', 3)[3].strip('/').split('/')) >= 1 and u.group(1).split('/', 3)[3].strip('/'): exact += 1
         if exact < 2: P.append('standard: need 2 sources that open an exact page')
-        if len(a['seo'][0]) > 65 or not 120 <= len(a['seo'][1]) <= 160: P.append('standard: seo title <=65, description 120-160')
+        if not 45 <= len(a['seo'][0]) <= 60 or not 120 <= len(a['seo'][1]) <= 155: P.append('standard: seo title 45-60, description 120-155')
         if len(re.findall(r'<h3>[^<]*\?</h3>', h.split('<h2>Common questions</h2>')[-1])) < 4: P.append('standard: need 4 FAQ questions')
     ids = {l.split()[0] for l in __import__('subprocess').run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'list_ids.py')], capture_output=True, text=True).stdout.splitlines() if l.strip()} | {x['id'] for x in ARTS}
     for l in links:

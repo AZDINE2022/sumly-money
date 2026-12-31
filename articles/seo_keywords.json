@@ -1,0 +1,650 @@
+{
+ "payoff": [
+  "debt payoff planner",
+  "snowball avalanche"
+ ],
+ "15-vs-30-year-mortgage": [
+  "15 year vs 30 year mortgage",
+  "15 year mortgage"
+ ],
+ "401k-vs-ira": [
+  "401(k) vs IRA",
+  "employer match"
+ ],
+ "50-30-20-budget-rule": [
+  "50/30/20 rule",
+  "50 30 20 budget"
+ ],
+ "balance-transfer-cards": [
+  "balance transfer cards",
+  "how do balance transfers work"
+ ],
+ "build-credit-from-scratch": [
+  "how to build credit from scratch",
+  "build credit with no history"
+ ],
+ "buy-to-let-mortgage-guide": [
+  "buy to let mortgage",
+  "BTL mortgage guide"
+ ],
+ "closing-costs-us-uk-canada-explained": [
+  "closing costs",
+  "how much are closing costs"
+ ],
+ "cmhc-mortgage-insurance": [
+  "CMHC mortgage insurance",
+  "mortgage default insurance Canada"
+ ],
+ "credit-utilization": [
+  "credit utilization",
+  "credit utilization ratio"
+ ],
+ "critical-illness-vs-life-insurance": [
+  "critical illness vs life insurance",
+  "critical illness cover UK"
+ ],
+ "debt-avalanche-vs-snowball": [
+  "debt avalanche vs snowball",
+  "debt payoff"
+ ],
+ "debt-consolidation": [
+  "debt consolidation loan",
+  "consolidate credit card debt"
+ ],
+ "do-i-need-life-insurance": [
+  "do I need life insurance",
+  "who needs life insurance"
+ ],
+ "emergency-fund": [
+  "emergency fund",
+  "how much emergency fund"
+ ],
+ "fixed-vs-variable-mortgage": [
+  "fixed vs variable mortgage",
+  "fixed rate mortgage"
+ ],
+ "heloc-vs-home-equity-loan-vs-cash-out-refinance": [
+  "heloc vs home equity loan",
+  "cash out refinance vs heloc"
+ ],
+ "how-much-house-can-you-afford": [
+  "how much house can you afford",
+  "28/36 rule"
+ ],
+ "how-to-calculate-rental-yield": [
+  "how to calculate rental yield",
+  "gross rental yield"
+ ],
+ "credit-score": [
+  "how to improve credit score",
+  "build credit"
+ ],
+ "income-tax-brackets-explained": [
+  "income tax brackets explained",
+  "marginal tax rate"
+ ],
+ "insurance-basics": [
+  "insurance basics",
+  "what is a deductible"
+ ],
+ "isa-vs-pension": [
+  "ISA vs pension",
+  "should I pay into an ISA or pension"
+ ],
+ "lower-car-insurance": [
+  "how to lower car insurance premium",
+  "cheaper car insurance"
+ ],
+ "money-basics-explained": [
+  "personal finance basics",
+  "net worth"
+ ],
+ "money-checklist-2027": [
+  "money checklist 2027",
+  "financial checklist for the new year"
+ ],
+ "money-moves-by-age": [
+  "money tips by age",
+  "financial tips for your 20s"
+ ],
+ "money-tips-for-19-year-olds": [
+  "19 year olds",
+  "financial advice for 19 year olds"
+ ],
+ "money-tips-for-retirees": [
+  "financial tips for retirees",
+  "financial tips for retirees"
+ ],
+ "monthly-money-routine": [
+  "how to manage your money",
+  "monthly budget"
+ ],
+ "mortgage-amortization-schedule-explained": [
+  "amortization schedule",
+  "mortgage amortization"
+ ],
+ "mortgage-points-explained": [
+  "mortgage points",
+  "discount points"
+ ],
+ "mortgage-stress-test-canada": [
+  "Canadian mortgage stress test",
+  "minimum qualifying rate"
+ ],
+ "pay-off-debt-or-invest": [
+  "pay off debt or invest",
+  "pay off debt or save"
+ ],
+ "pay-off-mortgage-early": [
+  "pay off mortgage early",
+  "extra mortgage payments"
+ ],
+ "personal-loan-vs-credit-card": [
+  "personal loan vs credit card",
+  "loan or credit card"
+ ],
+ "refinance-student-loans": [
+  "how to refinance student loans",
+  "student loan refinance"
+ ],
+ "remortgage-guide": [
+  "remortgage",
+  "when to remortgage"
+ ],
+ "rental-property-cash-flow": [
+  "rental property cash flow",
+  "how to calculate cash flow"
+ ],
+ "renters-insurance-explained": [
+  "renters insurance",
+  "what does renters insurance cover"
+ ],
+ "roth-vs-traditional-ira": [
+  "roth vs traditional ira",
+  "roth ira income limit 2027"
+ ],
+ "solar-battery-storage-worth-it": [
+  "is a solar battery worth it",
+  "home battery storage"
+ ],
+ "solar-panels-pros-and-cons": [
+  "solar panels pros and cons",
+  "are solar panels worth it"
+ ],
+ "term-life-insurance-young-family": [
+  "term life insurance for young families",
+  "how much life insurance do I need"
+ ],
+ "term-vs-whole": [
+  "term vs whole life insurance",
+  "term life insurance"
+ ],
+ "tfsa-vs-rrsp": [
+  "TFSA vs RRSP",
+  "RRSP or TFSA first"
+ ],
+ "uk-house-deposit": [
+  "house deposit UK",
+  "how much deposit to buy a house"
+ ],
+ "home-insurance-coverage": [
+  "what does home insurance cover",
+  "exclusions"
+ ],
+ "apr": [
+  "what is APR",
+  "APR vs interest rate"
+ ],
+ "what-is-pmi": [
+  "what is PMI",
+  "private mortgage insurance"
+ ],
+ "when-does-refinancing-pay-off": [
+  "refinance break even",
+  "when to refinance"
+ ],
+ "which-account-first": [
+  "which account first",
+  "which account first"
+ ],
+ "home": [
+  "money calculators",
+  "mortgage loan"
+ ],
+ "rentbuy": [
+  "rent vs buy calculator",
+  "renting and buying"
+ ],
+ "yield": [
+  "rental yield calculator",
+  "buy to let"
+ ],
+ "solar": [
+  "solar panel payback calculator",
+  "is solar worth it"
+ ],
+ "100k-now-or-1000-a-month-for-10-years": [
+  "100000 now or 1000 a month",
+  "lump sum or monthly payments"
+ ],
+ "5-percent-vs-7-percent-return": [
+  "5% vs 7% return",
+  "rule of 72"
+ ],
+ "52-week-saving-challenge": [
+  "52 week saving challenge",
+  "52 week money challenge chart"
+ ],
+ "60000-vs-100000-salary-take-home-pay": [
+  "60000 vs 100000 take home",
+  "100k after tax 2027"
+ ],
+ "a-budget-for-a-new-baby": [
+  "baby budget",
+  "cost of a new baby"
+ ],
+ "a-family-file-of-money-documents": [
+  "family file of money documents",
+  "emergency"
+ ],
+ "assets-and-liabilities": [
+  "assets and liabilities",
+  "how to calculate net worth"
+ ],
+ "budgeting-on-an-irregular-income": [
+  "budgeting on irregular income",
+  "buffer"
+ ],
+ "can-you-retire-with-500000": [
+  "can you retire with 500k",
+  "how long 500000 lasts"
+ ],
+ "cancel-unused-subscriptions": [
+  "cancel subscriptions",
+  "subscription audit"
+ ],
+ "co-signing-a-loan": [
+  "co-signing a loan",
+  "cosigner"
+ ],
+ "diversification-with-examples": [
+  "diversification examples",
+  "asset allocation"
+ ],
+ "employer-pension-match-us-uk-canada": [
+  "employer pension match",
+  "401(k) match"
+ ],
+ "envelope-budgeting-method": [
+  "envelope method",
+  "cash stuffing"
+ ],
+ "first-time-buyer-costs-us-uk-canada": [
+  "first time buyer costs",
+  "closing costs first home"
+ ],
+ "getting-ready-for-freelance-work": [
+  "freelance money checklist",
+  "day rate"
+ ],
+ "grocery-budget": [
+  "grocery budget",
+  "how much to spend on groceries"
+ ],
+ "gross-pay-vs-net-pay": [
+  "gross pay vs net pay",
+  "what is net pay"
+ ],
+ "hidden-costs-of-buying-a-home": [
+  "hidden costs of buying a home",
+  "closing costs"
+ ],
+ "how-buy-now-pay-later-works": [
+  "how does buy now pay later work",
+  "pay in four"
+ ],
+ "how-compound-interest-works": [
+  "how compound interest works",
+  "rule of 72"
+ ],
+ "how-credit-card-interest-is-calculated": [
+  "how credit card interest is calculated",
+  "daily periodic rate"
+ ],
+ "how-long-to-save-100000-dollars": [
+  "how long to save $100,000",
+  "first 100000"
+ ],
+ "how-to-choose-a-financial-adviser": [
+  "how to choose a financial adviser",
+  "registered"
+ ],
+ "how-to-choose-an-insurance-deductible": [
+  "insurance deductible",
+  "excess"
+ ],
+ "how-to-save-10000-in-a-year": [
+  "how to save 10000 in a year",
+  "save 10k in 12 months"
+ ],
+ "how-to-save-200-dollars-a-month": [
+  "how to save money",
+  "save 200 a month"
+ ],
+ "how-to-spot-a-financial-scam": [
+  "spot a financial scam",
+  "fraud warning signs"
+ ],
+ "how-to-stop-impulse-buying": [
+  "how to stop impulse buying",
+  "30-day rule"
+ ],
+ "how-to-talk-to-a-creditor": [
+  "talk to creditor",
+  "hardship program"
+ ],
+ "income-tax-compared-us-uk-canada": [
+  "income tax compared",
+  "tax brackets 2027"
+ ],
+ "investing-a-fixed-amount-monthly": [
+  "investing monthly",
+  "invest monthly"
+ ],
+ "lease-or-buy-a-car": [
+  "lease vs buy car",
+  "is leasing cheaper"
+ ],
+ "lifestyle-inflation": [
+  "lifestyle inflation",
+  "lifestyle creep"
+ ],
+ "money-as-a-couple": [
+  "managing money as a couple",
+  "joint or separate accounts"
+ ],
+ "money-changes-2027-us-uk-canada": [
+  "money changes 2027",
+  "401(k) limit"
+ ],
+ "money-in-your-30s": [
+  "money in your 30s",
+  "first"
+ ],
+ "money-rules-of-thumb": [
+  "money rules of thumb",
+  "50 30 20 realistic"
+ ],
+ "money-steps-after-a-job-loss": [
+  "after a job loss",
+  "redundancy budget"
+ ],
+ "moving-costs-checklist": [
+  "moving costs checklist",
+  "moving budget"
+ ],
+ "needs-vs-wants": [
+  "needs vs wants",
+  "needs and wants"
+ ],
+ "new-car-or-used-car": [
+  "new or used car",
+  "is it better to buy used"
+ ],
+ "no-spend-month": [
+  "no spend month rules",
+  "no spend challenge"
+ ],
+ "pay-yourself-first": [
+  "pay yourself first",
+  "automatic savings"
+ ],
+ "rent-or-buy-over-10-years": [
+  "rent vs buy 10 years",
+  "should I rent or buy"
+ ],
+ "retire-early-or-work-less": [
+  "retire early or work less",
+  "four day week money"
+ ],
+ "same-salary-take-home-us-uk-canada": [
+  "take home pay 60000",
+  "salary after tax US UK Canada"
+ ],
+ "sequence-of-returns-risk": [
+  "sequence of returns risk",
+  "retirement withdrawals"
+ ],
+ "setting-money-goals-you-can-keep": [
+  "money goals",
+  "savings goals"
+ ],
+ "sinking-funds-for-yearly-bills": [
+  "sinking funds",
+  "saving for annual bills"
+ ],
+ "student-loan-or-savings-first": [
+  "student loan or savings first",
+  "pay off student loan early"
+ ],
+ "teaching-kids-about-money-by-age": [
+  "teaching kids about money",
+  "pocket money"
+ ],
+ "true-cost-of-a-30000-dollar-car": [
+  "$30,000 car cost",
+  "car loan interest example"
+ ],
+ "uk-tax-year-end-checklist": [
+  "UK tax year end checklist",
+  "5 April deadline"
+ ],
+ "what-a-1-percent-fee-costs-over-30-years": [
+  "1% investment fee",
+  "investment fees cost"
+ ],
+ "what-can-10-dollars-a-day-become": [
+  "$10 a day",
+  "save 10 dollars a day"
+ ],
+ "what-is-an-index-fund": [
+  "what is an index fund",
+  "index fund fees"
+ ],
+ "what-to-do-if-you-cannot-pay-a-bill": [
+  "cannot pay a bill",
+  "priority debts"
+ ],
+ "what-to-do-with-a-tax-refund": [
+  "what to do with a tax refund",
+  "refund timing IRS CRA"
+ ],
+ "what-will-100000-buy-in-20-years": [
+  "$100,000 in 20 years",
+  "inflation 100k"
+ ],
+ "what-would-you-do-with-50000": [
+  "what to do with $50,000",
+  "lump sum plan"
+ ],
+ "your-first-1000-dollar-emergency-fund": [
+  "first 1000 emergency fund",
+  "save 1000 dollars"
+ ],
+ "zero-based-budget": [
+  "zero-based budget",
+  "how to budget"
+ ],
+ "about": [
+  "Sumly Money",
+  "money calculators"
+ ],
+ "blog": [
+  "money guides",
+  "mortgages loans savings"
+ ],
+ "contact": [
+  "contact Sumly Money",
+  "correction"
+ ],
+ "disclaimer": [
+  "financial disclaimer",
+  "calculators"
+ ],
+ "author": [
+  "editorial policy",
+  "guides checked"
+ ],
+ "method": [
+  "how I calculate",
+  "formulas"
+ ],
+ "privacy": [
+  "privacy policy",
+  "cookies"
+ ],
+ "sources": [
+  "sources",
+  "official pages"
+ ],
+ "terms": [
+  "terms of use",
+  "calculators"
+ ],
+ "quiz": [
+  "money personality",
+  "money"
+ ],
+ "amortization": [
+  "amortization calculator",
+  "schedule"
+ ],
+ "car": [
+  "car loan calculator",
+  "monthly car payment"
+ ],
+ "cashout": [
+  "cash-out refinance calculator",
+  "new monthly payment"
+ ],
+ "closing": [
+  "closing costs calculator",
+  "home"
+ ],
+ "cmhc": [
+  "CMHC calculator",
+  "mortgage insurance"
+ ],
+ "compound": [
+  "compound interest calculator",
+  "monthly deposits"
+ ],
+ "debt": [
+  "credit card payoff calculator",
+  "credit card debt"
+ ],
+ "dti": [
+  "debt-to-income calculator",
+  "DTI ratio"
+ ],
+ "heloc": [
+  "HELOC calculator",
+  "home equity loan"
+ ],
+ "afford": [
+  "how much can I borrow",
+  "income"
+ ],
+ "inflation": [
+  "inflation calculator",
+  "buying power"
+ ],
+ "deductible": [
+  "insurance deductible calculator",
+  "excess"
+ ],
+ "ltt": [
+  "land transfer tax calculator",
+  "Ontario"
+ ],
+ "lbtt": [
+  "LBTT calculator",
+  "LTT Wales"
+ ],
+ "lifecover": [
+  "life insurance calculator",
+  "how much life insurance"
+ ],
+ "loan": [
+  "loan calculator",
+  "monthly payment"
+ ],
+ "mortgage": [
+  "mortgage calculator",
+  "monthly payment"
+ ],
+ "networth": [
+  "net worth calculator",
+  "assets and debts"
+ ],
+ "refinance": [
+  "refinance calculator",
+  "break even"
+ ],
+ "retirement": [
+  "retirement calculator",
+  "retirement savings"
+ ],
+ "savings": [
+  "savings calculator",
+  "compound interest"
+ ],
+ "goal": [
+  "savings goal calculator",
+  "monthly deposit"
+ ],
+ "stamp": [
+  "stamp duty calculator",
+  "first time buyers"
+ ],
+ "student": [
+  "student loan calculator",
+  "extra payments"
+ ],
+ "takehome": [
+  "take home pay calculator",
+  "salary after tax"
+ ],
+ "biweekly-mortgage-payments": [
+  "biweekly mortgage payments",
+  "extra monthly payment"
+ ],
+ "cost-of-waiting-to-invest": [
+  "cost of waiting to invest",
+  "invest 300 a month"
+ ],
+ "credit-card-minimum-payment-trap": [
+  "credit card minimum payment",
+  "interest"
+ ],
+ "inflation-vs-savings-rate": [
+  "inflation and savings",
+  "savings rate"
+ ],
+ "monthly-savings-for-a-goal": [
+  "monthly savings",
+  "savings goal"
+ ],
+ "mortgage-rate-1-percent-cost": [
+  "mortgage rate",
+  "monthly payment"
+ ],
+ "same-mortgage-three-countries": [
+  "mortgage payments",
+  "Canada compounding"
+ ],
+ "how-to-read-your-electricity-bill": [
+  "how to read your electricity bill",
+  "units and charges"
+ ]
+}
