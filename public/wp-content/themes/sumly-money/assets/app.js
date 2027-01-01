@@ -4500,3 +4500,30 @@ const put=()=>{if(!document.querySelector("#app .cs.tl"))return;if(!document.get
  const r=document.querySelector("#app .rcn");if(r&&!r.dataset.n){r.dataset.n=1;r.innerHTML="<b>New in January 2027</b>"+NEW.map(n=>`<a href="#${n[0]}">${n[1]}</a>`).join("")}};
 new MutationObserver(put).observe(document.body,{childList:true,subtree:true});put()})();
 /* /home-life */
+
+/* page-life: a colour and, where it helps, a photo header for every inner page */
+(function(){
+const CAT=[[/propert|mortgage/i,"#6C7BFF","remortgage-guide-2"],[/loan|debt|credit/i,"#F59E0B","cards-laptop"],[/insurance/i,"#14B89C","insurance-basics"],[/saving|retirement/i,"#3B82F6","uk-house-deposit-2"],[/tax|pay|energy/i,"#F0664F","how-to-read-your-electricity-bill"]];
+const PAGE={blog:["#3B82F6","couple-laptop-kitchen"],about:["#65A30D",""],contact:["#8B5CF6","phone-headphones"],"how-we-calculate":["#3B82F6","florist-ledger"],"editorial-policy":["#14B89C","father-daughter-tablet"],privacy:["#6C7BFF",""],terms:["#F59E0B",""],disclaimer:["#F0664F",""],sources:["#3B82F6",""],"money-personality-quiz":["#8B5CF6",""]};
+const css=`html[data-pl] #app h1{position:relative;margin:4px 0 14px!important;padding:18px 18px 16px!important;border-radius:22px;color:#fff!important;background:linear-gradient(130deg,var(--pc),#0C1B2A 82%)!important;border-bottom:4px solid var(--pc);box-shadow:0 14px 28px -20px var(--pc)}
+html[data-pl="photo"] #app h1{padding-top:112px!important;background:linear-gradient(180deg,rgba(8,21,34,.05),rgba(8,21,34,.62) 55%,rgba(8,21,34,.94)),var(--pp) center 22%/cover!important;text-shadow:0 1px 10px rgba(0,0,0,.55)}
+html[data-pl] #app article.art h2:not(.sgh):not(.sn){border-left:5px solid var(--pc)!important;border-radius:12px;padding:11px 14px!important;background:linear-gradient(100deg,color-mix(in srgb,var(--pc) 22%,var(--card)),transparent)}
+html[data-pl] #app .ghero{background:linear-gradient(120deg,color-mix(in srgb,var(--pc) 28%,var(--card)),var(--card));border-color:color-mix(in srgb,var(--pc) 55%,var(--line))}
+html[data-pl] #app .art th{background:color-mix(in srgb,var(--pc) 26%,var(--card))}
+@media(min-width:1000px){html[data-pl] #app:has(article.art)>h1,html[data-pl] #app:has(article.art)>.bcr,html[data-pl] #app:has(article.art)>.back{display:block;box-sizing:border-box;max-width:780px;margin-left:auto!important;margin-right:auto!important}}
+html[data-pl] #app .art .toc,html[data-pl] #app .art .tip{background:linear-gradient(120deg,color-mix(in srgb,var(--pc) 14%,var(--card)),var(--card));border-color:color-mix(in srgb,var(--pc) 40%,var(--line))}`;
+const st=document.createElement("style");st.id="page-life";st.textContent=css;
+let last="";
+const put=()=>{const root=document.documentElement,h=document.querySelector("#app h1");
+ const seg=location.pathname.split("/").filter(Boolean),bc=document.querySelector("#app .bcr");
+ let col="",ph="";
+ if(h&&!document.querySelector("#app .hv")){
+  if(seg.length&&PAGE[seg[seg.length-1]]){col=PAGE[seg[seg.length-1]][0];ph=PAGE[seg[seg.length-1]][1]}
+  else if(bc){const c=CAT.find(x=>x[0].test(bc.textContent.split("›").slice(0,-1).join(" ")));if(c){col=c[1];ph=seg[0]==="guides"?"":c[2]}}}
+ const key=col+"|"+ph;if(key===last)return;last=key;
+ if(!col){root.removeAttribute("data-pl");return}
+ if(!st.parentNode)document.head.appendChild(st);
+ root.style.setProperty("--pc",col);if(ph)root.style.setProperty("--pp",`url("/photos/${ph}.webp")`);
+ root.setAttribute("data-pl",ph?"photo":"color")};
+new MutationObserver(put).observe(document.body,{childList:true,subtree:true});addEventListener("popstate",put);put()})();
+/* /page-life */
