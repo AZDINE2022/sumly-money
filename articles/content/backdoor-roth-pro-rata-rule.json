@@ -1,0 +1,115 @@
+{
+ "id": "backdoor-roth-pro-rata-rule",
+ "seq": 86,
+ "date": "2027-01-01",
+ "il": "the pro-rata rule",
+ "t": "Backdoor Roth IRA and the pro-rata rule, explained with numbers",
+ "h": "<div class='tip'><b>Key takeaway</b>A backdoor Roth IRA means putting money into a traditional IRA without deducting it, then converting it to a Roth IRA. With no other pre-tax IRA money the conversion is almost tax free. With $92,500 already in a traditional, SEP or SIMPLE IRA, converting $7,500 makes $6,938 of it taxable, because the IRS looks at all those accounts together.</div><figure class=\"fg2\"></figure><figure class=\"ph\" style=\"margin:16px 0\"><img src=\"/photos/retirement.webp\" width=\"1080\" height=\"480\" alt=\"An older couple laughing together on a coast path\" style=\"width:100%;height:auto;border-radius:16px\"></figure><p>The backdoor Roth IRA exists because Roth contributions stop at higher incomes while conversions have no income limit. This page shows the pro-rata rule with numbers, the role of December 31, the form that records your basis and one common way to clear the path.</p><h2>Who needs the backdoor route in 2027?</h2><p>You can contribute directly to a Roth IRA in 2027 in full below $158,000 of modified income as a single filer, with nothing allowed from $173,000. For married couples filing jointly the range runs from $250,000 to $260,000. The IRA contribution limit is $7,500, plus $1,100 from age 50.</p><p>Above those ranges a direct contribution is an excess contribution. A nondeductible traditional IRA contribution is still allowed at any income when you have earned income, and it can then be converted.</p><h2>How does the pro-rata rule work?</h2><p>Your after-tax money in traditional IRAs is called basis. Form 8606 divides your basis by the total of your traditional IRA value at December 31, plus conversions and distributions during the year. That share of the conversion is tax free and the rest is taxable income. SEP and SIMPLE IRAs count in the same total. A 401(k) does not.</p><p>Take a $7,500 nondeductible contribution, converted the same year, with $22,500 of older pre-tax IRA money still there on December 31. The total is $30,000 and your basis is $7,500, so a quarter is tax free. Of the $7,500 converted, $5,625 is taxable.</p><p><b>Converting a $7,500 nondeductible contribution</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Other pre-tax IRA money at December 31</th><th scope=\"col\">Tax-free part</th><th scope=\"col\">Taxable part</th><th scope=\"col\">Federal tax at 32%</th></tr></thead><tbody><tr><th scope=\"row\">$0</th><td data-l=\"Tax-free part\">$7,500</td><td data-l=\"Taxable part\">$0</td><td data-l=\"Federal tax at 32%\">$0</td></tr><tr><th scope=\"row\">$7,500</th><td data-l=\"Tax-free part\">$3,750</td><td data-l=\"Taxable part\">$3,750</td><td data-l=\"Federal tax at 32%\">$1,200</td></tr><tr><th scope=\"row\">$22,500</th><td data-l=\"Tax-free part\">$1,875</td><td data-l=\"Taxable part\">$5,625</td><td data-l=\"Federal tax at 32%\">$1,800</td></tr><tr><th scope=\"row\">$92,500</th><td data-l=\"Tax-free part\">$562</td><td data-l=\"Taxable part\">$6,938</td><td data-l=\"Federal tax at 32%\">$2,220</td></tr></tbody></table></div><figure class=\"ig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1080 480\" role=\"img\" aria-label=\"Taxable part of a $7,500 conversion\"><rect width=\"1080\" height=\"480\" rx=\"32\" fill=\"#0F2640\"/><text x=\"50\" y=\"76\" font-size=\"46\" font-weight=\"800\" fill=\"#EAF1F8\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Taxable part of a $7,500 conversion</text><text x=\"50\" y=\"154\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">No other IRA money</text><text x=\"1030\" y=\"154\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$0</text><rect x=\"50\" y=\"172\" width=\"24\" height=\"34\" rx=\"12\" fill=\"#C6F432\"/><text x=\"50\" y=\"274\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$22,500 pre-tax</text><text x=\"1030\" y=\"274\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$5,625</text><rect x=\"50\" y=\"292\" width=\"795\" height=\"34\" rx=\"12\" fill=\"#6AA6FF\"/><text x=\"50\" y=\"394\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$92,500 pre-tax</text><text x=\"1030\" y=\"394\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$6,938</text><rect x=\"50\" y=\"412\" width=\"980\" height=\"34\" rx=\"12\" fill=\"#F5B544\"/></svg><figcaption>Pro-rata share, before any growth.</figcaption></figure><p>The 32% rate is an example. Your own marginal rate applies, and state tax can come on top. The basis that was not used stays with you and reduces tax on later withdrawals.</p><h2>Why does December 31 matter?</h2><p>The form uses the value at the end of the year of the conversion, even if the conversion happened in January. A rollover IRA you open in November therefore changes the tax on a conversion you made in February. Check every IRA in your name before you convert. Your spouse's IRAs are counted on your spouse's own form.</p><h2>Moving pre-tax money into a 401(k)</h2><p>The IRS says you can roll a traditional IRA into a qualified plan such as a 401(k) when the plan accepts it. Moving the pre-tax balance out before December 31 leaves only your basis behind, which removes most of the tax on the conversion. Only pre-tax money should go: after-tax basis stays in the IRA.</p><p>Before you roll anything, compare the plan's funds and fees with your IRA and ask the administrator how long the transfer takes. A SEP IRA that still receives employer money each year will refill the total, so self-employed people often need to plan this with care.</p><h2>When the backdoor is worth the effort</h2><p>The route suits someone above the Roth income ranges who has already collected the employer match, holds no large pre-tax IRA balance and can leave the money invested for years. Roth money then grows with no federal tax on qualified withdrawals.</p><p>It suits you less when a large pre-tax IRA has to stay where it is. In the $92,500 case above, most of each conversion is taxed today, and you would be paying that tax to move money that could have stayed deferred. Ask whether a higher workplace plan contribution meets the same goal with less paperwork.</p><h2>Steps and records</h2><p>Contribute to the traditional IRA and do not deduct it. The deadline for a 2026 contribution is April 15, 2027. Convert the money, and file Form 8606 with your return to report the basis and the conversion. Failing to file the form when required carries a $50 penalty unless you show reasonable cause. A conversion made after 2017 cannot be undone, so run the numbers first.</p><p>Keep every Form 8606 you file. The basis carries forward on line 2 from year to year, and it is your proof that this money has already been taxed.</p><h2>Two timing points people miss</h2><p>A contribution made between January 1 and April 15 for the previous year counts toward that year's limit, while a conversion is reported in the calendar year you carry it out. Someone who contributes in March 2027 for 2026 and converts the same week reports the contribution on the 2026 Form 8606 and the conversion on the 2027 one. The December 31, 2027 balance is then the figure that matters for the tax on that conversion.</p><p>Any earnings between the contribution and the conversion are taxable, so many people convert soon after the money settles. Check that your custodian shows the cash as available before you place the conversion.</p><p>The <a href=\"#retirement\">retirement calculator</a> shows how Roth money grows, <a href=\"#roth-vs-traditional-ira\">Roth vs traditional IRA</a> compares the two tax treatments, <a href=\"#401k-vs-ira\">401(k) vs IRA</a> covers the order of saving, and <a href=\"#401k-limit-2027\">the 401(k) limits for 2027</a> list the workplace side. The <a href=\"#compound\">compound interest calculator</a>, the <a href=\"#goal\">savings goal calculator</a> and the <a href=\"#takehome\">take-home pay calculator</a> help you budget the contribution, and <a href=\"#income-tax-brackets-explained\">tax brackets explained</a> shows your marginal rate.</p><h3>What this leaves out</h3><p>The examples ignore investment gains between contribution and conversion, state tax, inherited IRAs and distributions during the year. A tax adviser can check a case with several accounts.</p><h3>How I checked the numbers</h3><p>The line by line method comes from IRS Form 8606 and its instructions, the 2027 limits from IRS news release IR-2026-136 and the rollover rule from the IRS retirement plan FAQs. I calculated the table in a script.</p><p>This guide is general information to help you understand and compare your options. For your own situation, a qualified adviser can review the details.</p><h2>Common questions</h2><h3>What is the pro-rata rule?</h3><p>The IRS treats all your traditional, SEP and SIMPLE IRAs as one pot and taxes a conversion in proportion to the pre-tax share of that pot.</p><h3>Does my 401(k) count in the pro-rata calculation?</h3><p>No. Only IRAs are included.</p><h3>Can I undo a Roth conversion?</h3><p>No. Conversions made after 2017 cannot be recharacterized.</p><h3>What form reports a backdoor Roth?</h3><p>Form 8606, filed with your federal tax return.</p>",
+ "c": 3,
+ "tools": [
+  "retirement",
+  "compound",
+  "takehome"
+ ],
+ "src": [
+  "IRSNOTE",
+  "IRSFORM",
+  "IRSINSTR",
+  "IRSROLL",
+  "IRSNEWS"
+ ],
+ "dt": [
+  "Backdoor Roth",
+  "calendar",
+  "steps"
+ ],
+ "seo": [
+  "Backdoor Roth IRA 2027: The Pro-Rata Rule With Examples",
+  "Backdoor Roth IRA in 2027: income ranges, the pro-rata rule, December 31, Form 8606 and rolling pre-tax IRA money into a 401(k).",
+  "backdoor Roth IRA; pro-rata rule; Form 8606"
+ ],
+ "ig": {
+  "title": "Backdoor Roth IRA",
+  "sub": "The pro-rata rule with numbers",
+  "file": "backdoor-roth-pro-rata-rule",
+  "secs": [
+   {
+    "t": "stats",
+    "head": "Key figures",
+    "items": [
+     [
+      "$7,500",
+      [
+       "2027 IRA",
+       "limit"
+      ],
+      "BL"
+     ],
+     [
+      "Dec 31",
+      [
+       "balance date",
+       "that counts"
+      ],
+      "AM"
+     ],
+     [
+      "8606",
+      [
+       "form for",
+       "your basis"
+      ],
+      "LI"
+     ]
+    ]
+   },
+   {
+    "t": "bars",
+    "head": "Taxable part of $7,500",
+    "bw": 300,
+    "items": [
+     [
+      "$0 pre-tax",
+      1,
+      "LI",
+      "$0"
+     ],
+     [
+      "$22,500",
+      5625,
+      "BL",
+      "$5,625"
+     ],
+     [
+      "$92,500",
+      6938,
+      "AM",
+      "$6,938"
+     ]
+    ]
+   }
+  ],
+  "strip": [
+   "Check all IRAs first.",
+   "Conversions cannot be undone."
+  ],
+  "cap": "Pro-rata share, before growth."
+ },
+ "og": {
+  "kicker": "Saving and retirement",
+  "title": "Backdoor Roth IRA",
+  "sub": "See the tax before you convert.",
+  "num": "$6,938",
+  "line": "taxable with $92,500 pre-tax",
+  "fs": 76
+ },
+ "verified_numbers": {
+  "1,875": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (fetched 1 Jan 2027).",
+  "2017": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (fetched 1 Jan 2027).",
+  "5,625": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (fetched 1 Jan 2027).",
+  "6,938": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (fetched 1 Jan 2027).",
+  "8606": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (fetched 1 Jan 2027).",
+  "92,500": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (fetched 1 Jan 2027)."
+ },
+ "upd": "January 2027"
+}

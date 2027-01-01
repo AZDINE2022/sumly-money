@@ -1,0 +1,112 @@
+{
+ "id": "fha-mip-removal-or-refinance",
+ "seq": 100,
+ "date": "2027-01-01",
+ "il": "FHA insurance premiums",
+ "t": "FHA mortgage insurance: 11 years, life of loan or refinance?",
+ "h": "<div class='tip'><b>Key takeaway</b>With 10% or more down, FHA annual insurance ends after 11 years. With less than 10% down it lasts the whole loan term, so leaving FHA usually means refinancing into a conventional loan. Compare the monthly saving with the closing costs before you do.</div><figure class=\"fg2\"></figure><figure class=\"ph\" style=\"margin:16px 0\"><img src=\"/photos/mortgage.webp\" width=\"1080\" height=\"480\" alt=\"A couple reading a laptop together at a kitchen table\" style=\"width:100%;height:auto;border-radius:16px\"></figure><p>FHA loans open the door with small down payments and carry two insurance charges. This guide shows how long each lasts, what they cost on an example loan and how to test whether a refinance pays for itself.</p><h2>What are the two FHA premiums?</h2><p>The upfront premium is 1.75% of the base loan and is usually added to the mortgage. The annual premium is paid monthly. For loans endorsed from March 20, 2023, with a term over 15 years and a base loan up to $726,200, the annual rates and durations are below.</p><p><b>FHA annual premium, terms over 15 years</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Down payment</th><th scope=\"col\">Loan to value</th><th scope=\"col\">Annual rate</th><th scope=\"col\">How long</th></tr></thead><tbody><tr><th scope=\"row\">10% or more</th><td data-l=\"Loan to value\">90% or less</td><td data-l=\"Annual rate\">0.50%</td><td data-l=\"How long\">11 years</td></tr><tr><th scope=\"row\">5% to under 10%</th><td data-l=\"Loan to value\">Over 90% to 95%</td><td data-l=\"Annual rate\">0.50%</td><td data-l=\"How long\">Loan term</td></tr><tr><th scope=\"row\">Under 5%</th><td data-l=\"Loan to value\">Over 95%</td><td data-l=\"Annual rate\">0.55%</td><td data-l=\"How long\">Loan term</td></tr></tbody></table></div><p>Loans above $726,200 have higher rates of 0.70% to 0.75%. Check your closing documents and your servicer for the rate and date that apply to your loan.</p><h2>What does it cost on a $300,000 home?</h2><p>With 3.5% down the base loan is $289,500. The upfront premium is $5,066, making the financed loan $294,566. The annual premium of 0.55% is about $133 a month at the start and falls slowly as the balance falls.</p><p>With 10% down the base loan is $270,000, the upfront premium $4,725 and the annual premium about $113 a month, ending after 11 years.</p><figure class=\"ig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1080 360\" role=\"img\" aria-label=\"Starting monthly annual premium\"><rect width=\"1080\" height=\"360\" rx=\"32\" fill=\"#0F2640\"/><text x=\"50\" y=\"76\" font-size=\"46\" font-weight=\"800\" fill=\"#EAF1F8\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Starting monthly annual premium</text><text x=\"50\" y=\"154\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">3.5% down, whole term</text><text x=\"1030\" y=\"154\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$133</text><rect x=\"50\" y=\"172\" width=\"980\" height=\"34\" rx=\"12\" fill=\"#F5B544\"/><text x=\"50\" y=\"274\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">10% down, 11 years</text><text x=\"1030\" y=\"274\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$113</text><rect x=\"50\" y=\"292\" width=\"833\" height=\"34\" rx=\"12\" fill=\"#C6F432\"/></svg><figcaption>$300,000 home, premiums at the start of the loan.</figcaption></figure><h2>Can you cancel FHA insurance?</h2><p>The rules for private mortgage insurance, with their 80% and 78% dates, do not apply to FHA. For loans with under 10% down from current rules, the annual premium stays until the loan is paid off. Paying extra lowers the balance and the premium amount, and it does not end the charge.</p><p>The usual exit is a refinance into a conventional loan once you have enough equity and qualify. With 20% equity a conventional loan needs no private insurance.</p><h2>When does a refinance break even?</h2><p>Divide the closing costs by the monthly saving. Suppose the FHA premium is $133, a conventional loan with 15% equity would charge private insurance of $75, and closing costs are $5,000. The saving on insurance is $58 a month, which takes about 86 months to recover. With 20% equity and no insurance, the saving is $133 and recovery takes about 38 months.</p><p><b>Break-even on $5,000 of closing costs</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Conventional insurance</th><th scope=\"col\">Monthly saving</th><th scope=\"col\">Months to recover</th></tr></thead><tbody><tr><th scope=\"row\">$75</th><td data-l=\"Monthly saving\">$58</td><td data-l=\"Months to recover\">86</td></tr><tr><th scope=\"row\">None</th><td data-l=\"Monthly saving\">$133</td><td data-l=\"Months to recover\">38</td></tr></tbody></table></div><p>The interest rate matters just as much. A new rate higher than your FHA rate can erase the insurance saving, and a lower one adds to it. Compare the full payment: principal, interest and insurance.</p><h2>What else is lost or gained?</h2><p>The upfront premium already paid is part of your old loan. An upfront premium refund exists only in limited cases involving a new FHA loan, so do not count on it when leaving FHA. A new 30 year loan also restarts the schedule, which lowers the payment and can raise lifetime interest unless you choose a shorter term.</p><p>FHA loans can often be assumed by a qualified buyer, which may matter if your rate is low and you plan to sell.</p><h2>Steps to decide</h2><p>Check your down payment, endorsement date and current balance. Estimate your home's value from recent sales. Check your credit score, since conventional pricing depends on it. Get a loan estimate from two lenders and compare the insurance and the rate.</p><p>Use the <a href=\"#refinance\">refinance calculator</a>, the <a href=\"#mortgage\">mortgage calculator</a> and the <a href=\"#afford\">affordability calculator</a>. See also <a href=\"#remove-pmi-early\">removing PMI early</a>, <a href=\"#what-is-pmi\">what PMI is</a>, <a href=\"#when-does-refinancing-pay-off\">when refinancing pays off</a>, <a href=\"#credit-score\">improving your credit score</a> and <a href=\"#closing-costs-us-uk-canada-explained\">closing costs</a>.</p><h2>How much will the upfront premium cost you over time?</h2><p>An upfront premium of $5,066 added to the loan earns interest like the rest of the balance. At 6.5% over 30 years that extra amount adds about $32 to the monthly principal and interest payment. It is part of the true cost of choosing FHA, alongside the annual premium.</p><p>If you have cash for it, paying the premium at closing avoids the added interest. Weigh that against keeping money for repairs and emergencies.</p><h2>What should you compare in two loan estimates?</h2><p>Look at the interest rate, the monthly principal and interest, the mortgage insurance line, the total closing costs and any lender credit. Then work out the total you would pay over the years you expect to stay. A loan with a lower insurance charge and a higher rate can cost more over five years.</p><p>Ask each lender how long private mortgage insurance is expected to last on the conventional offer. Under federal rules it ends at set points, which FHA insurance on a small down payment loan does not.</p><h2>When is staying with FHA sensible?</h2><p>Keep the loan if your FHA rate is well below today's conventional rate, if your credit score would bring a high private insurance price, if you plan to sell before the refinance pays back its costs, or if the 11 year date is close. The premium is a cost, and a refinance is another cost.</p><p>Review the choice once a year. A better credit score, a higher home value or lower market rates can change the answer. Write down today's figures so that the comparison next year takes a few minutes.</p><h2>A worked view over five years</h2><p>With 3.5% down in the example, five years of the annual premium comes to roughly $7,700 at the starting level, a little less as the balance falls. Add the $5,066 upfront premium and the FHA insurance cost is near $12,800 in five years. A conventional loan with private insurance of $75 would cost $4,500 in premiums over the same period, before counting the $5,000 of closing costs to get there. The numbers sit close enough that the interest rate decides it.</p><h3>What this leaves out</h3><p>The examples ignore changes in the premium as the balance falls, taxes, escrow and lender credits. The $75 private insurance figure and the $5,000 of costs are assumptions.</p><h3>How I checked the numbers</h3><p>Premium rates and durations come from HUD's mortgagee letter on FHA annual premiums. I calculated the premiums and break-even months in a script.</p><p>This guide is general information to help you understand and compare your options. For your own situation, a qualified adviser can review the details.</p><h2>Common questions</h2><h3>Does FHA insurance end after 11 years?</h3><p>Only for loans with 10% or more down under the current schedule.</p><h3>Can I remove it at 78%?</h3><p>No. That rule applies to private mortgage insurance, not FHA.</p><h3>Is the upfront premium refundable?</h3><p>Generally not when you refinance out of FHA.</p><h3>Is refinancing always worth it?</h3><p>No. Divide closing costs by the monthly saving and compare with how long you will keep the loan.</p>",
+ "c": 0,
+ "tools": [
+  "refinance",
+  "mortgage",
+  "afford"
+ ],
+ "src": [
+  "HUDMIP",
+  "CFPBPMI"
+ ],
+ "dt": [
+  "FHA premium",
+  "calendar",
+  "steps"
+ ],
+ "seo": [
+  "FHA MIP Removal: 11 Years or Refinance in 2027",
+  "How long FHA mortgage insurance lasts with 3.5% or 10% down, what it costs on a $300,000 home and when a conventional refinance breaks even.",
+  "FHA MIP removal 11 years; FHA to conventional refinance break even; FHA mortgage insurance cost"
+ ],
+ "ig": {
+  "title": "FHA premium",
+  "sub": "How long it lasts",
+  "file": "fha-mip-removal-or-refinance",
+  "secs": [
+   {
+    "t": "stats",
+    "head": "Key figures",
+    "items": [
+     [
+      "1.75%",
+      [
+       "upfront",
+       "premium"
+      ],
+      "BL"
+     ],
+     [
+      "11",
+      [
+       "years with",
+       "10% down"
+      ],
+      "LI"
+     ],
+     [
+      "38",
+      [
+       "months to",
+       "break even"
+      ],
+      "AM"
+     ]
+    ]
+   },
+   {
+    "t": "bars",
+    "head": "Starting monthly premium",
+    "bw": 300,
+    "items": [
+     [
+      "3.5% down",
+      133,
+      "AM",
+      "$133"
+     ],
+     [
+      "10% down",
+      113,
+      "LI",
+      "$113"
+     ]
+    ]
+   }
+  ],
+  "strip": [
+   "Check your down payment.",
+   "Compare full payments."
+  ],
+  "cap": "$300,000 home."
+ },
+ "og": {
+  "kicker": "Mortgages",
+  "title": "FHA premium",
+  "sub": "Duration and break-even.",
+  "num": "11 years",
+  "line": "with 10% or more down",
+  "fs": 76
+ },
+ "verified_numbers": {
+  "0.50%": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CFPB, HUD, Fannie Mae; fetched 1 Jan 2027).",
+  "0.55%": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CFPB, HUD, Fannie Mae; fetched 1 Jan 2027).",
+  "0.70%": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CFPB, HUD, Fannie Mae; fetched 1 Jan 2027).",
+  "0.75%": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CFPB, HUD, Fannie Mae; fetched 1 Jan 2027).",
+  "1.75%": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CFPB, HUD, Fannie Mae; fetched 1 Jan 2027).",
+  "270,000": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CFPB, HUD, Fannie Mae; fetched 1 Jan 2027).",
+  "289,500": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CFPB, HUD, Fannie Mae; fetched 1 Jan 2027).",
+  "294,566": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CFPB, HUD, Fannie Mae; fetched 1 Jan 2027).",
+  "4,725": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CFPB, HUD, Fannie Mae; fetched 1 Jan 2027).",
+  "5,066": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CFPB, HUD, Fannie Mae; fetched 1 Jan 2027).",
+  "726,200": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CFPB, HUD, Fannie Mae; fetched 1 Jan 2027).",
+  "12,800": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CFPB, HUD, Fannie Mae; fetched 1 Jan 2027)."
+ },
+ "upd": "January 2027"
+}

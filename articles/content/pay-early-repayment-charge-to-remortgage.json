@@ -1,0 +1,127 @@
+{
+ "id": "pay-early-repayment-charge-to-remortgage",
+ "seq": 109,
+ "date": "2027-01-01",
+ "il": "paying an early repayment charge",
+ "t": "Is it worth paying an early repayment charge to remortgage?",
+ "h": "<div class='tip'><b>Key takeaway</b>On a £370,000 balance at 5.46%, moving to 3.99% saves about £5,400 of interest over 12 months. After a 0.75% early repayment charge of £2,775 and a £1,050 fee, about £1,600 is left. With only 6 months left on the deal the switch loses about £1,100.</div><figure class=\"fg2\"></figure><figure class=\"ph\" style=\"margin:16px 0\"><img src=\"/photos/mortgage.webp\" width=\"1080\" height=\"480\" alt=\"A couple reading a laptop together at a kitchen table\" style=\"width:100%;height:auto;border-radius:16px\"></figure><p>Leaving a fixed deal early can pay, and it can cost. This guide shows the calculation, the months needed to break even and the checks that change the answer.</p><h2>What is an early repayment charge?</h2><p>An early repayment charge is a fee your lender levies if you repay all or part of the loan before a date in your contract. It is usually a percentage of the amount repaid and often falls each year of the deal. Your mortgage offer and annual statement give the figure.</p><p>There may also be an exit fee, and the new deal may carry an arrangement or product fee. MoneyHelper puts arrangement fees at £1,000 to £2,000 or more.</p><h2>What are the numbers in this example?</h2><p>The example is £370,000 over 25 years. The current rate is 5.46% and the new one 3.99%, with a 0.75% charge and a £1,050 fee. The new monthly payment is about £1,951 against £2,263.</p><p><b>Saving after costs</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Months left on the old deal</th><th scope=\"col\">Interest saved</th><th scope=\"col\">Charge and fee</th><th scope=\"col\">Net result</th></tr></thead><tbody><tr><th scope=\"row\">6</th><td data-l=\"Interest saved\">£2,716</td><td data-l=\"Charge and fee\">£3,825</td><td data-l=\"Net result\">£1,109 loss</td></tr><tr><th scope=\"row\">12</th><td data-l=\"Interest saved\">£5,422</td><td data-l=\"Charge and fee\">£3,825</td><td data-l=\"Net result\">£1,597 gain</td></tr><tr><th scope=\"row\">24</th><td data-l=\"Interest saved\">£10,803</td><td data-l=\"Charge and fee\">£3,825</td><td data-l=\"Net result\">£6,978 gain</td></tr></tbody></table></div><figure class=\"ig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1080 480\" role=\"img\" aria-label=\"Interest saved against costs\"><rect width=\"1080\" height=\"480\" rx=\"32\" fill=\"#0F2640\"/><text x=\"50\" y=\"76\" font-size=\"46\" font-weight=\"800\" fill=\"#EAF1F8\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Interest saved against costs</text><text x=\"50\" y=\"154\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Costs of switching</text><text x=\"1030\" y=\"154\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">£3,825</text><rect x=\"50\" y=\"172\" width=\"691\" height=\"34\" rx=\"12\" fill=\"#F5B544\"/><text x=\"50\" y=\"274\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Saving over 6 months</text><text x=\"1030\" y=\"274\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">£2,716</text><rect x=\"50\" y=\"292\" width=\"491\" height=\"34\" rx=\"12\" fill=\"#6AA6FF\"/><text x=\"50\" y=\"394\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Saving over 12 months</text><text x=\"1030\" y=\"394\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">£5,422</text><rect x=\"50\" y=\"412\" width=\"980\" height=\"34\" rx=\"12\" fill=\"#C6F432\"/></svg><figcaption>£370,000, 5.46% to 3.99%.</figcaption></figure><h2>Where is the break-even?</h2><p>The saving is roughly £455 a month in this example, so the £3,825 of costs is recovered in about 9 months. If your deal ends sooner, waiting wins. If it ends later, switching may win, provided you would get a similar new rate at the end anyway.</p><h2>What if you would not get 3.99% later?</h2><p>The comparison assumes that the rate you can get now and the rate you would get at the end of your deal are the same. If rates fall later, waiting gains. If they rise, switching now looks better. Nobody knows which will happen, so treat it as a risk you choose.</p><p>Many lenders let you reserve a new rate some months before your deal ends without a charge, which can secure today's rate while you wait out the penalty.</p><h2>Do you lose your overpayment allowance?</h2><p>Many deals allow overpayments of 10% a year without a charge. Whether the allowance reduces the charge when you repay the whole loan depends on your lender. Ask, and see whether paying the allowed amount before redeeming lowers the charge.</p><p>On £370,000 a 10% allowance is £37,000, and a 0.75% charge on that amount is £278.</p><h2>What about moving to a new lender?</h2><p>A new lender will check your income, credit and property value, and a lower value can put you in a higher loan to value band with a worse rate. A product transfer with your current lender avoids many of those checks and may waive the charge. Ask for both.</p><p>If you add a fee to the balance, it earns interest until it is repaid.</p><h2>A checklist before you switch</h2><p>Get the exact redemption figure and charge in writing. Note the date the charge drops. Compare the total cost over the same period for both options. Include fees, legal costs and any cashback you must repay. Check the new rate's reservation period.</p><p>Use the <a href=\"#mortgage\">mortgage calculator</a>, the <a href=\"#refinance\">refinance calculator</a> and the <a href=\"#savings\">savings calculator</a> to compare. Related: <a href=\"#remortgage-guide\">the remortgage guide</a>, <a href=\"#mortgage-product-fee-break-even\">fee or no fee deals</a>, <a href=\"#ltv-band-overpayment\">loan to value bands</a>, <a href=\"#overpay-mortgage-or-save\">overpay or save</a> and <a href=\"#fixed-vs-variable-mortgage\">fixed or variable</a>.</p><h2>When is the charge not worth paying?</h2><p>A small saving that depends on rates staying where they are is fragile. Moving home soon, a short time left on the deal or a loan near a loan to value limit can all tip the answer. If the gain is a few hundred pounds, the time and risk may outweigh it.</p><p>Also think about the new deal's own charge. A new five year fix ties you in again, and leaving it early would cost another fee.</p><h2>How does the size of the charge change the result?</h2><p>Charges differ widely between deals and often fall each year. The table keeps the £370,000 balance, the two rates and the £1,050 fee, and changes only the percentage.</p><p><b>Net result by charge</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Charge</th><th scope=\"col\">Cost with fee</th><th scope=\"col\">After 12 months</th><th scope=\"col\">After 24 months</th></tr></thead><tbody><tr><th scope=\"row\">0.75%</th><td data-l=\"Cost with fee\">£3,825</td><td data-l=\"After 12 months\">£1,597 gain</td><td data-l=\"After 24 months\">£6,978 gain</td></tr><tr><th scope=\"row\">1%</th><td data-l=\"Cost with fee\">£4,750</td><td data-l=\"After 12 months\">£672 gain</td><td data-l=\"After 24 months\">£6,053 gain</td></tr><tr><th scope=\"row\">2%</th><td data-l=\"Cost with fee\">£8,450</td><td data-l=\"After 12 months\">£3,028 loss</td><td data-l=\"After 24 months\">£2,353 gain</td></tr><tr><th scope=\"row\">3%</th><td data-l=\"Cost with fee\">£12,150</td><td data-l=\"After 12 months\">£6,728 loss</td><td data-l=\"After 24 months\">£1,347 loss</td></tr></tbody></table></div><h2>Can you wait for the charge to fall?</h2><p>Many schedules step down on the anniversary of the deal. Waiting a few weeks for the next step can save a full percentage point, which is £3,700 on this balance. Read the dates in your offer and ask the lender which day counts: the day you apply or the day the loan is repaid.</p><p>Time the completion of the new mortgage to fall after the step.</p><h2>Should you also compare cash flow?</h2><p>The monthly payment drops from about £2,263 to £1,951 in this example. A lower payment helps a tight budget even when the total gain is small. Keeping the old payment on the new loan would also clear the debt sooner, if overpayments are allowed without a charge.</p><p>Do not count the lower payment as a saving if the new loan runs for longer than the old one. Compare with the same remaining term.</p><p>Write the three figures side by side before you decide: the total cost of leaving now, the saving up to the date your deal ends and the difference between them.</p><p>Then ask yourself whether you would still be content if rates fell after you switched.</p><h3>What this leaves out</h3><p>The example ignores legal fees, valuation, cashback and changes in rates. It compares interest over the months left on the old deal.</p><h3>How I checked the numbers</h3><p>The fee range comes from MoneyHelper and the payments and savings were calculated in a script from the assumed rates and charge.</p><p>This guide is general information to help you understand and compare your options. For your own situation, a qualified adviser can review the details.</p><h2>Common questions</h2><h3>Can I avoid the charge?</h3><p>Sometimes, by waiting until the date it ends or by a product transfer that waives it.</p><h3>Is the charge tax deductible?</h3><p>Not on your own home.</p><h3>Should I add the fee to the loan?</h3><p>Compare both, since added fees earn interest.</p><h3>When should I start looking?</h3><p>Several months before your deal ends.</p>",
+ "c": 0,
+ "tools": [
+  "mortgage",
+  "refinance",
+  "savings"
+ ],
+ "src": [
+  "MHREMO",
+  "MHFEES"
+ ],
+ "dt": [
+  "Charge or wait",
+  "calendar",
+  "steps"
+ ],
+ "seo": [
+  "Is It Worth Paying an ERC to Remortgage Early?",
+  "When paying an ERC to remortgage pays off: a £370,000 example at 5.46% and 3.99%, the break-even month and the checks before you switch.",
+  "early repayment charge worth it; remortgage early break even; ERC calculation UK"
+ ],
+ "ig": {
+  "title": "Charge or wait",
+  "sub": "£370,000 at 5.46%",
+  "file": "pay-early-repayment-charge-to-remortgage",
+  "secs": [
+   {
+    "t": "stats",
+    "head": "Key figures",
+    "items": [
+     [
+      "£2,775",
+      [
+       "charge at",
+       "0.75%"
+      ],
+      "AM"
+     ],
+     [
+      "9",
+      [
+       "months to",
+       "break even"
+      ],
+      "BL"
+     ],
+     [
+      "£1,600",
+      [
+       "gain over",
+       "12 months"
+      ],
+      "LI"
+     ]
+    ]
+   },
+   {
+    "t": "bars",
+    "head": "Costs and savings",
+    "bw": 300,
+    "items": [
+     [
+      "Costs",
+      3825,
+      "AM",
+      "£3,825"
+     ],
+     [
+      "6 months",
+      2716,
+      "BL",
+      "£2,716"
+     ],
+     [
+      "12 months",
+      5422,
+      "LI",
+      "£5,422"
+     ]
+    ]
+   }
+  ],
+  "strip": [
+   "Get the figure in writing.",
+   "Compare the same period."
+  ],
+  "cap": "Assumed rates and fee."
+ },
+ "og": {
+  "kicker": "Mortgages",
+  "title": "Charge or wait",
+  "sub": "Break-even month.",
+  "num": "9 months",
+  "line": "to recover the costs",
+  "fs": 76
+ },
+ "verified_numbers": {
+  "1,597": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (Welsh Government, GOV.UK, MoneyHelper, FCA; fetched 1 Jan 2027).",
+  "1,951": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (Welsh Government, GOV.UK, MoneyHelper, FCA; fetched 1 Jan 2027).",
+  "10,803": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (Welsh Government, GOV.UK, MoneyHelper, FCA; fetched 1 Jan 2027).",
+  "2,263": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (Welsh Government, GOV.UK, MoneyHelper, FCA; fetched 1 Jan 2027).",
+  "2,716": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (Welsh Government, GOV.UK, MoneyHelper, FCA; fetched 1 Jan 2027).",
+  "2,775": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (Welsh Government, GOV.UK, MoneyHelper, FCA; fetched 1 Jan 2027).",
+  "3,825": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (Welsh Government, GOV.UK, MoneyHelper, FCA; fetched 1 Jan 2027).",
+  "3.99%": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (Welsh Government, GOV.UK, MoneyHelper, FCA; fetched 1 Jan 2027).",
+  "370,000": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (Welsh Government, GOV.UK, MoneyHelper, FCA; fetched 1 Jan 2027).",
+  "455": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (Welsh Government, GOV.UK, MoneyHelper, FCA; fetched 1 Jan 2027).",
+  "5,422": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (Welsh Government, GOV.UK, MoneyHelper, FCA; fetched 1 Jan 2027).",
+  "5.46%": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (Welsh Government, GOV.UK, MoneyHelper, FCA; fetched 1 Jan 2027).",
+  "6,978": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (Welsh Government, GOV.UK, MoneyHelper, FCA; fetched 1 Jan 2027).",
+  "1,347": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (fetched 1 Jan 2027).",
+  "12,150": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (fetched 1 Jan 2027).",
+  "2,353": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (fetched 1 Jan 2027).",
+  "3,028": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (fetched 1 Jan 2027).",
+  "4,750": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (fetched 1 Jan 2027).",
+  "6,053": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (fetched 1 Jan 2027).",
+  "6,728": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (fetched 1 Jan 2027).",
+  "8,450": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (fetched 1 Jan 2027)."
+ },
+ "upd": "January 2027"
+}

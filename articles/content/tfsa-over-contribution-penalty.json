@@ -1,0 +1,111 @@
+{
+ "id": "tfsa-over-contribution-penalty",
+ "seq": 80,
+ "date": "2027-01-01",
+ "il": "TFSA over-contribution penalty",
+ "t": "TFSA over-contribution penalty: the 1% tax and how to fix it",
+ "h": "<div class='tip'><b>Key takeaway</b>An excess amount in a TFSA is taxed at 1% for every month it stays there, on the highest excess in that month. A $5,000 excess costs $50 a month. Withdraw it as soon as you find it, file Form RC243 by 30 June of the following year, and ask the CRA to waive the tax in writing if the mistake was reasonable. The TFSA dollar limit for 2027 is $7,500.</div><figure class=\"fg2\"></figure><figure class=\"ph\" style=\"margin:16px 0\"><img src=\"/photos/savings.webp\" width=\"1080\" height=\"480\" alt=\"A woman smiling at a bicycle in a shop window\" style=\"width:100%;height:auto;border-radius:16px\"></figure><p>A Tax-Free Savings Account lets investments grow without tax, up to your contribution room. This page shows how the penalty is calculated, why a withdrawal followed by a deposit is a common way to trigger it, and what to do if you have gone over. TFSAs exist only in Canada.</p><h2>How much TFSA room do you have in 2027?</h2><p>Your room for a year is made of three parts: the unused room from earlier years, the amounts you withdrew in the previous year and the dollar limit for the current year. The CRA set the 2027 limit at $7,500. It was $7,000 in 2024, 2025 and 2026.</p><p>Suppose you had $3,000 of unused room at the end of 2026 and you withdrew $4,000 during 2026. Your room on 1 January 2027 is $3,000 plus $4,000 plus $7,500, which is $14,500. Investment gains and losses inside the account do not change your room.</p><p><b>Room on 1 January 2027 in the example</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Part</th><th scope=\"col\">Amount</th></tr></thead><tbody><tr><th scope=\"row\">Unused room from 2026</th><td data-l=\"Amount\">$3,000</td></tr><tr><th scope=\"row\">Withdrawals made in 2026</th><td data-l=\"Amount\">$4,000</td></tr><tr><th scope=\"row\">2027 dollar limit</th><td data-l=\"Amount\">$7,500</td></tr><tr><th scope=\"row\">Total</th><td data-l=\"Amount\">$14,500</td></tr></tbody></table></div><h2>What is the TFSA over-contribution penalty?</h2><p>The CRA charges 1% per month on the excess. The charge uses the highest excess amount that was in the account during each month, so a deposit on the last day of a month costs a full month. The tax continues until you withdraw the excess or new room absorbs it.</p><p>The CRA gives this example: a person over-contributes $2,000 in June and removes it in September. The tax is $20 for each of June, July, August and September, a total of $80. Removing it later in June would have limited the tax to $20.</p><p><b>Tax on an excess that stays in the account</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Excess</th><th scope=\"col\">One month</th><th scope=\"col\">Three months</th><th scope=\"col\">Seven months</th></tr></thead><tbody><tr><th scope=\"row\">$1,000</th><td data-l=\"One month\">$10</td><td data-l=\"Three months\">$30</td><td data-l=\"Seven months\">$70</td></tr><tr><th scope=\"row\">$2,000</th><td data-l=\"One month\">$20</td><td data-l=\"Three months\">$60</td><td data-l=\"Seven months\">$140</td></tr><tr><th scope=\"row\">$5,000</th><td data-l=\"One month\">$50</td><td data-l=\"Three months\">$150</td><td data-l=\"Seven months\">$350</td></tr><tr><th scope=\"row\">$10,000</th><td data-l=\"One month\">$100</td><td data-l=\"Three months\">$300</td><td data-l=\"Seven months\">$700</td></tr></tbody></table></div><h2>Why withdrawing and depositing again can cost you</h2><p>A withdrawal gives the room back on 1 January of the next year. It does not free room in the year you take the money out.</p><p>Take a saver who has used all of her room by January 2027. She withdraws $5,000 in March to pay for a repair and puts the $5,000 back in June, when the money from an insurer arrives. She has no room left, so the $5,000 is an excess from June. At $50 a month, June to December costs $350. On 1 January 2028 the $5,000 withdrawal returns to her room together with the 2028 limit, and the excess is absorbed.</p><p>Had she waited until January 2028 to deposit the money, the tax would have been zero.</p><figure class=\"ig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1080 480\" role=\"img\" aria-label=\"Tax on a $5,000 excess\"><rect width=\"1080\" height=\"480\" rx=\"32\" fill=\"#0F2640\"/><text x=\"50\" y=\"76\" font-size=\"46\" font-weight=\"800\" fill=\"#EAF1F8\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Tax on a $5,000 excess</text><text x=\"50\" y=\"154\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">One month</text><text x=\"1030\" y=\"154\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$50</text><rect x=\"50\" y=\"172\" width=\"140\" height=\"34\" rx=\"12\" fill=\"#6AA6FF\"/><text x=\"50\" y=\"274\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Three months</text><text x=\"1030\" y=\"274\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$150</text><rect x=\"50\" y=\"292\" width=\"420\" height=\"34\" rx=\"12\" fill=\"#C6F432\"/><text x=\"50\" y=\"394\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">June to December</text><text x=\"1030\" y=\"394\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$350</text><rect x=\"50\" y=\"412\" width=\"980\" height=\"34\" rx=\"12\" fill=\"#F5B544\"/></svg><figcaption>1% of $5,000 for each month the excess stays in the account.</figcaption></figure><h2>What to do if you have over-contributed</h2><p>Withdraw the excess as soon as you notice it. The CRA says not to wait for it to contact you. Your financial institution reports the withdrawal, and you still have to file a TFSA return.</p><p>The return is Form RC243, with Schedule A for excess amounts. It is due by 30 June of the calendar year after the year the tax applies. An excess from 2027 therefore goes on a return due by 30 June 2028, and one from 2026 is due by 30 June 2027. The CRA may also send a notice in your account or by mail, and you file whether or not it arrives.</p><h2>Can the CRA cancel the tax?</h2><p>The CRA may waive or cancel all or part of the tax if it finds that it arose from a reasonable error. Write a letter that explains how the excess happened and why relief would be fair. Attach proof that the excess has been removed. You can send it with the Submit documents service in your CRA account or by mail to the TFSA Processing Unit. If the CRA refuses, you can ask for a second review.</p><p>Keep the statements that show the date of the deposit and the date of the withdrawal. They are the evidence for your letter and for the months you are charged.</p><h2>How to avoid going over</h2><p>Keep your own list of every deposit and withdrawal, because the figure in your CRA account can lag behind your institution's records. Check the list before each deposit. If you hold TFSAs at two institutions, add them together, since one limit covers all of them. Moving money between your own TFSAs should be done as a direct transfer by the institutions, which is different from a withdrawal followed by a deposit.</p><p>People who arrived in Canada should count room only from the years in which they were residents aged 18 or older. Contributions made while you are a non-resident carry their own 1% monthly tax.</p><p>For choosing between accounts, read <a href=\"#tfsa-vs-rrsp\">TFSA vs RRSP</a>. The <a href=\"#savings\">savings calculator</a> shows how a yearly contribution grows, and the <a href=\"#goal\">savings goal calculator</a> works out the monthly amount for a target. You may also want an <a href=\"#emergency-fund\">emergency fund</a> outside your registered accounts, so a repair does not force a withdrawal. The <a href=\"#compound\">compound interest calculator</a> shows the effect of time, <a href=\"#which-account-first\">which account first</a> puts the choices in order, and the <a href=\"#money-checklist-2027\">2027 money checklist</a> collects the year's limits. The <a href=\"#inflation-vs-savings-rate\">inflation vs savings rate guide</a> covers what cash earns after price rises.</p><h3>What this leaves out</h3><p>The examples assume one saver, deposits in cash and no qualifying transfers. They leave out the separate taxes on non-qualified and prohibited investments, the rules after a death or a relationship breakdown, and Quebec or other provincial tax questions.</p><h3>How I checked the numbers</h3><p>The 2027 limit comes from the CRA's announcement of 1 December 2026. The monthly tax, the examples, the filing date and the waiver process come from the CRA pages on TFSA contributions and tax payable. I calculated the tables in a script.</p><p>This guide is general information to help you understand and compare your options. For your own situation, a qualified adviser can review the details.</p><h2>Common questions</h2><h3>What happens if I over-contribute to my TFSA?</h3><p>You pay 1% of the highest excess for each month it stays in the account, and you file Form RC243.</p><h3>Can I put money back after a TFSA withdrawal?</h3><p>You can if you still have unused room. Otherwise wait until 1 January of the next year, when the withdrawal is added back.</p><h3>When is the RC243 return due?</h3><p>By 30 June of the year after the year in which the excess was in the account.</p><h3>Will new room on 1 January remove the excess?</h3><p>It absorbs the excess up to the amount of the new room. Tax for the earlier months remains payable.</p>",
+ "c": 3,
+ "tools": [
+  "savings",
+  "goal",
+  "compound"
+ ],
+ "src": [
+  "TFSAOVER",
+  "TFSAPAY",
+  "TFSAROOM",
+  "CRATFSAN",
+  "CRALIMIT"
+ ],
+ "dt": [
+  "TFSA penalty",
+  "calendar",
+  "steps"
+ ],
+ "seo": [
+  "TFSA Over-Contribution Penalty: 1% a Month and the Fix",
+  "TFSA over-contribution penalty explained with examples, the 2027 limit of $7,500, Form RC243, the June 30 deadline and how to ask for a waiver.",
+  "TFSA over contribution penalty; RC243; TFSA limit 2027"
+ ],
+ "ig": {
+  "title": "TFSA penalty",
+  "sub": "1% a month on the excess",
+  "file": "tfsa-over-contribution-penalty",
+  "secs": [
+   {
+    "t": "stats",
+    "head": "Key figures",
+    "items": [
+     [
+      "$7,500",
+      [
+       "2027",
+       "limit"
+      ],
+      "LI"
+     ],
+     [
+      "1%",
+      [
+       "tax each",
+       "month"
+      ],
+      "AM"
+     ],
+     [
+      "June 30",
+      [
+       "RC243",
+       "due"
+      ],
+      "BL"
+     ]
+    ]
+   },
+   {
+    "t": "bars",
+    "head": "Seven months of tax",
+    "bw": 300,
+    "items": [
+     [
+      "$2,000 excess",
+      140,
+      "BL",
+      "$140"
+     ],
+     [
+      "$5,000 excess",
+      350,
+      "LI",
+      "$350"
+     ],
+     [
+      "$10,000 excess",
+      700,
+      "AM",
+      "$700"
+     ]
+    ]
+   }
+  ],
+  "strip": [
+   "Withdraw the excess first.",
+   "Then file and write to the CRA."
+  ],
+  "cap": "Tax on an excess that stays for seven months."
+ },
+ "og": {
+  "kicker": "Saving and retirement",
+  "title": "TFSA penalty",
+  "sub": "How the 1% tax works and how to stop it.",
+  "num": "1%",
+  "line": "a month on the excess",
+  "fs": 76
+ },
+ "verified_numbers": {
+  "14,500": "Calculated in Python: 3,000 unused + 4,000 withdrawn + 7,500 limit (example).",
+  "243": "Form number RC243 on https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/owing-tax/pay.html"
+ },
+ "upd": "January 2027"
+}

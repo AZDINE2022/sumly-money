@@ -1,0 +1,140 @@
+{
+ "id": "canada-down-payment-options",
+ "seq": 97,
+ "date": "2027-01-01",
+ "il": "down payment choices in Canada",
+ "t": "5% to 20% down in Canada: what CMHC insurance costs on $650,000",
+ "h": "<div class='tip'><b>Key takeaway</b>On a $650,000 home the smallest down payment is $40,000. Moving from $40,000 down to $130,000 saves a $24,400 insurance premium and about $24,000 of interest over five years at the same 4.5% rate. It also ties up $90,000 more cash.</div><figure class=\"fg2\"></figure><figure class=\"ph\" style=\"margin:16px 0\"><img src=\"/photos/mortgage.webp\" width=\"1080\" height=\"480\" alt=\"A couple reading a laptop together at a kitchen table\" style=\"width:100%;height:auto;border-radius:16px\"></figure><p>A smaller down payment gets you in sooner and costs more later. This guide compares four down payments on a $650,000 home: the minimum, 10%, 15% and 20%. It uses the same rate for all of them so that you can see the effect of the premium and the loan size.</p><h2>What is the minimum down payment?</h2><p>Up to $500,000 the minimum is 5%. Between $500,000 and $1.5 million it is 5% of the first $500,000 plus 10% of the rest. At $650,000 that is $25,000 plus $15,000, or $40,000. From $1.5 million you need 20%.</p><p>A down payment under 20% requires mortgage loan insurance. The insured price limit is below $1.5 million since December 2024. Some older pages still show $1 million.</p><h2>What does the insurance cost?</h2><p>The premium is a percentage of the loan and depends on how much of the price you borrow. CMHC charges 4.00% when you borrow 90.01% to 95%, 3.10% from 85.01% to 90% and 2.80% from 80.01% to 85%. A 30 year amortization, open to first time buyers and buyers of new builds, adds 0.20%.</p><p>The premium can be added to the loan. Ontario, Quebec and Saskatchewan charge provincial sales tax on it, which is paid in cash at closing.</p><p><b>Four down payments on $650,000</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Down payment</th><th scope=\"col\">Premium</th><th scope=\"col\">Loan with premium</th><th scope=\"col\">Monthly payment</th></tr></thead><tbody><tr><th scope=\"row\">$40,000 (6.2%)</th><td data-l=\"Premium\">$24,400</td><td data-l=\"Loan with premium\">$634,400</td><td data-l=\"Monthly payment\">$3,511</td></tr><tr><th scope=\"row\">$65,000 (10%)</th><td data-l=\"Premium\">$18,135</td><td data-l=\"Loan with premium\">$603,135</td><td data-l=\"Monthly payment\">$3,338</td></tr><tr><th scope=\"row\">$97,500 (15%)</th><td data-l=\"Premium\">$15,470</td><td data-l=\"Loan with premium\">$567,970</td><td data-l=\"Monthly payment\">$3,144</td></tr><tr><th scope=\"row\">$130,000 (20%)</th><td data-l=\"Premium\">$0</td><td data-l=\"Loan with premium\">$520,000</td><td data-l=\"Monthly payment\">$2,878</td></tr></tbody></table></div><p>Payments assume 4.5%, a 25 year amortization and interest compounded twice a year. Insured mortgages are often offered at lower rates than uninsured ones, so ask lenders for both quotes.</p><h2>What does each choice cost over five years?</h2><p><b>Interest and premium over five years</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Down payment</th><th scope=\"col\">Interest</th><th scope=\"col\">Premium</th><th scope=\"col\">Total</th></tr></thead><tbody><tr><th scope=\"row\">$40,000</th><td data-l=\"Interest\">$133,254</td><td data-l=\"Premium\">$24,400</td><td data-l=\"Total\">$157,654</td></tr><tr><th scope=\"row\">$65,000</th><td data-l=\"Interest\">$126,687</td><td data-l=\"Premium\">$18,135</td><td data-l=\"Total\">$144,822</td></tr><tr><th scope=\"row\">$97,500</th><td data-l=\"Interest\">$119,301</td><td data-l=\"Premium\">$15,470</td><td data-l=\"Total\">$134,771</td></tr><tr><th scope=\"row\">$130,000</th><td data-l=\"Interest\">$109,225</td><td data-l=\"Premium\">$0</td><td data-l=\"Total\">$109,225</td></tr></tbody></table></div><figure class=\"ig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1080 600\" role=\"img\" aria-label=\"Five year interest plus premium\"><rect width=\"1080\" height=\"600\" rx=\"32\" fill=\"#0F2640\"/><text x=\"50\" y=\"76\" font-size=\"46\" font-weight=\"800\" fill=\"#EAF1F8\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Five year interest plus premium</text><text x=\"50\" y=\"154\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">6.2% down</text><text x=\"1030\" y=\"154\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$157,654</text><rect x=\"50\" y=\"172\" width=\"980\" height=\"34\" rx=\"12\" fill=\"#F5B544\"/><text x=\"50\" y=\"274\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">10% down</text><text x=\"1030\" y=\"274\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$144,822</text><rect x=\"50\" y=\"292\" width=\"900\" height=\"34\" rx=\"12\" fill=\"#6AA6FF\"/><text x=\"50\" y=\"394\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">15% down</text><text x=\"1030\" y=\"394\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$134,771</text><rect x=\"50\" y=\"412\" width=\"838\" height=\"34\" rx=\"12\" fill=\"#6AA6FF\"/><text x=\"50\" y=\"514\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">20% down</text><text x=\"1030\" y=\"514\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$109,225</text><rect x=\"50\" y=\"532\" width=\"679\" height=\"34\" rx=\"12\" fill=\"#C6F432\"/></svg><figcaption>$650,000 home, 4.5%, 25 year amortization.</figcaption></figure><h2>Should you wait for 20%?</h2><p>Going from $40,000 to $130,000 saves $48,429 of five year interest and premium, on $90,000 of extra cash. Waiting has its own cost. Prices and rents can move while you save, and rates can change.</p><p>Saving the extra $90,000 at $1,500 a month takes five years before interest. Compare that with the rent you would pay in the meantime, and read <a href=\"#cost-of-waiting-to-invest\">the cost of waiting</a>.</p><h2>What about the money you keep?</h2><p>Do not spend every dollar on the down payment. Closing costs such as land transfer tax, legal fees and moving need cash, and a home brings repairs. Keep an emergency fund of three to six months after closing. A larger down payment with no reserve can force borrowing at a much higher rate.</p><p>Between 10% and 15% the saving is smaller per dollar than reaching 20%, because the premium steps down only a little while the loan shrinks modestly.</p><h2>A decision in four questions</h2><p>How much cash will you hold after closing costs? How long will you stay? What rate are you quoted for insured and uninsured loans? Would the monthly payment still fit if rates rose at renewal? The lender will also test you at a higher rate, explained in the <a href=\"#mortgage-stress-test-canada\">stress test guide</a>.</p><p>Run the numbers in the <a href=\"#mortgage\">mortgage calculator</a>, the <a href=\"#afford\">affordability calculator</a> and the <a href=\"#stamp\">purchase tax calculator</a>. See <a href=\"#cmhc-mortgage-insurance\">how CMHC insurance works</a>, <a href=\"#fhsa-and-home-buyers-plan-together\">FHSA and HBP</a>, <a href=\"#ontario-toronto-land-transfer-tax-one-spouse\">transfer tax refunds</a>, <a href=\"#mortgage-renewal-payment-2027\">renewal payments in 2027</a> and <a href=\"#emergency-fund\">building an emergency fund</a>.</p><h2>How does the premium work when it is added to the loan?</h2><p>The premium becomes part of the mortgage, so you pay interest on it for as long as the loan lasts. At the minimum down payment the $24,400 premium raises the loan from $610,000 to $634,400. The monthly payment rises with it, and a large part of that cost falls in the early years when most of each payment is interest.</p><p>You can pay the premium in cash, which avoids the interest on it. That uses cash that could have been a larger down payment, and a larger down payment may reach a lower premium band, so compare both.</p><h2>How much equity do you have after five years?</h2><p>A smaller down payment starts with less equity. In the example the balance after five years is about $556,980 with $40,000 down and $456,541 with $130,000 down. If the house were still worth $650,000, the owner with the minimum would hold about $93,020 of equity and the owner with 20% about $193,459.</p><p>Selling costs, such as commission and legal fees, come out of that equity. With little equity a fall in price could leave less than you need to sell and move, which is a reason to buy a home you expect to keep for several years.</p><h2>What if you qualify for a 30 year amortization?</h2><p>First time buyers and buyers of new builds can take an insured mortgage over 30 years. The monthly payment is lower, the premium carries the 0.20% surcharge and total interest is higher because the balance falls more slowly. It can help with the monthly budget in the first years. Ask your lender to show both schedules, and check whether you can make extra payments without a charge, so that you can shorten the term later when income rises. Ask to see the balance left after five years under each schedule, which makes the difference easy to compare.</p><h3>What this leaves out</h3><p>The comparison holds one rate for all four cases, ignores house price changes, investment returns on the cash you keep and the sales tax on premiums in the totals.</p><h3>How I checked the numbers</h3><p>Minimum down payment rules come from FCAC, the premium rates from CMHC. I calculated payments and totals in a script.</p><p>This guide is general information to help you understand and compare your options. For your own situation, a qualified adviser can review the details.</p><h2>Common questions</h2><h3>Can I put 5% down on a $650,000 home?</h3><p>No. The minimum is $40,000, about 6.2%.</p><h3>Is the insurance premium paid up front?</h3><p>It is usually added to the mortgage. Provincial sales tax on it is paid at closing.</p><h3>Is the insured rate lower?</h3><p>It often is, because the lender is protected. Compare actual quotes.</p><h3>Is 20% worth waiting for?</h3><p>It depends on how long saving takes, your rent and how much cash you keep.</p>",
+ "c": 0,
+ "tools": [
+  "mortgage",
+  "afford",
+  "stamp"
+ ],
+ "src": [
+  "FCACDOWN",
+  "CMHCPREM"
+ ],
+ "dt": [
+  "Down payment",
+  "calendar",
+  "steps"
+ ],
+ "seo": [
+  "5%, 10% or 20% Down in Canada: CMHC Cost Compared",
+  "Compare four down payments on a $650,000 home in Canada: CMHC premiums, monthly payments and five year interest, plus the cash to keep after closing.",
+  "down payment Canada CMHC cost; 10 vs 20 down payment; minimum down payment 650000"
+ ],
+ "ig": {
+  "title": "Down payment choices",
+  "sub": "Four options on $650,000",
+  "file": "canada-down-payment-options",
+  "secs": [
+   {
+    "t": "stats",
+    "head": "Key figures",
+    "items": [
+     [
+      "$40,000",
+      [
+       "minimum",
+       "down"
+      ],
+      "BL"
+     ],
+     [
+      "$24,400",
+      [
+       "premium at",
+       "minimum"
+      ],
+      "AM"
+     ],
+     [
+      "$0",
+      [
+       "premium at",
+       "20% down"
+      ],
+      "LI"
+     ]
+    ]
+   },
+   {
+    "t": "bars",
+    "head": "Five year interest and premium",
+    "bw": 300,
+    "items": [
+     [
+      "6.2%",
+      157654,
+      "AM",
+      "$157,654"
+     ],
+     [
+      "10%",
+      144822,
+      "BL",
+      "$144,822"
+     ],
+     [
+      "15%",
+      134771,
+      "BL",
+      "$134,771"
+     ],
+     [
+      "20%",
+      109225,
+      "LI",
+      "$109,225"
+     ]
+    ]
+   }
+  ],
+  "strip": [
+   "Keep a cash reserve.",
+   "Compare quoted rates."
+  ],
+  "cap": "4.5%, 25 years."
+ },
+ "og": {
+  "kicker": "Mortgages",
+  "title": "Down payment choices",
+  "sub": "Premiums, payments and totals.",
+  "num": "$24,400",
+  "line": "premium at the minimum",
+  "fs": 76
+ },
+ "verified_numbers": {
+  "0.20%": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "109,225": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "119,301": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "126,687": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "130,000": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "133,254": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "134,771": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "144,822": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "15,470": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "157,654": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "18,135": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "2,878": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "24,400": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "3,144": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "3,338": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "3,511": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "48,429": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "520,000": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "567,970": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "603,135": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "634,400": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "650,000": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "97,500": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "193,459": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "456,541": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "556,980": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "610,000": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "93,020": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027)."
+ },
+ "upd": "January 2027"
+}

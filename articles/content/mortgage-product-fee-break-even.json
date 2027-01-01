@@ -1,0 +1,116 @@
+{
+ "id": "mortgage-product-fee-break-even",
+ "seq": 110,
+ "date": "2027-01-01",
+ "il": "fee or fee free deals",
+ "t": "Mortgage fee or fee free: the loan size where the fee pays",
+ "h": "<div class='tip'><b>Key takeaway</b>With a £999 fee and a rate 0.25 points lower, the fee deal roughly breaks even at about £200,000 over two years. Below that the fee free deal is cheaper. Over five years the fee deal wins from about £100,000 in this example.</div><figure class=\"fg2\"></figure><figure class=\"ph\" style=\"margin:16px 0\"><img src=\"/photos/mortgage.webp\" width=\"1080\" height=\"480\" alt=\"A couple reading a laptop together at a kitchen table\" style=\"width:100%;height:auto;border-radius:16px\"></figure><p>A lower rate with a fee or a higher rate without one: the answer depends mostly on how much you borrow and how long the deal runs. This guide shows the table and the trap of adding the fee to the loan.</p><h2>What are you comparing?</h2><p>A product or arrangement fee buys a lower rate. MoneyHelper puts such fees at £1,000 to £2,000 or more. The fee is paid once. The rate saving builds month after month, and grows with the size of the loan.</p><h2>Where does the fee pay for itself?</h2><p>The table assumes 4.50% with a £999 fee, 4.75% without one and a 25 year term. It counts interest over the deal plus the fee paid up front. A positive figure means the fee deal is cheaper.</p><p><b>Fee deal advantage</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Loan</th><th scope=\"col\">Over 2 years</th><th scope=\"col\">Over 5 years</th></tr></thead><tbody><tr><th scope=\"row\">£100,000</th><td data-l=\"Over 2 years\">£503 dearer</td><td data-l=\"Over 5 years\">£223 cheaper</td></tr><tr><th scope=\"row\">£200,000</th><td data-l=\"Over 2 years\">£6 dearer</td><td data-l=\"Over 5 years\">£1,445 cheaper</td></tr><tr><th scope=\"row\">£300,000</th><td data-l=\"Over 2 years\">£490 cheaper</td><td data-l=\"Over 5 years\">£2,667 cheaper</td></tr><tr><th scope=\"row\">£500,000</th><td data-l=\"Over 2 years\">£1,483 cheaper</td><td data-l=\"Over 5 years\">£5,112 cheaper</td></tr></tbody></table></div><figure class=\"ig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1080 480\" role=\"img\" aria-label=\"Two year advantage of the fee deal\"><rect width=\"1080\" height=\"480\" rx=\"32\" fill=\"#0F2640\"/><text x=\"50\" y=\"76\" font-size=\"46\" font-weight=\"800\" fill=\"#EAF1F8\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Two year advantage of the fee deal</text><text x=\"50\" y=\"154\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">£300,000</text><text x=\"1030\" y=\"154\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">£490</text><rect x=\"50\" y=\"172\" width=\"324\" height=\"34\" rx=\"12\" fill=\"#C6F432\"/><text x=\"50\" y=\"274\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">£500,000</text><text x=\"1030\" y=\"274\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">£1,483</text><rect x=\"50\" y=\"292\" width=\"980\" height=\"34\" rx=\"12\" fill=\"#6AA6FF\"/><text x=\"50\" y=\"394\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">£200,000</text><text x=\"1030\" y=\"394\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">minus £6</text><rect x=\"50\" y=\"412\" width=\"24\" height=\"34\" rx=\"12\" fill=\"#F5B544\"/></svg><figcaption>4.50% with £999 fee against 4.75% without.</figcaption></figure><h2>What if you add the fee to the loan?</h2><p>Adding £999 to the balance means paying interest on it. Over five years on £200,000 the fee deal's advantage falls from £1,445 to £1,233. The difference looks small over one deal, and it grows if the fee stays in the balance for the whole mortgage.</p><p>MoneyHelper's own example shows a deal with a £2,000 fee added to the loan costing more each month than a deal with a slightly higher rate and no fee. You can ask to pay the fee up front instead.</p><h2>How does the gap between rates change the result?</h2><p>A bigger gap lowers the loan size needed. With a 0.25 point gap the fee deal needs roughly £200,000 over two years. A 0.5 point gap would halve that. A 0.1 point gap would need several times as much.</p><p>Work it out with the quoted rates. As a rough guide, multiply the loan by the rate gap and by the years of the deal, then compare with the fee. It overstates a little because the balance falls.</p><h2>A worked example</h2><p>Aisha borrows £180,000 for two years. The fee deal is 4.50% with £999 and the other 4.75%. The rough guide gives £180,000 × 0.25% × 2, or £900, which is below £999, so Aisha takes the fee free deal. With a five year fix the same sum gives £2,250, and the fee deal wins.</p><p>Aisha also checks the early repayment charges on both. A fee paid is lost if she leaves early.</p><h2>What else should you compare?</h2><p>Look at the total cost over the deal period, including what the headline rate leaves out. Include valuation and legal fees, cashback and the exit fee. Check whether the fee is refundable if the purchase falls through.</p><p>The annual percentage rate of charge on the offer includes many costs but assumes you stay on the follow on rate, which you may not.</p><h2>Plan your comparison</h2><p>Run both rates in the <a href=\"#mortgage\">mortgage calculator</a>, check a later switch with the <a href=\"#refinance\">refinance calculator</a> and test your budget with the <a href=\"#afford\">affordability calculator</a>. See <a href=\"#remortgage-guide\">the remortgage guide</a>, <a href=\"#pay-early-repayment-charge-to-remortgage\">paying a charge to switch</a>, <a href=\"#ltv-band-overpayment\">loan to value bands</a>, <a href=\"#mortgage-rate-1-percent-cost\">what 1% costs</a> and <a href=\"#what-is-pmi\">mortgage insurance</a>.</p><h2>How does the term of the mortgage matter?</h2><p>A longer mortgage term keeps the balance higher for longer, which makes a rate saving slightly larger over the same deal. A shorter term pays the loan down faster and slightly lowers the saving. The effect is small beside the loan size and the deal length.</p><p>If you plan to overpay, the balance falls faster and the fee needs a larger loan or a longer deal to pay back.</p><h2>What happens with a larger fee?</h2><p>Doubling the fee to about £2,000 moves the break-even well up. Each extra £1,000 of fee takes £1,000 off the advantage in the table, when paid up front.</p><p><b>Advantage of a £1,999 fee deal</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Loan</th><th scope=\"col\">Over 2 years</th><th scope=\"col\">Over 5 years</th></tr></thead><tbody><tr><th scope=\"row\">£200,000</th><td data-l=\"Over 2 years\">£1,006 dearer</td><td data-l=\"Over 5 years\">£445 cheaper</td></tr><tr><th scope=\"row\">£300,000</th><td data-l=\"Over 2 years\">£510 dearer</td><td data-l=\"Over 5 years\">£1,667 cheaper</td></tr><tr><th scope=\"row\">£500,000</th><td data-l=\"Over 2 years\">£483 cheaper</td><td data-l=\"Over 5 years\">£4,112 cheaper</td></tr></tbody></table></div><h2>What if you plan to move or remortgage early?</h2><p>A fee is paid at the start and its benefit arrives month by month. Leaving after one year gives you about half of the two year benefit, and you may also owe an early repayment charge. Anyone unsure about staying should lean toward the lower fee and check whether the deal can move with them to a new home.</p><h2>What about cashback and free legal work?</h2><p>Some deals pay cashback or cover valuation and legal costs. Subtract the value of those from the fee before you compare. A deal with a £999 fee and £500 cashback behaves like a £499 fee, provided you would have paid the same costs otherwise. Check whether cashback must be repaid if you leave early.</p><p>Write each offer on one line: rate, fee, cashback, other costs and the total over the deal. The cheapest line is the answer for your loan.</p><h2>A quick way to decide</h2><p>Ask each lender or broker for the total amount payable over the deal period for both products, on your loan size and term. Compare those two totals, then consider how likely you are to keep the mortgage for the whole deal. If the totals are within a few pounds, choose the product with the smaller fee, since you risk less if plans change.</p><p>Keep the illustration documents, which show the rate, the fee and the charges in a standard format that is easy to compare.</p><h3>What this leaves out</h3><p>The figures ignore valuation and legal fees, cashback, early repayment charges and the lender's follow on rate.</p><h3>How I checked the numbers</h3><p>Fee ranges and the example of a fee added to the loan come from MoneyHelper. I calculated the table in a script.</p><p>This guide is general information to help you understand and compare your options. For your own situation, a qualified adviser can review the details.</p><h2>Common questions</h2><h3>Is a fee free mortgage better for small loans?</h3><p>Often, especially on a two year deal.</p><h3>Should I add the fee to the loan?</h3><p>Paying up front avoids interest on the fee, if you can spare the cash.</p><h3>Does a longer deal favor the fee?</h3><p>Yes. The saving has more months to grow.</p><h3>Is the fee refundable?</h3><p>Check the terms before you pay.</p>",
+ "c": 0,
+ "tools": [
+  "mortgage",
+  "refinance",
+  "afford"
+ ],
+ "src": [
+  "MHFEES",
+  "MHREMO"
+ ],
+ "dt": [
+  "Fee or no fee",
+  "calendar",
+  "steps"
+ ],
+ "seo": [
+  "Mortgage Product Fee vs Fee Free: The Break-Even",
+  "Compare a £999 fee deal with a fee free higher rate on £100,000 to £500,000 over two and five years, plus the cost of adding the fee.",
+  "mortgage product fee vs fee free; arrangement fee break even; add fee to mortgage"
+ ],
+ "ig": {
+  "title": "Fee or no fee",
+  "sub": "£999 against 0.25 points",
+  "file": "mortgage-product-fee-break-even",
+  "secs": [
+   {
+    "t": "stats",
+    "head": "Key figures",
+    "items": [
+     [
+      "£999",
+      [
+       "product",
+       "fee"
+      ],
+      "AM"
+     ],
+     [
+      "£200,000",
+      [
+       "break-even",
+       "2 years"
+      ],
+      "BL"
+     ],
+     [
+      "£5,112",
+      [
+       "saved on",
+       "£500,000 5 yrs"
+      ],
+      "LI"
+     ]
+    ]
+   },
+   {
+    "t": "bars",
+    "head": "Two year advantage",
+    "bw": 300,
+    "items": [
+     [
+      "£300,000",
+      490,
+      "LI",
+      "£490"
+     ],
+     [
+      "£500,000",
+      1483,
+      "BL",
+      "£1,483"
+     ]
+    ]
+   }
+  ],
+  "strip": [
+   "Use your quoted rates.",
+   "Think before adding the fee."
+  ],
+  "cap": "4.50% against 4.75%."
+ },
+ "og": {
+  "kicker": "Mortgages",
+  "title": "Fee or no fee",
+  "sub": "By loan size and deal length.",
+  "num": "£200,000",
+  "line": "two year break-even",
+  "fs": 76
+ },
+ "verified_numbers": {
+  "0.25%": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (Welsh Government, GOV.UK, MoneyHelper, FCA; fetched 1 Jan 2027).",
+  "1,233": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (Welsh Government, GOV.UK, MoneyHelper, FCA; fetched 1 Jan 2027).",
+  "1,445": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (Welsh Government, GOV.UK, MoneyHelper, FCA; fetched 1 Jan 2027).",
+  "1,483": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (Welsh Government, GOV.UK, MoneyHelper, FCA; fetched 1 Jan 2027).",
+  "2,667": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (Welsh Government, GOV.UK, MoneyHelper, FCA; fetched 1 Jan 2027).",
+  "4.75%": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (Welsh Government, GOV.UK, MoneyHelper, FCA; fetched 1 Jan 2027).",
+  "490": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (Welsh Government, GOV.UK, MoneyHelper, FCA; fetched 1 Jan 2027).",
+  "5,112": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (Welsh Government, GOV.UK, MoneyHelper, FCA; fetched 1 Jan 2027).",
+  "503": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (Welsh Government, GOV.UK, MoneyHelper, FCA; fetched 1 Jan 2027).",
+  "1,006": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (fetched 1 Jan 2027).",
+  "1,667": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (fetched 1 Jan 2027).",
+  "1,999": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (fetched 1 Jan 2027).",
+  "4,112": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (fetched 1 Jan 2027).",
+  "445": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (fetched 1 Jan 2027).",
+  "483": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (fetched 1 Jan 2027).",
+  "510": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (fetched 1 Jan 2027)."
+ },
+ "upd": "January 2027"
+}

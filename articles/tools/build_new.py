@@ -27,12 +27,13 @@ def block():
             js_str(id_), js_str(g['t']), js_str(g['h']), g['c'], json.dumps(g['tools']), json.dumps(g['src']), json.dumps(g['dt']), json.dumps(g['seo'], ensure_ascii=False)))
     igs = ','.join(ig_js(i, G[i]) for i in ORDER)
     return (START + '\n(function(){\nconst BL="#6AA6FF",LI="#C6F432",AM="#F5B544";\n'
+            'window.__UPD=%s;\n'
             'const ORDER=%s;\nconst AN={%s};\n'
             'ORDER.forEach(id=>{const a=AN[id];P[id]=[a.t,a.h];BLOG[a.c][1].push(id);BCG[id]=[a.tools[0]];SEO[id]=a.seo;SRCMAP[id]=a.src;window.__GH.DT[id]=a.dt;GT[id]=a.tools;a.tools.forEach(t=>(TG[t]=TG[t]||[]).unshift(id))});\n'
             'BLOGALL.unshift(...ORDER);\n'
             'IL.splice(0,0,%s);\n'
             'const SEE=%s;\nObject.keys(SEE).forEach(id=>{if(P[id]&&P[id][1].indexOf("<h2>Common questions</h2>")>-1&&P[id][1].indexOf(SEE[id].slice(0,40))<0)P[id][1]=P[id][1].replace("<h2>Common questions</h2>",SEE[id]+"<h2>Common questions</h2>")});\n'
-            'window.__IG.add([%s]);\nwindow.__NEWG=ORDER.slice();if(typeof buildMenu==="function")buildMenu();\n})();\n%s\n\n') % (json.dumps(ORDER), ','.join(an), json.dumps([[a['il'],a['id']] for a in sorted(ARTS,key=lambda a:a.get('il_seq',a['seq']))],ensure_ascii=False,separators=(',',':'))[1:-1], js_str_map(SEE), igs, END)
+            'window.__IG.add([%s]);\nwindow.__NEWG=ORDER.slice();if(typeof buildMenu==="function")buildMenu();\n})();\n%s\n\n') % (json.dumps({i: G[i]['upd'] for i in ORDER if G[i].get('upd')}), json.dumps(ORDER), ','.join(an), json.dumps([[a['il'],a['id']] for a in sorted(ARTS,key=lambda a:a.get('il_seq',a['seq']))],ensure_ascii=False,separators=(',',':'))[1:-1], js_str_map(SEE), igs, END)
 
 def patch_app():
     s = open(APP, encoding='utf8').read()
