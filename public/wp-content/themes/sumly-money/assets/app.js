@@ -4182,24 +4182,61 @@ CRA:{c:"CA",n:"Canada Revenue Agency",s:"CRA",a:"CRA",ty:"Tax authority",u:"Fede
 FCAC:{c:"CA",n:"Financial Consumer Agency of Canada",s:"FCAC",a:"FCAC",ty:"Federal regulator",u:"Consumer guidance on mortgages, credit, loans and insurance."},
 STATCAN:{c:"CA",n:"Statistics Canada",s:"Statistics Canada",a:"StatCan",ty:"Statistics agency",u:"Consumer price index data behind the inflation calculator."},
 NRCAN:{c:"CA",n:"Natural Resources Canada",s:"Natural Resources Canada",a:"NRCan",ty:"Federal department",u:"Solar energy information for the solar savings calculator."}};
+/* organisations added with the January 2027 guides: [id,country,name,badge,type,use,topics,home] */
+const MORE=[["FNMA","US","Fannie Mae","FNMA","Mortgage company","Underwriting rules on debt-to-income, buydowns and recasts.",["Mortgages and property","Loans and credit"],"https://selling-guide.fanniemae.com/"],
+["HUD","US","US Department of Housing and Urban Development","HUD","Federal department","FHA mortgage insurance rules.",["Mortgages and property"],"https://www.hud.gov/"],
+["ED","US","US Department of Education","ED","Federal department","Student loan policy.",["Loans and credit"],"https://www.ed.gov/"],
+["SEC","US","Investor.gov (US SEC)","SEC","Federal regulator","Saving and investing basics.",["Saving and retirement"],"https://www.investor.gov/"],
+["DSIRE","US","DSIRE","DSIRE","Incentives database","State solar incentives.",["Energy"],"https://www.dsireusa.org/"],
+["MYFICO","US","myFICO","FICO","Credit score company","How credit scores are built.",["Loans and credit"],"https://www.myfico.com/"],
+["MASS","US","Commonwealth of Massachusetts","MA","State government","State consumer guidance.",["Loans and credit","Insurance"],"https://www.mass.gov/"],
+["CHASE","US","Chase","Chase","Lender","Typical market ranges, labelled as the lender’s figures.",["Mortgages and property"],"https://www.chase.com/"],
+["OFGEM","UK","Ofgem","Ofgem","Energy regulator","Energy price cap and export tariff rules.",["Energy"],"https://www.ofgem.gov.uk/"],
+["ABI","UK","Association of British Insurers","ABI","Trade association","Insurance guidance.",["Insurance"],"https://www.abi.org.uk/"],
+["CAB","UK","Citizens Advice","CA","Charity","Consumer and debt guidance.",["Loans and credit"],"https://www.citizensadvice.org.uk/"],
+["RSCOT","UK","Revenue Scotland","RS","Tax authority","Land and Buildings Transaction Tax and its reliefs.",["Tax","Mortgages and property"],"https://revenue.scot/"],
+["GOVSCOT","UK","Scottish Government","SG","Devolved government","Scottish Budget tax policy.",["Tax"],"https://www.gov.scot/"],
+["GOVWALES","UK","Welsh Government","WG","Devolved government","Land Transaction Tax rates and rules.",["Tax","Mortgages and property"],"https://www.gov.wales/"],
+["CMHC","CA","Canada Mortgage and Housing Corporation","CMHC","Crown corporation","Mortgage loan insurance premiums and programme rules.",["Mortgages and property","Insurance"],"https://www.cmhc-schl.gc.ca/"],
+["FINCA","CA","Department of Finance Canada","FIN","Federal department","Federal mortgage rule changes.",["Mortgages and property"],"https://www.canada.ca/en/department-finance.html"],
+["GOCA","CA","Government of Canada","GC","Federal government","CPP and OAS amounts and rules, and federal programmes.",["Saving and retirement","Energy"],"https://www.canada.ca/"],
+["BOC","CA","Bank of Canada","BoC","Central bank","Mortgage renewal and financial stability data.",["Mortgages and property","Inflation and data"],"https://www.bankofcanada.ca/"],
+["OSFI","CA","Office of the Superintendent of Financial Institutions","OSFI","Federal regulator","The mortgage stress test.",["Mortgages and property"],"https://www.osfi-bsif.gc.ca/"],
+["ONT","CA","Government of Ontario","ON","Provincial government","Land transfer tax and first-time buyer refunds.",["Tax","Mortgages and property"],"https://www.ontario.ca/"],
+["TOR","CA","City of Toronto","TO","City government","Municipal land transfer tax and rebates.",["Tax","Mortgages and property"],"https://www.toronto.ca/"],
+["BCGOV","CA","Government of British Columbia","BC","Provincial government","Property transfer tax and exemptions.",["Tax","Mortgages and property"],"https://www2.gov.bc.ca/"],
+["OEB","CA","Ontario Energy Board","OEB","Energy regulator","Electricity rates.",["Energy"],"https://www.oeb.ca/"],
+["TD","CA","TD Bank","TD","Lender","Typical market ranges, labelled as the lender’s figures.",["Mortgages and property"],"https://www.td.com/"],
+["RATEHUB","CA","Ratehub.ca","RH","Comparison service","Typical market ranges, labelled with this source.",["Mortgages and property"],"https://www.ratehub.ca/"]];
+const HOSTS={"consumerfinance.gov":"CFPB","irs.gov":"IRS","ssa.gov":"SSA","studentaid.gov":"STUD","nfcc.org":"NFCC","content.naic.org":"NAIC","bls.gov":"BLS","energy.gov":"DOE","gov.uk":"GOV","legislation.gov.uk":"GOV","moneyhelper.org.uk":"MH","fca.org.uk":"FCA","stepchange.org":"SG","ons.gov.uk":"ONS","energysavingtrust.org.uk":"EST","statcan.gc.ca":"STATCAN","natural-resources.canada.ca":"NRCAN","selling-guide.fanniemae.com":"FNMA","singlefamily.fanniemae.com":"FNMA","hud.gov":"HUD","ed.gov":"ED","investor.gov":"SEC","dsireusa.org":"DSIRE","myfico.com":"MYFICO","mass.gov":"MASS","chase.com":"CHASE","ofgem.gov.uk":"OFGEM","abi.org.uk":"ABI","citizensadvice.org.uk":"CAB","revenue.scot":"RSCOT","gov.scot":"GOVSCOT","gov.wales":"GOVWALES","cmhc-schl.gc.ca":"CMHC","deputypm.canada.ca":"FINCA","bankofcanada.ca":"BOC","osfi-bsif.gc.ca":"OSFI","ontario.ca":"ONT","toronto.ca":"TOR","www2.gov.bc.ca":"BCGOV","oeb.ca":"OEB","td.com":"TD","ratehub.ca":"RATEHUB"};
+const JAN=["100k-tax-trap", "2-1-buydown-vs-price-reduction", "401k-limit-2027", "backdoor-roth-pro-rata-rule", "bc-first-time-buyer-property-transfer-tax", "canada-down-payment-options", "cpp-at-60-65-or-70", "fha-mip-removal-or-refinance", "fhsa-and-home-buyers-plan-together", "high-income-child-benefit-charge", "hsa-contribution-limit-2027", "lbtt-first-time-buyer-joint-purchase", "lisa-450000-limit", "ltv-band-overpayment", "lump-sum-before-mortgage-renewal", "mortgage-escrow-shortage", "mortgage-prepayment-penalty-canada", "mortgage-product-fee-break-even", "mortgage-recast-vs-extra-payments", "mortgage-renewal-payment-2027", "oas-clawback-2027", "ontario-toronto-land-transfer-tax-one-spouse", "overpay-mortgage-or-save", "pay-early-repayment-charge-to-remortgage", "plan-2-student-loan-overpay-or-invest", "port-or-break-mortgage-canada", "remove-pmi-early", "salary-sacrifice-vs-relief-at-source", "spousal-rrsp-three-year-rule", "stamp-duty-surcharge-refund", "tfsa-over-contribution-penalty", "wales-ltt-vs-stamp-duty", "zero-apr-vs-cash-rebate"];
+const orgOf=u=>{let x;try{x=new URL(u)}catch(e){return""}const h=x.hostname,s=h.replace(/^www\./,""),f=x.pathname;
+ if(h==="www2.gov.bc.ca")return"BCGOV";
+ if(s==="canada.ca")return f.indexOf("financial-consumer-agency")>=0?"FCAC":f.indexOf("revenue-agency")>=0?"CRA":f.indexOf("department-finance")>=0?"FINCA":"GOCA";
+ return HOSTS[s]||""};
+const DOCS={},JANORG={},seenDoc={};
+Object.keys(SRCMAP).forEach(id=>SRCMAP[id].forEach(k=>{const v=SRC[k];if(!v)return;const o=orgOf(v[1]);if(!o)return;const d=DOCS[o]||(DOCS[o]={});(d[k]=d[k]||[]).push(id);if(JAN.indexOf(id)>=0)JANORG[o]=1}));
+const docList=id=>{const seen={},o=[];Object.keys(DOCS[id]||{}).forEach(k=>{const u=SRC[k][1];let p="/";try{p=new URL(u).pathname}catch(e){}if(p.length<2||seen[u])return;seen[u]=1;o.push(SRC[k])});return o.sort((a,b)=>a[0].localeCompare(b[0]))};
 const TP=["Tax","Mortgages and property","Loans and credit","Insurance","Saving and retirement","Inflation and data","Energy"];
 const T1=(id,t,p)=>Object.assign({id:id,p:p||[id],t:t},p?{}:X[id]);
 const O=[T1("CFPB",["Mortgages and property","Loans and credit"]),T1("IRS",["Tax","Saving and retirement"]),T1("SSA",["Tax","Saving and retirement"]),T1("STUD",["Loans and credit"]),T1("NFCC",["Loans and credit"]),T1("NAIC",["Insurance"]),T1("BLS",["Inflation and data"]),T1("DOE",["Energy"]),
 {id:"GOV",c:"UK",n:"GOV.UK",s:"GOV.UK",a:"GOV.UK",ty:"UK government",u:"Tax rules, student finance and the 2026 Budget.",p:["GOVT","GOVSF","GOVBUD26"],t:["Tax","Mortgages and property","Loans and credit","Saving and retirement"]},
 T1("MH",["Mortgages and property","Loans and credit","Saving and retirement"]),T1("FCA",["Loans and credit","Insurance"]),T1("SG",["Loans and credit"]),T1("ONS",["Inflation and data"]),T1("EST",["Energy"]),
-T1("CRA",["Tax","Saving and retirement"]),T1("FCAC",["Mortgages and property","Loans and credit","Insurance"]),T1("STATCAN",["Inflation and data"]),T1("NRCAN",["Energy"])].filter(o=>o.p.every(k=>SRC[k]));
+T1("CRA",["Tax","Saving and retirement"]),T1("FCAC",["Mortgages and property","Loans and credit","Insurance"]),T1("STATCAN",["Inflation and data"]),T1("NRCAN",["Energy"])].filter(o=>o.p.every(k=>SRC[k])).concat(MORE.filter(m=>DOCS[m[0]]).map(m=>({id:m[0],c:m[1],n:m[2],s:m[2],a:m[3],ty:m[4],u:m[5],t:m[6],home:m[7],p:[]})));
 const CN={US:"United States",UK:"United Kingdom",CA:"Canada"},ORDER=["US","UK","CA"],N=O.length;
 const host=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch(e){return""}};
 const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
 const usedK=k=>{const o=[];Object.keys(SRCMAP).forEach(id=>{if(SRCMAP[id].indexOf(k)<0)return;const t=T.find(x=>x.id===id);if(t)o.push([id,t.t,0]);else if(P[id])o.push([id,P[id][0],1])});return o};
-O.forEach(o=>{const m={};o.p.forEach(k=>usedK(k).forEach(a=>m[a[0]]=a));o.used=Object.keys(m).map(k=>m[k]).sort((a,b)=>a[2]-b[2]);
- o.hay=[o.n,o.s,o.a,o.ty,o.u,CN[o.c],o.c,o.t.join(" "),o.p.map(k=>[X[k].pn,X[k].u,X[k].k||"",host(SRC[k][1])].join(" ")).join(" ")].join(" ").toLowerCase()});
+O.forEach(o=>{const m={};o.p.forEach(k=>usedK(k).forEach(a=>m[a[0]]=a));Object.keys(DOCS[o.id]||{}).forEach(k=>usedK(k).forEach(a=>m[a[0]]=a));o.docs=docList(o.id);o.used=Object.keys(m).map(k=>m[k]).sort((a,b)=>a[2]-b[2]);
+ o.hay=[o.n,o.s,o.a,o.ty,o.u,CN[o.c],o.c,o.t.join(" "),o.p.map(k=>[X[k].pn,X[k].u,X[k].k||"",host(SRC[k][1])].join(" ")).join(" "),o.docs.map(d=>d[0]+" "+host(d[1])).join(" "),host(o.home||"")].join(" ").toLowerCase()});
+const NDOC=O.reduce((n,o)=>n+o.docs.length,0);
 const cnt=c=>O.filter(o=>o.c===c).length,ARR='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>';
+const ext=(u,lab)=>`<a class="sol" href="${u}" target="_blank" rel="noopener noreferrer"><span>${host(u)}</span><span class="vh"> (${esc(lab)} site, opens in a new tab)</span>${ARR}</a>`;
 const link=(k,lab)=>`<a class="sol" href="${SRC[k][1]}" target="_blank" rel="noopener noreferrer"><span>${host(SRC[k][1])}</span><span class="vh"> (official ${esc(lab)} site, opens in a new tab)</span>${ARR}</a>`;
-function card(o,flat){const u=o.used,bs=o.a.length<=3?"":o.a.length===4?" m":" s",one=o.p.length===1,k0=o.p[0];
- const body=one?`<p class="su1">${esc(o.u)}</p>${o.k?`<p class="sxk"><b>Key document</b> ${esc(o.k)}</p>`:""}<p class="sxd">Checked ${CHK}</p>${link(k0,o.s)}`
-  :`<p class="su1">${esc(o.u)}</p><p class="sxd">Checked ${CHK}</p><ul class="sxp">${o.p.map(k=>`<li><b class="sxpn">${esc(X[k].pn)}</b><span class="sxpu">${esc(X[k].u)}</span>${X[k].k?`<span class="sxk"><b>Key document</b> ${esc(X[k].k)}</span>`:""}${link(k,o.s+" "+X[k].pn)}</li>`).join("")}</ul>`;
- return `<li class="sxc" id="src-${o.id}"><div class="sxh"><span class="sbd${bs}" data-c="${o.c}" aria-hidden="true">${esc(o.a)}</span><div class="sx"><h3 class="sn">${esc(o.n)}</h3><p class="stp"><span>${esc(o.ty)}</span>${flat?`<span>${esc(CN[o.c])}</span>`:""}</p></div>${u.length?`<span class="sxn"><b>${u.length}</b><i>${u.length===1?"page":"pages"}</i></span>`:""}</div>${body}${u.length?`<details class="sud"><summary>Used in ${u.length} ${u.length===1?"page":"pages"}</summary><div class="suc">${u.map(a=>`<a class="chip" href="#${a[0]}">${esc(a[1])}</a>`).join("")}</div></details>`:""}</li>`}
+function card(o,flat){const u=o.used,bs=o.a.length<=3?"":o.a.length===4?" m":" s",one=o.p.length<=1,k0=o.p[0],when=JANORG[o.id]?"January 2027":CHK;
+ const body=one?`<p class="su1">${esc(o.u)}</p>${o.k?`<p class="sxk"><b>Key document</b> ${esc(o.k)}</p>`:""}<p class="sxd">Checked ${when}</p>${k0?link(k0,o.s):ext(o.home,o.s)}`
+  :`<p class="su1">${esc(o.u)}</p><p class="sxd">Checked ${when}</p><ul class="sxp">${o.p.map(k=>`<li><b class="sxpn">${esc(X[k].pn)}</b><span class="sxpu">${esc(X[k].u)}</span>${X[k].k?`<span class="sxk"><b>Key document</b> ${esc(X[k].k)}</span>`:""}${link(k,o.s+" "+X[k].pn)}</li>`).join("")}</ul>`;
+ return `<li class="sxc" data-c="${o.c}" id="src-${o.id}"><div class="sxh"><span class="sbd${bs}" data-c="${o.c}" aria-hidden="true">${esc(o.a)}</span><div class="sx"><h3 class="sn">${esc(o.n)}</h3><p class="stp"><span>${esc(o.ty)}</span>${flat?`<span>${esc(CN[o.c])}</span>`:""}</p></div>${u.length?`<span class="sxn"><b>${u.length}</b><i>${u.length===1?"page":"pages"}</i></span>`:""}</div>${body}${o.docs.length?`<details class="sud"><summary>${o.docs.length===1?"Exact page I checked":"Exact pages I checked: "+o.docs.length}</summary><ul class="sxdocs">${o.docs.map(d=>`<li><a href="${d[1]}" target="_blank" rel="noopener noreferrer">${esc(d[0])}</a></li>`).join("")}</ul></details>`:""}${u.length?`<details class="sud"><summary>Used in ${u.length} ${u.length===1?"page":"pages"}</summary><div class="suc">${u.map(a=>`<a class="chip" href="#${a[0]}">${esc(a[1])}</a>`).join("")}</div></details>`:""}</li>`}
 function pick(S){let l=O.filter(o=>(S.c==="all"||o.c===S.c)&&(S.tp==="all"||o.t.indexOf(S.tp)>=0)&&(!S.q||S.q.split(/\s+/).every(w=>o.hay.indexOf(w)>=0)));
  if(S.so==="used")l=l.slice().sort((a,b)=>b.used.length-a.used.length||a.n.localeCompare(b.n));else if(S.so==="az")l=l.slice().sort((a,b)=>a.n.localeCompare(b.n));return l}
 function list(S){const l=pick(S);if(!l.length)return`<p class="sre">No source matches. Try another word, or <button type="button" class="chip" data-clr="1">clear the filters</button>.</p>`;
@@ -4207,8 +4244,9 @@ function list(S){const l=pick(S);if(!l.length)return`<p class="sre">No source ma
  return ORDER.map(c=>{const g=l.filter(o=>o.c===c);return g.length?`<section class="sg" data-c="${c}" aria-labelledby="sg-${c}"><h2 id="sg-${c}" class="sgh">${CN[c]}<span>${g.length} ${g.length===1?"source":"sources"}</span></h2><ul class="sl">${g.map(o=>card(o,0)).join("")}</ul></section>`:""}).join("")}
 const S0={c:"all",tp:"all",q:"",so:"country"};
 function html(){
- return `<p class="srl">Every figure in a Sumly Money guide or calculator can be traced to a named source. Rules, rates and limits come from the ${N} official pages listed here, and typical market ranges, such as closing costs, are labelled with the lender they come from. Each entry shows what I use it for and which pages rely on it.</p>
-<div class="srs"><div><b>${N}</b><span>official sources</span></div><div><b>3</b><span>countries covered</span></div><div><b>2026</b><span>checked in December</span></div></div>
+ return `<p class="srl">Every figure in a Sumly Money guide or calculator can be traced to a named source. Rules, rates and limits come from ${NDOC} exact pages published by the ${N} organisations listed here, and typical market ranges, such as closing costs, are labelled with the lender they come from. Each entry shows what I use it for and which pages rely on it.</p>
+<figure class="srhero"><img src="/photos/improve-credit-score-2.webp" width="1280" height="720" alt="A man checking a printed document with a highlighter" decoding="async"><figcaption><b>Checked at the source</b><span>Each rule, rate and limit is read from the page that publishes it.</span></figcaption></figure>
+<div class="srs"><div><b>${N}</b><span>named sources</span></div><div><b>${NDOC}</b><span>exact pages</span></div><div><b>2027</b><span>latest check, January</span></div></div>
 <p class="srn"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.01"/></svg><span>These organisations are not partners of Sumly Money and do not endorse it. I list them because I check my figures against their pages.</span></p>
 <div class="srt" role="search" aria-label="Find a source"><label class="srq"><span class="vh">Search sources</span><input id="srq" class="sq" type="search" placeholder="Search, for example IRS or solar" autocomplete="off" enterkeyhint="search"></label>
 <div class="srf" role="group" aria-label="Country">${[["all","All",N],...ORDER.map(c=>[c,c==="CA"?"Canada":c,cnt(c)])].map((f,i)=>`<button type="button" class="chip${i?"":" on"}" data-f="${f[0]}" aria-pressed="${i?"false":"true"}">${f[1]} <span>${f[2]}</span></button>`).join("")}</div>
@@ -4237,7 +4275,41 @@ html[data-theme=light] .sbd[data-c=US]{background:#E4EEFF;color:#1D4ED8;border-c
 .sxn{flex:none;min-width:52px;text-align:center;padding:6px 8px;border:1px solid var(--line);border-radius:12px;background:var(--bg);line-height:1.1}.sxn b{display:block;font-size:18px;color:var(--ink)}.sxn i{font-style:normal;font-size:13px;color:var(--mut)}
 .stp{display:flex;flex-wrap:wrap;gap:6px;margin:7px 0 0!important}.stp span{font-size:13px;line-height:1;padding:5px 9px;border-radius:999px;border:1px solid var(--line);color:var(--mut);background:var(--bg)}
 #app .art .su1{font-size:var(--fs-b);line-height:1.6;margin:0 0 8px;color:var(--ink)}#app .art .sxk{font-size:14px;line-height:1.55;margin:0 0 8px;color:var(--mut)}.sxk b{color:var(--ink);margin-right:4px}#app .art .sxd{font-size:13px;line-height:1.4;margin:0 0 4px;color:var(--mut)}
-.sxp{list-style:none;padding:0!important;margin:8px 0 0!important;display:grid;gap:10px}#app .art .sxp li{display:block;padding:12px 14px;margin:0;background:var(--bg);border:1px solid var(--line);border-radius:14px}#app .art .sxp li::before{display:none}.sxpn{display:block;font-size:var(--fs-b);color:var(--ink)}.sxpu{display:block;font-size:14px;line-height:1.55;margin:3px 0 4px;color:var(--ink)}.sxp .sxk{display:block;font-size:13px;line-height:1.5;margin:0 0 2px;color:var(--mut)}
+.sxp{list-style:none;padding:0!important;margin:8px 0 0!important;display:grid;gap:10px}#app .art .sxp li{display:block;padding:12px 14px;margin:0;background:var(--bg);border:1px solid var(--line);border-radius:14px}#app .art .sxp li::before{display:none}#app .art ul.sxdocs{list-style:none;padding:0!important;margin:8px 0 0!important;display:grid;gap:10px}
+#app .art ul.sxdocs li{display:block;margin:0;padding:0;font-size:15px;line-height:1.45}
+#app .art ul.sxdocs li::before{content:none!important;display:none!important}
+#app .art ul.sxdocs a{text-decoration:underline;overflow-wrap:anywhere}
+#app .art .srhero{position:relative;margin:0 0 16px;border-radius:22px;overflow:hidden;background:#0C1B2A}
+#app .art .srhero img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;margin:0;border-radius:0}
+#app .art .srhero figcaption{position:absolute;left:0;right:0;bottom:0;margin:0;padding:48px 16px 14px;background:linear-gradient(180deg,rgba(8,21,34,0),rgba(8,21,34,.93) 62%);color:#fff;text-align:left}
+#app .art .srhero figcaption b{display:block;color:#C6F432;font-size:clamp(19px,5.4vw,26px);line-height:1.2}
+#app .art .srhero figcaption span{display:block;margin-top:4px;color:#EAF1F8;font-size:14px;line-height:1.45}
+#app .art .srs>div{border:0;color:#fff;box-shadow:0 10px 22px -14px rgba(0,0,0,.55)}
+#app .art .srs>div:nth-child(1){background:linear-gradient(140deg,#2563EB,#1E3A8A)}
+#app .art .srs>div:nth-child(2){background:linear-gradient(140deg,#C6F432,#86C41A)}
+#app .art .srs>div:nth-child(3){background:linear-gradient(140deg,#FB923C,#C2410C)}
+#app .art .srs>div b,#app .art .srs>div span{color:#fff}
+#app .art .srs>div:nth-child(2) b,#app .art .srs>div:nth-child(2) span{color:#0C1B2A}
+#app .art [data-c="US"]{--c:#3B82F6;--c2:#1D4ED8}
+#app .art [data-c="UK"]{--c:#8B5CF6;--c2:#6D28D9}
+#app .art [data-c="CA"]{--c:#F0524F;--c2:#B91C1C}
+#app .art .srf .chip[data-f]:not([data-f="all"]){border-width:2px}
+#app .art .srf .chip[data-f="US"]{border-color:#3B82F6}
+#app .art .srf .chip[data-f="UK"]{border-color:#8B5CF6}
+#app .art .srf .chip[data-f="CA"]{border-color:#F0524F}
+#app .art h2.sgh{margin:22px 0 12px;padding:14px 16px;border-radius:16px;background:linear-gradient(120deg,var(--c),var(--c2));color:#fff;align-items:center}
+#app .art h2.sgh span{color:#fff;background:rgba(255,255,255,.2);padding:4px 10px;border-radius:99px;white-space:nowrap}
+#app .art li.sxc{border-top:4px solid var(--c);background:linear-gradient(180deg,color-mix(in srgb,var(--c) 13%,var(--card)),var(--card) 96px)}
+#app .art li.sxc .sbd{background:linear-gradient(140deg,var(--c),var(--c2));color:#fff;border-color:transparent;box-shadow:0 8px 16px -10px var(--c)}
+#app .art li.sxc .sxn b{color:var(--c)}
+#app .art li.sxc .sud summary{font-weight:700}
+#app .art ol.spl{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:12px;counter-reset:spl}
+#app .art ol.spl li{counter-increment:spl;position:relative;display:block;margin:0;padding:14px 16px 14px 62px;min-height:66px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+#app .art ol.spl li::before{content:counter(spl)!important;display:grid!important;place-items:center;position:absolute;left:14px;top:14px;width:36px;height:36px;border-radius:12px;font-weight:800;font-size:16px;color:#fff;background:#2563EB}
+#app .art ol.spl li:nth-child(2)::before{background:#8B5CF6}
+#app .art ol.spl li:nth-child(3)::before{background:#EA580C}
+#app .art ol.spl li:nth-child(4)::before{background:#15803D}
+.sxpn{display:block;font-size:var(--fs-b);color:var(--ink)}.sxpu{display:block;font-size:14px;line-height:1.55;margin:3px 0 4px;color:var(--ink)}.sxp .sxk{display:block;font-size:13px;line-height:1.5;margin:0 0 2px;color:var(--mut)}
 .sud{margin:6px 0 0;border-top:1px solid var(--line)}.sud summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;color:var(--acc);list-style:none}.sud summary::-webkit-details-marker{display:none}.sud summary::after{content:"+";font-size:20px;line-height:1;margin-left:auto}.sud[open] summary::after{content:"\\2212"}.suc{padding:2px 0 6px}.suc .chip{font-size:13px;border-radius:14px;line-height:1.35}
 a.sol{display:inline-flex;align-items:center;gap:7px;min-height:44px;margin:0 0 0 -2px;padding:0 2px;color:var(--acc);text-decoration:none;font-weight:700;font-size:14px}a.sol:hover span{text-decoration:underline}a.sol:focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:8px}
 .spl{list-style:none;padding:0;margin:10px 0 18px;counter-reset:sp;display:grid;gap:10px}#app .art .spl li{counter-increment:sp;position:relative;padding:14px 16px 14px 58px;background:var(--card);border:1px solid var(--line);border-radius:14px;font-size:var(--fs-b);line-height:1.6}#app .art .spl li::before{content:counter(sp);position:absolute;left:14px;top:12px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--lime);color:#0F2A43;font-weight:800;font-size:var(--fs-b);line-height:1}html[data-theme=light] #app .art .spl li::before{background:#1D5FD6;color:#fff}.spl b{color:var(--ink)}
@@ -4269,7 +4341,7 @@ function bind(a){const S=Object.assign({},S0),g=s=>a.querySelector(s),box=g(".sg
  g("#srq").oninput=e=>{S.q=e.target.value.trim().toLowerCase();draw()};g("#srtp").onchange=e=>{S.tp=e.target.value;draw()};g("#srso").onchange=e=>{S.so=e.target.value;draw()};
  a.addEventListener("click",e=>{if(e.target.closest("[data-clr]"))clr()});const p=g("#srp");if(p)p.onclick=()=>print()}
 const _al=al;al=function(h){const r=_al.apply(this,arguments);try{if(h==="sources"){const a=document.querySelector("#app article.art");if(a){a.innerHTML=html();bind(a)}}}catch(e){}return r};
-const _tz=teaser;teaser=function(){_tz.apply(this,arguments);const s=document.querySelector("#sb");if(!s||document.querySelector(".hsxc"))return;s.insertAdjacentHTML("beforebegin",`<section class="hsxc" aria-labelledby="hsrt"><h2 id="hsrt">Where the figures come from</h2><p><b>${N} official sources in 3 countries, checked in ${CHK}.</b> Every guide and calculator is checked against them.</p>${ORDER.map(c=>`<details class="hsx" data-c="${c}"><summary><span class="hsd" aria-hidden="true"></span><span class="hsn">${CN[c]}</span><span class="hsc">${cnt(c)} sources</span></summary><ul class="hsl">${O.filter(o=>o.c===c).map(o=>{const k=o.p[0],u=SRC[k][1],h=host(u);return`<li><a class="hst" href="${u}" target="_blank" rel="noopener noreferrer"><span class="hstx"><b>${esc(o.s)}</b><i>${h}</i><span class="vh"> (official site, opens in a new tab)</span></span>${ARR}</a></li>`}).join("")}</ul></details>`).join("")}<a class="chip" href="#sources">See all ${N} sources and what each is used for \u2192</a></section>`)};
+const _tz=teaser;teaser=function(){_tz.apply(this,arguments);const s=document.querySelector("#sb");if(!s||document.querySelector(".hsxc"))return;s.insertAdjacentHTML("beforebegin",`<section class="hsxc" aria-labelledby="hsrt"><h2 id="hsrt">Where the figures come from</h2><p><b>${N} named sources in 3 countries, latest check January 2027.</b> Every guide and calculator is checked against them.</p>${ORDER.map(c=>`<details class="hsx" data-c="${c}"><summary><span class="hsd" aria-hidden="true"></span><span class="hsn">${CN[c]}</span><span class="hsc">${cnt(c)} sources</span></summary><ul class="hsl">${O.filter(o=>o.c===c).map(o=>{const k=o.p[0],u=k?SRC[k][1]:o.home,h=host(u);return`<li><a class="hst" href="${u}" target="_blank" rel="noopener noreferrer"><span class="hstx"><b>${esc(o.s)}</b><i>${h}</i><span class="vh"> (official site, opens in a new tab)</span></span>${ARR}</a></li>`}).join("")}</ul></details>`).join("")}<a class="chip" href="#sources">See all ${N} sources and what each is used for \u2192</a></section>`)};
 })();
 
 if(!__WP)addEventListener("hashchange",route);addEventListener("hashchange",()=>setTimeout(()=>{const a=$("#ann");if(a)a.textContent=document.title;$("#app").focus({preventScroll:true})},0));

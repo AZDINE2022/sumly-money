@@ -1549,6 +1549,40 @@ html[data-theme="light"] .sbd[data-c="CA"] { background: rgb(253, 239, 211); col
 .sxp { list-style: none; display: grid; gap: 10px; padding: 0px !important; margin: 8px 0px 0px !important; }
 #app .art .sxp li { display: block; padding: 12px 14px; margin: 0px; background: var(--bg); border: 1px solid var(--line); border-radius: 18px; }
 #app .art .sxp li::before { display: none; }
+#app .art ul.sxdocs { list-style: none; display: grid; gap: 10px; padding: 0px !important; margin: 8px 0px 0px !important; }
+#app .art ul.sxdocs li { display: block; margin: 0px; padding: 0px; font-size: 15px; line-height: 1.45; }
+#app .art ul.sxdocs li::before { content: none !important; display: none !important; }
+#app .art ul.sxdocs a { text-decoration: underline; overflow-wrap: anywhere; }
+#app .art .srhero { position: relative; margin: 0px 0px 16px; border-radius: 22px; overflow: hidden; background: rgb(12, 27, 42); }
+#app .art .srhero img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; margin: 0px; border-radius: 0px; }
+#app .art .srhero figcaption { position: absolute; left: 0px; right: 0px; bottom: 0px; margin: 0px; padding: 48px 16px 14px; background: linear-gradient(rgba(8, 21, 34, 0), rgba(8, 21, 34, 0.93) 62%); color: rgb(255, 255, 255); text-align: left; }
+#app .art .srhero figcaption b { display: block; color: rgb(198, 244, 50); font-size: clamp(19px, 5.4vw, 26px); line-height: 1.2; }
+#app .art .srhero figcaption span { display: block; margin-top: 4px; color: rgb(234, 241, 248); font-size: 14px; line-height: 1.45; }
+#app .art .srs > div { border: 0px; color: rgb(255, 255, 255); box-shadow: rgba(0, 0, 0, 0.55) 0px 10px 22px -14px; }
+#app .art .srs > div:nth-child(1) { background: linear-gradient(140deg, rgb(37, 99, 235), rgb(30, 58, 138)); }
+#app .art .srs > div:nth-child(2) { background: linear-gradient(140deg, rgb(198, 244, 50), rgb(134, 196, 26)); }
+#app .art .srs > div:nth-child(3) { background: linear-gradient(140deg, rgb(251, 146, 60), rgb(194, 65, 12)); }
+#app .art .srs > div b, #app .art .srs > div span { color: rgb(255, 255, 255); }
+#app .art .srs > div:nth-child(2) b, #app .art .srs > div:nth-child(2) span { color: rgb(12, 27, 42); }
+#app .art [data-c="US"] { --c: #3B82F6; --c2: #1D4ED8; }
+#app .art [data-c="UK"] { --c: #8B5CF6; --c2: #6D28D9; }
+#app .art [data-c="CA"] { --c: #F0524F; --c2: #B91C1C; }
+#app .art .srf .chip[data-f]:not([data-f="all"]) { border-width: 2px; }
+#app .art .srf .chip[data-f="US"] { border-color: rgb(59, 130, 246); }
+#app .art .srf .chip[data-f="UK"] { border-color: rgb(139, 92, 246); }
+#app .art .srf .chip[data-f="CA"] { border-color: rgb(240, 82, 79); }
+#app .art h2.sgh { margin: 22px 0px 12px; padding: 14px 16px; border-radius: 16px; background: linear-gradient(120deg,var(--c),var(--c2)); color: rgb(255, 255, 255); align-items: center; }
+#app .art h2.sgh span { color: rgb(255, 255, 255); background: rgba(255, 255, 255, 0.2); padding: 4px 10px; border-radius: 99px; white-space: nowrap; }
+#app .art li.sxc { border-top: 4px solid var(--c); background: linear-gradient(180deg,color-mix(in srgb,var(--c) 13%,var(--card)),var(--card) 96px); }
+#app .art li.sxc .sbd { background: linear-gradient(140deg,var(--c),var(--c2)); color: rgb(255, 255, 255); border-color: transparent; box-shadow: 0 8px 16px -10px var(--c); }
+#app .art li.sxc .sxn b { color: var(--c); }
+#app .art li.sxc .sud summary { font-weight: 700; }
+#app .art ol.spl { list-style: none; padding: 0px; margin: 0px 0px 20px; display: grid; gap: 12px; counter-reset: spl 0; }
+#app .art ol.spl li { counter-increment: spl 1; position: relative; display: block; margin: 0px; padding: 14px 16px 14px 62px; min-height: 66px; border: 1px solid var(--line); border-radius: 18px; background: var(--card); }
+#app .art ol.spl li::before { place-items: center; position: absolute; left: 14px; top: 14px; width: 36px; height: 36px; border-radius: 12px; font-weight: 800; font-size: 16px; color: rgb(255, 255, 255); background: rgb(37, 99, 235); content: counter(spl) !important; display: grid !important; }
+#app .art ol.spl li:nth-child(2)::before { background: rgb(139, 92, 246); }
+#app .art ol.spl li:nth-child(3)::before { background: rgb(234, 88, 12); }
+#app .art ol.spl li:nth-child(4)::before { background: rgb(21, 128, 61); }
 .sxpn { display: block; font-size: var(--fs-b); color: var(--ink); }
 .sxpu { display: block; font-size: 14px; line-height: 1.55; margin: 3px 0px 4px; color: var(--ink); }
 .sxp .sxk { display: block; font-size: 13px; line-height: 1.5; margin: 0px 0px 2px; color: var(--mut); }
