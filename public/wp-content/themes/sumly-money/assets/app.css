@@ -1722,4 +1722,16 @@ html .sd .mti svg { width: 18px; height: 18px; }
 html[data-theme="light"] .sd { --bg: #081522; --line: #1D3A57; background: rgb(11, 29, 49) !important; }
 html[data-theme="light"] .sds { background: linear-gradient(rgb(11, 29, 49) 80%, rgba(11, 29, 49, 0)) !important; }
 html[data-theme="light"] .sds .sq { background-color: rgba(255, 255, 255, 0.043) !important; }
+#app .cs.tl .catph { display: block; position: relative; margin: 0px 0px 14px; border-radius: 20px; overflow: hidden; border-bottom: 4px solid var(--h); }
+#app .cs.tl .catph img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 8; object-fit: cover; margin: 0px; }
+#app .cs.tl .catph::after { content: ""; position: absolute; inset: 0px; background: linear-gradient(160deg,color-mix(in srgb,var(--h) 30%,transparent),transparent 55%); }
+#app .cs.tl .tile { border-top-color: ; border-top-style: ; border-top-width: ; border-right-color: ; border-right-style: ; border-right-width: ; border-bottom-color: ; border-bottom-style: ; border-bottom-width: ; border-image-source: ; border-image-slice: ; border-image-width: ; border-image-outset: ; border-image-repeat: ; border-left: 4px solid var(--h); border-radius: 16px; background: linear-gradient(100deg,color-mix(in srgb,var(--h) 16%,var(--card)),var(--card) 70%); margin: 0px 0px 10px; padding-left: 14px; padding-right: 14px; }
+#app ul.tr.ot li { border: 1px solid var(--line); border-radius: 16px; margin: 0px 0px 10px; background: linear-gradient(110deg,color-mix(in srgb,var(--tc) 18%,var(--card)),var(--card) 75%); padding: 14px 14px 14px 52px !important; }
+#app ul.tr.ot li > svg { color: var(--tc); left: 15px !important; top: 14px !important; }
+#app ul.tr.ot li:nth-child(1) { --tc: #3B82F6; }
+#app ul.tr.ot li:nth-child(2) { --tc: #65A30D; }
+#app ul.tr.ot li:nth-child(3) { --tc: #8B5CF6; }
+#app .rcn { border: 0px; color: rgb(255, 255, 255); background: linear-gradient(135deg, rgb(29, 78, 216), rgb(109, 40, 217)); }
+#app .rcn b { color: rgb(255, 255, 255); display: block; width: 100%; }
+#app .rcn a { color: rgb(12, 27, 42); background: rgb(198, 244, 50); border-color: transparent; }
 /* /runtime-css */

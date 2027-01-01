@@ -4477,3 +4477,26 @@ route();
 function apply(l){if(l)document.documentElement.setAttribute("data-theme","light");else document.documentElement.removeAttribute("data-theme");bs.forEach(function(b){b.setAttribute("aria-pressed",l?"true":"false");b.setAttribute("aria-label",l?"Switch to dark theme":"Switch to light theme")});if(m)m.setAttribute("content",l?"#EEF4FC":"#0A1827")}
 apply(document.documentElement.getAttribute("data-theme")==="light");
 bs.forEach(function(b){b.onclick=function(){var l=document.documentElement.getAttribute("data-theme")!=="light";apply(l);try{if(l)localStorage.setItem("sumly-theme","light");else localStorage.removeItem("sumly-theme")}catch(e){}}})})();
+
+/* home-life: category photos, coloured tool cards and fresher highlights on the home page */
+(function(){
+const PH={s0:["remortgage-guide-2","A couple comparing mortgage deals on a laptop"],s1:["cards-laptop","A man comparing two bank cards beside his laptop"],s3:["uk-house-deposit-2","A young couple putting notes into a house shaped money box"],s2:["insurance-basics","A hand holding a small umbrella over a model house and toy car"],s4:["how-to-read-your-electricity-bill","A woman holding a bill while reading an electricity meter"]};
+const NEW=[["401k-limit-2027","401(k) limits for 2027"],["mortgage-renewal-payment-2027","Mortgage renewal in 2027"],["hsa-contribution-limit-2027","HSA limits for 2027"]];
+const css=`#app .cs.tl .catph{display:block;position:relative;margin:0 0 14px;border-radius:20px;overflow:hidden;border-bottom:4px solid var(--h)}
+#app .cs.tl .catph img{display:block;width:100%;height:auto;aspect-ratio:16/8;object-fit:cover;margin:0}
+#app .cs.tl .catph::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,color-mix(in srgb,var(--h) 30%,transparent),transparent 55%)}
+#app .cs.tl .tile{border:1px solid color-mix(in srgb,var(--h) 35%,var(--line));border-left:4px solid var(--h);border-radius:16px;background:linear-gradient(100deg,color-mix(in srgb,var(--h) 16%,var(--card)),var(--card) 70%);margin:0 0 10px;padding-left:14px;padding-right:14px}
+#app ul.tr.ot li{border:1px solid var(--line);border-radius:16px;padding:14px 14px 14px 52px!important;margin:0 0 10px;background:linear-gradient(110deg,color-mix(in srgb,var(--tc) 18%,var(--card)),var(--card) 75%)}
+#app ul.tr.ot li>svg{color:var(--tc);left:15px!important;top:14px!important}
+#app ul.tr.ot li:nth-child(1){--tc:#3B82F6}
+#app ul.tr.ot li:nth-child(2){--tc:#65A30D}
+#app ul.tr.ot li:nth-child(3){--tc:#8B5CF6}
+#app .rcn{border:0;color:#fff;background:linear-gradient(135deg,#1D4ED8,#6D28D9)}
+#app .rcn b{color:#fff;display:block;width:100%}
+#app .rcn a{color:#0C1B2A;background:#C6F432;border-color:transparent}`;
+const st=document.createElement("style");st.id="home-life";st.textContent=css;
+const put=()=>{if(!document.querySelector("#app .cs.tl"))return;if(!document.getElementById("home-life"))document.head.appendChild(st);
+ Object.keys(PH).forEach(id=>{const s=document.querySelector("#app section.cs.tl#"+id);if(s&&!s.querySelector(".catph"))s.insertAdjacentHTML("afterbegin",`<figure class="catph"><img src="/photos/${PH[id][0]}.webp" alt="${PH[id][1]}" width="1280" height="720" loading="lazy" decoding="async"></figure>`)});
+ const r=document.querySelector("#app .rcn");if(r&&!r.dataset.n){r.dataset.n=1;r.innerHTML="<b>New in January 2027</b>"+NEW.map(n=>`<a href="#${n[0]}">${n[1]}</a>`).join("")}};
+new MutationObserver(put).observe(document.body,{childList:true,subtree:true});put()})();
+/* /home-life */
