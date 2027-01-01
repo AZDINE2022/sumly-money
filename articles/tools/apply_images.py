@@ -90,6 +90,17 @@ for k, n in PAGES.items():
     PG[k] = [anchor, fig]
     done['' if k == 'home' else k + '/'] = [n]
 
+# small copies for the article cards: t/ for list rows, c/ for the large cards
+from PIL import Image
+for sub, size, q in (('t', (264, 214), 70), ('c', (560, 315), 72)):
+    os.makedirs(PUB + '/photos/' + sub, exist_ok=True)
+    for i, n in MAP.items():
+        src, out = PUB + '/photos/%s.webp' % n, PUB + '/photos/%s/%s.webp' % (sub, i)
+        if not n or (os.path.exists(out) and os.path.getmtime(out) >= os.path.getmtime(src)): continue
+        im = Image.open(src).convert('RGB'); w, h = im.size; r = size[0] / size[1]
+        if w / h > r: d = int((w - h * r) / 2); im = im.crop((d, 0, w - d, h))
+        im.resize(size, Image.LANCZOS).save(out, 'WEBP', quality=q, method=6)
+
 # runtime: the app redraws pages from its own data, so put the same images there
 names = sorted({x for i in MAP for x in names_of(i)})
 js = ('(function(){var M=%s,I=%s,A=%s,S=%s,G=%s;'
@@ -110,6 +121,20 @@ js = ('(function(){var M=%s,I=%s,A=%s,S=%s,G=%s;'
       'if(a)a.insertAdjacentHTML("beforebegin",g[1])};'
       'new MutationObserver(put).observe(app,{childList:true,subtree:true});addEventListener("load",put);put()})();') % tuple(
           json.dumps(x, ensure_ascii=False).replace('</', '<\\/') for x in (MAP, INL, {k: ALT[k] for k in names}, SRC, PG))
+
+# article cards show a thumbnail of the guide's photo in place of the drawn icon
+CARD_CSS = ('a.post>.pimg.th{padding:0;background:none!important;overflow:hidden}'
+    '#app a.post>.pimg.th>img{display:block;width:100%;height:100%;object-fit:cover;margin:0;border-radius:inherit}'
+    '#app .bg a.post>.pimg.th{aspect-ratio:16/9;height:auto;border-radius:12px}'
+    '#app :is(#bl,.rlg) a.post{grid-template-columns:88px minmax(0,1fr)}'
+    '#app :is(#bl,.rlg) a.post>.pimg.th{width:88px;height:72px;aspect-ratio:auto;border-radius:12px;overflow:hidden}')
+CARDS = ('(function(){var H=%s;var st=document.createElement("style");st.textContent=%s;document.head.appendChild(st);'
+    'var go=function(){document.querySelectorAll("a.post>.pimg:not(.th)").forEach(function(b){'
+    'var h=b.parentNode.getAttribute("href")||"";if(h.charAt(0)==="#")h=(window.SUMLY_URLS||{})[h.slice(1)]||h;var m=h.match(/(?:#|\\/guides\\/)([a-z0-9-]+)\\/?$/);if(!m||!H[m[1]])return;'
+    'var s=b.closest("#bl,.rlg")?"t":"c",d=s==="t"?[264,214]:[560,315];b.classList.add("th");'
+    'b.innerHTML=\'<img src="/photos/\'+s+"/"+m[1]+\'.webp" width="\'+d[0]+\'" height="\'+d[1]+\'" alt="" loading="lazy" decoding="async">\'})};'
+    'new MutationObserver(go).observe(document.documentElement,{childList:true,subtree:true});go()})();')
+js += '\n' + CARDS % (json.dumps({i: 1 for i, n in MAP.items() if n}), json.dumps(CARD_CSS))
 A_, B_ = '/* guide-photos */\n', '/* /guide-photos */\n\n'
 s = open(APP, encoding='utf8').read()
 if A_ in s: s = s[:s.index(A_)] + s[s.index(B_) + len(B_):]

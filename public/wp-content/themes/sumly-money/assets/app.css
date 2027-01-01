@@ -1493,6 +1493,11 @@ html[data-rt="quiz"] #app .ghero { margin-block: 4px 20px; }
   html[data-rt="quiz"] #app > h2 { margin-block: 44px 14px; }
   html[data-rt="quiz"] #app > p { margin-block: 0px 16px; }
 }
+a.post > .pimg.th { padding: 0px; overflow: hidden; background: none !important; }
+#app a.post > .pimg.th > img { display: block; width: 100%; height: 100%; object-fit: cover; margin: 0px; border-radius: inherit; }
+#app .bg a.post > .pimg.th { aspect-ratio: 16 / 9; height: auto; border-radius: 12px; }
+#app :is(#bl, .rlg) a.post { grid-template-columns: 88px minmax(0px, 1fr); }
+#app :is(#bl, .rlg) a.post > .pimg.th { width: 88px; height: 72px; aspect-ratio: auto; border-radius: 12px; overflow: hidden; }
 #app .srl { font-size: 17px; line-height: 1.65; margin: 0px 0px 18px; }
 .srs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 0px 0px 16px; }
 .srs > div { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 14px 12px; min-width: 0px; }
