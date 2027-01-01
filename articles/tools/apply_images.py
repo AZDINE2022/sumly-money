@@ -129,7 +129,8 @@ CARD_CSS = ('a.post>.pimg.th{padding:0;background:none!important;overflow:hidden
     '#app :is(#bl,.rlg) a.post{grid-template-columns:88px minmax(0,1fr)}'
     '#app :is(#bl,.rlg) a.post>.pimg.th{width:88px;height:72px;aspect-ratio:auto;border-radius:12px;overflow:hidden}')
 CARDS = ('(function(){var H=%s;var st=document.createElement("style");st.textContent=%s;document.head.appendChild(st);'
-    'var go=function(){document.querySelectorAll("a.post>.pimg:not(.th)").forEach(function(b){'
+    'var go=function(){document.querySelectorAll(".bg a.post").forEach(function(a){if(a.querySelector(".pimg"))return;var u=a.getAttribute("href")||"";if(u.charAt(0)==="#")u=(window.SUMLY_URLS||{})[u.slice(1)]||u;var q=u.match(/(?:#|\\/guides\\/)([a-z0-9-]+)\\/?$/);if(q&&H[q[1]])a.insertAdjacentHTML("afterbegin",\'<span class="pimg"></span>\')});'
+    'document.querySelectorAll("a.post>.pimg:not(.th)").forEach(function(b){'
     'var h=b.parentNode.getAttribute("href")||"";if(h.charAt(0)==="#")h=(window.SUMLY_URLS||{})[h.slice(1)]||h;var m=h.match(/(?:#|\\/guides\\/)([a-z0-9-]+)\\/?$/);if(!m||!H[m[1]])return;'
     'var s=b.closest("#bl,.rlg")?"t":"c",d=s==="t"?[264,214]:[560,315];b.classList.add("th");'
     'b.innerHTML=\'<img src="/photos/\'+s+"/"+m[1]+\'.webp" width="\'+d[0]+\'" height="\'+d[1]+\'" alt="" loading="lazy" decoding="async">\'})};'
