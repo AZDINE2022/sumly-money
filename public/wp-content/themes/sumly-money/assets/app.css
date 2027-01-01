@@ -1736,8 +1736,6 @@ html[data-theme="light"] .sds .sq { background-color: rgba(255, 255, 255, 0.043)
 #app .rcn a { color: rgb(12, 27, 42); background: rgb(198, 244, 50); border-color: transparent; }
 html[data-pl] #app h1 { position: relative; border-radius: 22px; border-bottom: 4px solid var(--pc); box-shadow: 0 14px 28px -20px var(--pc); margin: 4px 0px 14px !important; padding: 18px 18px 16px !important; color: rgb(255, 255, 255) !important; background: linear-gradient(130deg,var(--pc),#0C1B2A 82%) !important; }
 html[data-pl="photo"] #app h1 { text-shadow: rgba(0, 0, 0, 0.55) 0px 1px 10px; padding-top: 112px !important; background: linear-gradient(180deg,rgba(8,21,34,.05),rgba(8,21,34,.62) 55%,rgba(8,21,34,.94)),var(--pp) center 22%/cover !important; }
-html[data-pl] #app article.art h2:not(.sgh):not(.sn) { border-radius: 12px; background: linear-gradient(100deg,color-mix(in srgb,var(--pc) 22%,var(--card)),transparent); border-left: 5px solid var(--pc) !important; padding: 11px 14px !important; }
-html[data-pl] #app .ghero { background: linear-gradient(120deg,color-mix(in srgb,var(--pc) 28%,var(--card)),var(--card)); border-color: color-mix(in srgb,var(--pc) 55%,var(--line)); }
 html[data-pl] #app .art th { background: color-mix(in srgb,var(--pc) 26%,var(--card)); }
 @media (min-width: 1000px) {
   html[data-pl] #app:has(article.art) > h1, html[data-pl] #app:has(article.art) > .bcr, html[data-pl] #app:has(article.art) > .back { display: block; box-sizing: border-box; max-width: 780px; margin-left: auto !important; margin-right: auto !important; }
