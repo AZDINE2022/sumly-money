@@ -1,12 +1,12 @@
 ﻿date,time_utc,kind,day_folder,file,type,caption,alt_text,status
-2027-01-23,11:00,story,01,01-03-Quiz.jpg,Quiz,,"A price drops 20%, then rises 20%. Back to the start? A. Yes. B. No.",
-2027-01-24,11:00,story,02,02-03-Quiz.jpg,Quiz,,You pay off debt with cash. What happens to net worth? A. It rises. B. It stays the same.,
-2027-01-25,11:00,story,03,03-03-Quiz.jpg,Quiz,,Save 10% of pay for 10 months. How much is that? A. One month of pay. B. Ten months of pay.,
-2027-01-26,11:00,story,03,03-05-Inspiration.jpg,Inspiration,,One step closer Pick a goal small enough to start today.,
-2027-01-27,11:00,story,04,04-03-Quiz.jpg,Quiz,,Put 15% down on a home. What share is left to borrow? A. 85%. B. 75%.,
-2027-01-28,11:00,story,05,05-03-Quiz.jpg,Quiz,,Is a minimum payment always enough to avoid interest? A. Yes. B. No.,
-2027-01-29,11:00,story,06,06-03-Quiz.jpg,Quiz,,You have saved 3/8 of a goal. Are you halfway there? A. Yes. B. No.,
-2027-01-30,11:00,story,06,06-05-Inspiration.jpg,Inspiration,,A small start counts. Make the next transfer easy to repeat.,
+2027-01-23,11:00,story,01,01-03-Quiz.jpg,Quiz,,"A price drops 20%, then rises 20%. Back to the start? A. Yes. B. No.",scheduled
+2027-01-24,11:00,story,02,02-03-Quiz.jpg,Quiz,,You pay off debt with cash. What happens to net worth? A. It rises. B. It stays the same.,scheduled
+2027-01-25,11:00,story,03,03-03-Quiz.jpg,Quiz,,Save 10% of pay for 10 months. How much is that? A. One month of pay. B. Ten months of pay.,scheduled
+2027-01-26,11:00,story,03,03-05-Inspiration.jpg,Inspiration,,One step closer Pick a goal small enough to start today.,scheduled
+2027-01-27,11:00,story,04,04-03-Quiz.jpg,Quiz,,Put 15% down on a home. What share is left to borrow? A. 85%. B. 75%.,scheduled
+2027-01-28,11:00,story,05,05-03-Quiz.jpg,Quiz,,Is a minimum payment always enough to avoid interest? A. Yes. B. No.,scheduled
+2027-01-29,11:00,story,06,06-03-Quiz.jpg,Quiz,,You have saved 3/8 of a goal. Are you halfway there? A. Yes. B. No.,scheduled
+2027-01-30,11:00,story,06,06-05-Inspiration.jpg,Inspiration,,A small start counts. Make the next transfer easy to repeat.,scheduled
 2027-01-31,11:00,story,07,07-03-Quiz.jpg,Quiz,,"At 10% annual growth, what is the two-year gain? A. 21%. B. 20%.",
 2027-02-01,11:00,story,08,08-03-Quiz.jpg,Quiz,,Debt payments equal a quarter of gross income. What is the ratio? A. 25%. B. 40%.,
 2027-02-02,11:00,story,09,09-03-Quiz.jpg,Quiz,,A covered bill equals the deductible. What is the payout? A. The full bill. B. Zero.,
