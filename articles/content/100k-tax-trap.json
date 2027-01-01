@@ -1,0 +1,116 @@
+{
+ "id": "100k-tax-trap",
+ "seq": 84,
+ "date": "2027-01-01",
+ "il": "£100,000 tax trap",
+ "t": "The £100,000 tax trap: why part of your pay is taxed at 60%",
+ "h": "<div class='tip'><b>Key takeaway</b>Between £100,000 and £125,140 of adjusted net income you lose £1 of Personal Allowance for every £2 you earn, which makes the income tax on that slice 60%. A parent in that range also loses Tax-Free Childcare and free childcare for working parents. A pension payment of £8,000 into a relief at source scheme can bring £110,000 back to £100,000 at a net cost of £4,000.</div><figure class=\"fg2\"></figure><figure class=\"ph\" style=\"margin:16px 0\"><img src=\"/photos/pay.webp\" width=\"1080\" height=\"480\" alt=\"A young man in an apron reading a paper slip and his phone beside a coffee machine\" style=\"width:100%;height:auto;border-radius:16px\"></figure><p>The £100,000 tax trap is the band where the tax on each extra pound is far higher than the 40% shown in the rate table. This page explains where the 60% comes from, what else you can lose, how pension payments change the result and what to check before the tax year ends on 5 April 2027. The figures apply to England, Wales and Northern Ireland. Scotland has its own rates and bands.</p><h2>Why is there a 60% tax rate above £100,000?</h2><p>The standard Personal Allowance for 2026 to 2027 is £12,570. It falls by £1 for every £2 of adjusted net income above £100,000 and reaches zero at £125,140. Take an extra £100 of salary inside the range. You pay £40 of higher rate tax on it. You also lose £50 of allowance, and that £50 is now taxed at 40%, which is another £20. The total is £60.</p><p>National Insurance comes on top of the 60% for an employee. Above £125,140 the allowance is already gone and the rate on salary is the 45% additional rate, so the slice between the two figures is taxed more heavily than income above it.</p><p><b>Income tax on the slice above £100,000, 2026 to 2027</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Adjusted net income</th><th scope=\"col\">Personal Allowance</th><th scope=\"col\">Income above £100,000</th><th scope=\"col\">Income tax on that slice</th><th scope=\"col\">Left after income tax</th></tr></thead><tbody><tr><th scope=\"row\">£105,000</th><td data-l=\"Personal Allowance\">£10,070</td><td data-l=\"Income above £100,000\">£5,000</td><td data-l=\"Income tax on that slice\">£3,000</td><td data-l=\"Left after income tax\">£2,000</td></tr><tr><th scope=\"row\">£110,000</th><td data-l=\"Personal Allowance\">£7,570</td><td data-l=\"Income above £100,000\">£10,000</td><td data-l=\"Income tax on that slice\">£6,000</td><td data-l=\"Left after income tax\">£4,000</td></tr><tr><th scope=\"row\">£115,000</th><td data-l=\"Personal Allowance\">£5,070</td><td data-l=\"Income above £100,000\">£15,000</td><td data-l=\"Income tax on that slice\">£9,000</td><td data-l=\"Left after income tax\">£6,000</td></tr><tr><th scope=\"row\">£120,000</th><td data-l=\"Personal Allowance\">£2,570</td><td data-l=\"Income above £100,000\">£20,000</td><td data-l=\"Income tax on that slice\">£12,000</td><td data-l=\"Left after income tax\">£8,000</td></tr><tr><th scope=\"row\">£125,140</th><td data-l=\"Personal Allowance\">£0</td><td data-l=\"Income above £100,000\">£25,140</td><td data-l=\"Income tax on that slice\">£15,084</td><td data-l=\"Left after income tax\">£10,056</td></tr></tbody></table></div><figure class=\"ig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1080 480\" role=\"img\" aria-label=\"Tax on the income above £100,000\"><rect width=\"1080\" height=\"480\" rx=\"32\" fill=\"#0F2640\"/><text x=\"50\" y=\"76\" font-size=\"46\" font-weight=\"800\" fill=\"#EAF1F8\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Tax on the income above £100,000</text><text x=\"50\" y=\"154\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">£105,000</text><text x=\"1030\" y=\"154\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">£3,000</text><rect x=\"50\" y=\"172\" width=\"195\" height=\"34\" rx=\"12\" fill=\"#6AA6FF\"/><text x=\"50\" y=\"274\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">£115,000</text><text x=\"1030\" y=\"274\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">£9,000</text><rect x=\"50\" y=\"292\" width=\"585\" height=\"34\" rx=\"12\" fill=\"#C6F432\"/><text x=\"50\" y=\"394\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">£125,140</text><text x=\"1030\" y=\"394\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">£15,084</text><rect x=\"50\" y=\"412\" width=\"980\" height=\"34\" rx=\"12\" fill=\"#F5B544\"/></svg><figcaption>Income tax only, England, Wales and Northern Ireland, 2026 to 2027.</figcaption></figure><h2>What else you lose at £100,000 with children</h2><p>GOV.UK says you are not eligible for Tax-Free Childcare when you or your partner expect adjusted net income above £100,000 in the current tax year. The same limit applies to free childcare for working parents. Tax-Free Childcare adds £2 for every £8 you pay in, up to £2,000 a year for each child, so a family with two children can lose up to £4,000 from that scheme alone.</p><p>The limit is tested for each parent. A couple who earn £99,000 each stay eligible, while one parent on £101,000 loses it. Because the test looks at the income you expect, a bonus late in the year can change the answer.</p><h2>Can a pension payment get you out of the trap?</h2><p>Adjusted net income is reduced by pension contributions. With relief at source, your provider adds 20% to what you pay, and the grossed up amount comes off your income: £8,000 from your bank account counts as £10,000.</p><p>Take £110,000 of income and no other reliefs. You pay £8,000 into a personal pension and the provider claims £2,000, so £10,000 reaches the pot. Adjusted net income falls to £100,000. Higher rate relief of £2,000 and the restored allowance, worth another £2,000, come back through Self Assessment or a tax code change. The £10,000 in the pension has cost you £4,000.</p><p><b>A £10,000 gross pension payment from £110,000</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Part</th><th scope=\"col\">Amount</th></tr></thead><tbody><tr><th scope=\"row\">Paid from your bank account</th><td data-l=\"Amount\">£8,000</td></tr><tr><th scope=\"row\">Added by the pension provider</th><td data-l=\"Amount\">£2,000</td></tr><tr><th scope=\"row\">Extra relief and restored allowance</th><td data-l=\"Amount\">£4,000</td></tr><tr><th scope=\"row\">Net cost to you</th><td data-l=\"Amount\">£4,000</td></tr><tr><th scope=\"row\">Value in the pension</th><td data-l=\"Amount\">£10,000</td></tr></tbody></table></div><p>The money stays in the pension until pension age, and pension income is taxable when you take it. Payments also count toward your annual allowance, which is usually £60,000 including employer contributions. If your employer offers salary sacrifice, it lowers your contract pay instead, and the <a href=\"#salary-sacrifice-and-mortgage-borrowing\">salary sacrifice guide</a> shows how lenders read that.</p><h2>Income people forget to count</h2><p>Adjusted net income includes more than salary. Bonuses, taxable company benefits reported on your P11D, savings interest and dividends all count. Someone with a £98,000 salary, a company car and interest on cash savings can be over the line without noticing. Gift Aid donations reduce the figure: every £1 you give counts as £1.25.</p><p>Interest inside an ISA is tax free and does not count. Moving cash savings into an ISA can lower the figure for next year, and the <a href=\"#isa-vs-pension\">ISA vs pension guide</a> compares the two shelters.</p><h2>Steps before 5 April 2027</h2><p>Add up your expected salary, bonus, benefits, interest and dividends for 6 April 2026 to 5 April 2027. Subtract grossed up pension and Gift Aid amounts. If the result is just above £100,000, work out the payment that brings it down and check your annual allowance. Keep the pension statement as evidence for your return. If you claim childcare support, confirm your expected income when the account asks you to reconfirm.</p><p>The <a href=\"#takehome\">take-home pay calculator</a> shows what your salary leaves each month, <a href=\"#income-tax-brackets-explained\">the guide to income tax brackets</a> explains the bands, and the <a href=\"#retirement\">retirement calculator</a> shows what a larger pension payment could become. A family with one earner over £60,000 also has the <a href=\"#high-income-child-benefit-charge\">High Income Child Benefit Charge</a> to check. The <a href=\"#savings\">savings calculator</a> and the <a href=\"#goal\">savings goal calculator</a> help you plan the cash for the payment, and the <a href=\"#money-checklist-2027\">2027 money checklist</a> lists the other April deadlines.</p><h3>What this leaves out</h3><p>The examples use one person with salary income and a relief at source pension. They leave out Scottish rates, National Insurance, student loan deductions, carried forward annual allowance and the reduced allowance for very high earners.</p><h3>How I checked the numbers</h3><p>The allowance rule and bands come from the GOV.UK pages on Income Tax rates and income over £100,000. The childcare limits come from the GOV.UK childcare pages and the reliefs from the adjusted net income guidance. I calculated the tables in a script.</p><p>This guide is general information to help you understand and compare your options. For your own situation, a qualified adviser can review the details.</p><h2>Common questions</h2><h3>What is the 60% tax trap?</h3><p>The band from £100,000 to £125,140 where losing the Personal Allowance makes the income tax on each extra pound 60%.</p><h3>Does savings interest count toward £100,000?</h3><p>Yes. Taxable interest and dividends are part of adjusted net income. ISA income is not.</p><h3>Do I lose childcare if I earn over £100,000?</h3><p>You lose Tax-Free Childcare and free childcare for working parents if either parent expects more than £100,000 of adjusted net income.</p><h3>How much pension do I need to pay to get back to £100,000?</h3><p>Pay 80% of the excess into a relief at source pension. For £10,000 of excess that is £8,000.</p>",
+ "c": 3,
+ "tools": [
+  "takehome",
+  "retirement",
+  "savings"
+ ],
+ "src": [
+  "GOVTAPER",
+  "GOVBANDS",
+  "GOVANI",
+  "GOVTFC",
+  "GOVFCC"
+ ],
+ "dt": [
+  "Tax trap",
+  "calendar",
+  "steps"
+ ],
+ "seo": [
+  "£100k Tax Trap 2026/27: The 60% Band and How to Exit",
+  "The £100,000 tax trap for 2026/27: why income tax reaches 60%, the childcare limit, and how a pension payment brings you back under.",
+  "100k tax trap; 60% tax trap; personal allowance taper"
+ ],
+ "ig": {
+  "title": "The £100,000 tax trap",
+  "sub": "2026 to 2027, outside Scotland",
+  "file": "100k-tax-trap",
+  "secs": [
+   {
+    "t": "stats",
+    "head": "Key figures",
+    "items": [
+     [
+      "60%",
+      [
+       "income tax",
+       "in the band"
+      ],
+      "AM"
+     ],
+     [
+      "£125,140",
+      [
+       "allowance",
+       "is gone"
+      ],
+      "BL"
+     ],
+     [
+      "£4,000",
+      [
+       "net cost of",
+       "£10,000 pension"
+      ],
+      "LI"
+     ]
+    ]
+   },
+   {
+    "t": "bars",
+    "head": "Tax on income above £100,000",
+    "bw": 300,
+    "items": [
+     [
+      "£105,000",
+      3000,
+      "BL",
+      "£3,000"
+     ],
+     [
+      "£115,000",
+      9000,
+      "LI",
+      "£9,000"
+     ],
+     [
+      "£125,140",
+      15084,
+      "AM",
+      "£15,084"
+     ]
+    ]
+   }
+  ],
+  "strip": [
+   "Count benefits and interest.",
+   "Act before 5 April 2027."
+  ],
+  "cap": "Income tax only, England, Wales and Northern Ireland."
+ },
+ "og": {
+  "kicker": "Saving and retirement",
+  "title": "The £100,000 tax trap",
+  "sub": "Where 60% comes from and how to leave the band.",
+  "num": "60%",
+  "line": "income tax in the band",
+  "fs": 76
+ },
+ "verified_numbers": {
+  "10,056": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (GOV.UK, fetched 1 Jan 2027).",
+  "10,070": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (GOV.UK, fetched 1 Jan 2027).",
+  "110,000": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (GOV.UK, fetched 1 Jan 2027).",
+  "15,084": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (GOV.UK, fetched 1 Jan 2027).",
+  "5,070": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (GOV.UK, fetched 1 Jan 2027).",
+  "7,570": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (GOV.UK, fetched 1 Jan 2027).",
+  "98,000": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (GOV.UK, fetched 1 Jan 2027).",
+  "99,000": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (GOV.UK, fetched 1 Jan 2027)."
+ }
+}
