@@ -1,0 +1,117 @@
+{
+ "id": "cpp-at-60-65-or-70",
+ "seq": 96,
+ "date": "2027-01-01",
+ "il": "choosing when to start CPP",
+ "t": "CPP at 60, 65 or 70: break-even ages and what should decide",
+ "h": "<div class='tip'><b>Key takeaway</b>CPP started at 60 is 36% smaller than at 65, and started at 70 it is 42% larger. Counting only the payments, without growth, waiting from 60 to 65 pays off after about age 74, and waiting from 65 to 70 after about age 82.</div><figure class=\"fg2\"></figure><figure class=\"ph\" style=\"margin:16px 0\"><img src=\"/photos/retirement.webp\" width=\"1080\" height=\"480\" alt=\"An older couple laughing together on a coast path\" style=\"width:100%;height:auto;border-radius:16px\"></figure><p>You can start the Canada Pension Plan retirement pension at any time from 60 to 70. This guide shows how the amount changes, where the break-even ages fall with and without growth, and the facts about your own situation that should weigh more than the arithmetic.</p><h2>How does your start age change the pension?</h2><p>Before 65 the pension falls by 0.6% for each month you start early, up to 36% at 60. After 65 it rises by 0.7% for each month you wait, up to 42% at 70. The change is permanent, and the pension is then indexed.</p><p>For benefits starting in January 2027 the maximum at 65 is $1,578.42 a month. The average for new pensioners at 65 was $871.84 in October 2026. Your own figure is on your statement in My Service Canada Account.</p><p><b>A $1,000 pension at 65</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Start age</th><th scope=\"col\">Monthly</th><th scope=\"col\">Total by 75</th><th scope=\"col\">Total by 85</th><th scope=\"col\">Total by 90</th></tr></thead><tbody><tr><th scope=\"row\">60</th><td data-l=\"Monthly\">$640</td><td data-l=\"Total by 75\">$115,200</td><td data-l=\"Total by 85\">$192,000</td><td data-l=\"Total by 90\">$230,400</td></tr><tr><th scope=\"row\">65</th><td data-l=\"Monthly\">$1,000</td><td data-l=\"Total by 75\">$120,000</td><td data-l=\"Total by 85\">$240,000</td><td data-l=\"Total by 90\">$300,000</td></tr><tr><th scope=\"row\">70</th><td data-l=\"Monthly\">$1,420</td><td data-l=\"Total by 75\">$85,200</td><td data-l=\"Total by 85\">$255,600</td><td data-l=\"Total by 90\">$340,800</td></tr></tbody></table></div><figure class=\"ig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1080 480\" role=\"img\" aria-label=\"Total received by age 85\"><rect width=\"1080\" height=\"480\" rx=\"32\" fill=\"#0F2640\"/><text x=\"50\" y=\"76\" font-size=\"46\" font-weight=\"800\" fill=\"#EAF1F8\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Total received by age 85</text><text x=\"50\" y=\"154\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Start at 60</text><text x=\"1030\" y=\"154\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$192,000</text><rect x=\"50\" y=\"172\" width=\"736\" height=\"34\" rx=\"12\" fill=\"#F5B544\"/><text x=\"50\" y=\"274\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Start at 65</text><text x=\"1030\" y=\"274\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$240,000</text><rect x=\"50\" y=\"292\" width=\"920\" height=\"34\" rx=\"12\" fill=\"#6AA6FF\"/><text x=\"50\" y=\"394\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Start at 70</text><text x=\"1030\" y=\"394\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">$255,600</text><rect x=\"50\" y=\"412\" width=\"980\" height=\"34\" rx=\"12\" fill=\"#C6F432\"/></svg><figcaption>$1,000 a month at 65, no indexing or growth.</figcaption></figure><h2>Where is the break-even age?</h2><p>The break-even age is when the later start has paid more in total than the earlier one. The first column counts payments only. The second assumes you invest every payment at 3% a year above inflation, which favours the earlier start.</p><p><b>Break-even age for a $1,000 pension at 65</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Comparison</th><th scope=\"col\">Payments only</th><th scope=\"col\">Invested at 3%</th></tr></thead><tbody><tr><th scope=\"row\">60 or 65</th><td data-l=\"Payments only\">about 74</td><td data-l=\"Invested at 3%\">about 76</td></tr><tr><th scope=\"row\">65 or 70</th><td data-l=\"Payments only\">about 82</td><td data-l=\"Invested at 3%\">about 86</td></tr><tr><th scope=\"row\">60 or 70</th><td data-l=\"Payments only\">about 78</td><td data-l=\"Invested at 3%\">about 81</td></tr></tbody></table></div><p>Nobody earns a guaranteed 3% above inflation, and the invested case assumes you save every dollar. If you will spend the pension, the first column is closer to your life.</p><h2>What matters besides the break-even age?</h2><p>Health and family history affect how long payments may last. Your need for income at 60 to 65 matters too: drawing down other savings while waiting has a cost, and a pension you need now is worth taking.</p><p>A larger pension from waiting lasts for life and rises with prices. That protects against living long, which savings alone handle poorly. Couples should consider the survivor benefit and both incomes together.</p><p>Working after 60 while receiving CPP can add a post-retirement benefit. If you are under 70 and working, you may still contribute.</p><h2>How do taxes and other benefits fit in?</h2><p>CPP is taxable income. A larger pension at 70 raises net income and can affect the <a href=\"#oas-clawback-2027\">OAS recovery tax</a> for higher earners. A smaller pension at 60 can help someone who expects to qualify for the Guaranteed Income Supplement less than it seems, because CPP counts as income for that too.</p><p>OAS is separate. It starts at 65 at the earliest and grows by 0.6% for each month of delay, up to 36% at 70. You can choose different start ages for the two.</p><h2>A worked choice</h2><p>Dana is 60 and has the average kind of record, with an estimate of $1,000 a month at 65. Starting now gives $640 a month. Dana still works and has savings for five years of spending. With good health and parents who lived into their late eighties, waiting to 65 or later is attractive, since the break-even age of about 74 is well within reach.</p><p>Lee is 60, out of work and with little savings. Taking $640 now may be better than borrowing at high interest to wait for more later. The same numbers lead to different choices.</p><h2>Steps before you apply</h2><p>Get your CPP statement, check your contribution years, list your other income from 60 to 72 and decide how much guaranteed income you want. Apply a few months before the month you want payments to begin.</p><p>Estimate your savings with the <a href=\"#retirement\">retirement calculator</a>, test growth with the <a href=\"#compound\">compound interest calculator</a> and plan a target with the <a href=\"#goal\">savings goal calculator</a>. Related: <a href=\"#tfsa-vs-rrsp\">TFSA vs RRSP</a>, <a href=\"#money-tips-for-retirees\">money tips for retirees</a>, <a href=\"#money-moves-by-age\">money moves by age</a>, <a href=\"#emergency-fund\">an emergency fund</a> and <a href=\"#spousal-rrsp-three-year-rule\">spousal RRSP rules</a>.</p><h2>What if you retire before you start CPP?</h2><p>Many people stop working at 60 or 62 and wait until 65 or 70 to claim. The years between need income from savings. Using RRSP money then can also shrink later required withdrawals, which may help with tax after 72.</p><p>Work out the gap in dollars. A person who needs $2,500 a month and has no pension until 65 needs $150,000 across five years before growth and tax. If savings cannot carry that, starting earlier is a reasonable answer.</p><p>Check how years without earnings affect your own estimate as well. The plan drops some low earning years from the calculation, and a statement from Service Canada shows your record.</p><h2>How does sharing with a spouse fit?</h2><p>Spouses and common law partners who are both at least 60 can apply to share their CPP pensions, based on the time they lived together. The total stays the same and the taxable amounts move between them, which can lower tax when one has a much higher income.</p><p>Survivor benefits also matter. The maximum survivor pension at 65 and older is $947.05 a month in 2027, and combined with your own retirement pension there is a ceiling, so a surviving partner does not simply receive both in full. Plan household income for the case where one of you lives alone.</p><h3>What this leaves out</h3><p>The examples ignore indexing, tax, survivor benefits, the CPP enhancement differences between cohorts and the Quebec Pension Plan, which has its own rules.</p><h3>How I checked the numbers</h3><p>Adjustment percentages come from the Government of Canada page on when to start CPP and the amounts from its payment amounts page. I calculated totals and break-even ages in a script.</p><p>This guide is general information to help you understand and compare your options. For your own situation, a qualified adviser can review the details.</p><h2>Common questions</h2><h3>Is CPP cut if I start at 60?</h3><p>Yes, by up to 36% for life compared with 65.</p><h3>How much does waiting to 70 add?</h3><p>Up to 42% more than at 65.</p><h3>What is the maximum CPP in 2027?</h3><p>$1,578.42 a month at 65 for benefits starting in January 2027.</p><h3>Should I start CPP to invest it?</h3><p>Only if you are confident of the return after tax and will not spend it. The break-even ages move up only a few years at 3%.</p>",
+ "c": 3,
+ "tools": [
+  "retirement",
+  "compound",
+  "goal"
+ ],
+ "src": [
+  "CPPSTART",
+  "CPPAMT",
+  "OASSTART"
+ ],
+ "dt": [
+  "CPP start age",
+  "calendar",
+  "steps"
+ ],
+ "seo": [
+  "CPP at 60, 65 or 70: Break-Even Ages for 2027",
+  "Compare CPP at 60, 65 and 70 with monthly amounts, totals and break-even ages with and without investing, plus the health and tax points that matter.",
+  "CPP at 60 vs 65 vs 70; CPP break even age; CPP 2027 maximum"
+ ],
+ "ig": {
+  "title": "CPP start age",
+  "sub": "Three ages, three pensions",
+  "file": "cpp-at-60-65-or-70",
+  "secs": [
+   {
+    "t": "stats",
+    "head": "Key figures",
+    "items": [
+     [
+      "-36%",
+      [
+       "start at",
+       "60"
+      ],
+      "AM"
+     ],
+     [
+      "+42%",
+      [
+       "start at",
+       "70"
+      ],
+      "LI"
+     ],
+     [
+      "74",
+      [
+       "break-even",
+       "60 vs 65"
+      ],
+      "BL"
+     ]
+    ]
+   },
+   {
+    "t": "bars",
+    "head": "Total by age 85",
+    "bw": 300,
+    "items": [
+     [
+      "At 60",
+      192000,
+      "AM",
+      "$192,000"
+     ],
+     [
+      "At 65",
+      240000,
+      "BL",
+      "$240,000"
+     ],
+     [
+      "At 70",
+      255600,
+      "LI",
+      "$255,600"
+     ]
+    ]
+   }
+  ],
+  "strip": [
+   "Check your statement.",
+   "Think about health."
+  ],
+  "cap": "$1,000 a month at 65."
+ },
+ "og": {
+  "kicker": "Saving and retirement",
+  "title": "CPP start age",
+  "sub": "Totals and break-even ages.",
+  "num": "74",
+  "line": "about where 65 passes 60",
+  "fs": 76
+ },
+ "verified_numbers": {
+  "1,420": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "1,578.42": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "115,200": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "192,000": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "230,400": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "240,000": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "255,600": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "340,800": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "85,200": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "871.84": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027).",
+  "947.05": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CRA, Government of Canada, Ontario, City of Toronto, CMHC, FCAC; fetched 1 Jan 2027)."
+ }
+}
