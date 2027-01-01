@@ -7,11 +7,11 @@
 2027-01-28,11:00,story,05,05-03-Quiz.jpg,Quiz,,Is a minimum payment always enough to avoid interest? A. Yes. B. No.,scheduled
 2027-01-29,11:00,story,06,06-03-Quiz.jpg,Quiz,,You have saved 3/8 of a goal. Are you halfway there? A. Yes. B. No.,scheduled
 2027-01-30,11:00,story,06,06-05-Inspiration.jpg,Inspiration,,A small start counts. Make the next transfer easy to repeat.,scheduled
-2027-01-31,11:00,story,07,07-03-Quiz.jpg,Quiz,,"At 10% annual growth, what is the two-year gain? A. 21%. B. 20%.",
-2027-02-01,11:00,story,08,08-03-Quiz.jpg,Quiz,,Debt payments equal a quarter of gross income. What is the ratio? A. 25%. B. 40%.,
-2027-02-02,11:00,story,09,09-03-Quiz.jpg,Quiz,,A covered bill equals the deductible. What is the payout? A. The full bill. B. Zero.,
-2027-02-03,11:00,story,09,09-05-Inspiration.jpg,Inspiration,,A number for your eyes only Review your progress at your own pace.,
-2027-02-04,11:00,story,10,10-03-Quiz.jpg,Quiz,,How many monthly budgets fit into 15 years? A. 150. B. 180.,
+2027-01-02,20:00,story,07,07-03-Quiz.jpg,Quiz,,"At 10% annual growth, what is the two-year gain? A. 21%. B. 20%.",scheduled
+2027-01-03,20:00,story,08,08-03-Quiz.jpg,Quiz,,Debt payments equal a quarter of gross income. What is the ratio? A. 25%. B. 40%.,scheduled
+2027-01-04,20:00,story,09,09-03-Quiz.jpg,Quiz,,A covered bill equals the deductible. What is the payout? A. The full bill. B. Zero.,scheduled
+2027-01-05,20:00,story,09,09-05-Inspiration.jpg,Inspiration,,A number for your eyes only Review your progress at your own pace.,scheduled
+2027-01-06,20:00,story,10,10-03-Quiz.jpg,Quiz,,How many monthly budgets fit into 15 years? A. 150. B. 180.,scheduled
 2027-02-04,15:00,post,01,01-01-Tip.jpg,Tip,"Give the jar a job.
 
 Pick one goal and mark the halfway point.
@@ -31,7 +31,7 @@ For the same loan at a positive fixed rate, the longer term lowers each payment 
 Save this comparison for later.
 
 #SumlyMoney #Loans #MoneyMath","Same rate, different term. 3 years — 36 payments. 5 years — 60 payments. For the same loan at a positive fixed rate, the longer term lowers each payment but adds interest.",
-2027-02-05,11:00,story,11,11-03-Quiz.jpg,Quiz,,A home earns rent for 9 of 12 months. What share is collected? A. 75%. B. 90%.,
+2027-01-07,20:00,story,11,11-03-Quiz.jpg,Quiz,,A home earns rent for 9 of 12 months. What share is collected? A. 75%. B. 90%.,scheduled
 2027-02-05,15:00,post,01,01-04-Mistake.jpg,Mistake,"One date is easy to miss.
 
 Check when the deposit is due.
@@ -48,7 +48,7 @@ Estimate a mortgage payment.
 Try the same amount with two different loan terms.
 
 #SumlyMoney #HomeLoans #MoneyGoals",What fits each month? Estimate a mortgage payment.,
-2027-02-06,11:00,story,12,12-03-Quiz.jpg,Quiz,,A weekly transfer runs for 52 weeks. How many transfers? A. 48. B. 52.,
+2027-01-08,20:00,story,12,12-03-Quiz.jpg,Quiz,,A weekly transfer runs for 52 weeks. How many transfers? A. 48. B. 52.,scheduled
 2027-02-06,15:00,post,02,02-01-Tip.jpg,Tip,"Payday moves around?
 
 Build a budget from a quieter month.
@@ -68,7 +68,7 @@ Twice the time halves the monthly saving needed. Start at zero with no interest.
 Save this comparison for later.
 
 #SumlyMoney #SavingsGoals #MoneyMath","One goal, two timelines. 12 months — 1/12 monthly. 24 months — 1/24 monthly. Twice the time halves the monthly saving needed.",
-2027-02-07,11:00,story,12,12-05-Inspiration.jpg,Inspiration,,A home starts with a target. Name the amount you want to set aside.,
+2027-01-09,20:00,story,12,12-05-Inspiration.jpg,Inspiration,,A home starts with a target. Name the amount you want to set aside.,scheduled
 2027-02-07,15:00,post,02,02-04-Mistake.jpg,Mistake,"The last car payment
 
 Look for a larger final amount.
@@ -85,7 +85,7 @@ Find a card payoff date.
 Change the monthly payment and compare the interest.
 
 #SumlyMoney #CreditCards #MoneyGoals",When could the balance hit zero? Find a card payoff date.,
-2027-02-08,11:00,story,13,13-03-Quiz.jpg,Quiz,,Which method targets the highest interest rate first? A. Avalanche. B. Snowball.,
+2027-01-10,20:00,story,13,13-03-Quiz.jpg,Quiz,,Which method targets the highest interest rate first? A. Avalanche. B. Snowball.,scheduled
 2027-02-08,15:00,post,03,03-01-Tip.jpg,Tip,"Before you book the trip
 
 Count the paydays before the first payment.
@@ -105,7 +105,7 @@ Both methods keep minimum payments going on all debts. The choice is where to se
 Save this comparison for later.
 
 #SumlyMoney #DebtPayoff #MoneyMath",Which debt goes first?. Snowball — Lowest balance. Avalanche — Highest rate. Both methods keep minimum payments going on all debts.,
-2027-02-09,11:00,story,14,14-03-Quiz.jpg,Quiz,,Inflation falls from 5% to 3%. Are prices falling overall? A. Yes. B. No.,
+2027-01-11,20:00,story,14,14-03-Quiz.jpg,Quiz,,Inflation falls from 5% to 3%. Are prices falling overall? A. Yes. B. No.,scheduled
 2027-02-09,15:00,post,03,03-04-Tip.jpg,Tip,"Plan for the annual bill.
 
 Divide the next bill by the paydays left.
@@ -124,7 +124,7 @@ Compare interest rates and balances together. Keep the minimums on every account
 Save this for your next money check-in.
 
 #SumlyMoney #DebtPayoff #MoneyHabits","Two people, one debt plan Agree on the next balance to tackle.",
-2027-02-10,11:00,story,15,15-03-Quiz.jpg,Quiz,,Fees equal 18 months of savings. When do you break even? A. After 18 months. B. After 9 months.,
+2027-01-12,20:00,story,15,15-03-Quiz.jpg,Quiz,,Fees equal 18 months of savings. When do you break even? A. After 18 months. B. After 9 months.,scheduled
 2027-02-10,15:00,post,04,04-02-Comparison.jpg,Comparison,"What happens to prices?
 
 2% a year → +10.4%
@@ -144,7 +144,7 @@ If you list the full home value, subtract the loan. If you list equity, the loan
 Keep this for your next review.
 
 #SumlyMoney #NetWorth #MoneyTips",Counting an asset twice Use either full value or equity.,
-2027-02-11,11:00,story,15,15-05-Inspiration.jpg,Inspiration,,One change at checkout Choose one habit worth keeping.,
+2027-01-13,20:00,story,15,15-05-Inspiration.jpg,Inspiration,,One change at checkout Choose one habit worth keeping.,scheduled
 2027-02-11,15:00,post,04,04-05-Calculator.jpg,Calculator,"What could this basket cost?
 
 Explore future prices.
@@ -161,7 +161,7 @@ Try this for one unplanned purchase. If you pass, decide where the money goes in
 Save this for your next money check-in.
 
 #SumlyMoney #Savings #MoneyHabits",Would you buy it tomorrow? Save the item and wait a day.,
-2027-02-12,11:00,story,16,16-03-Quiz.jpg,Quiz,,The down payment grows. Same car price. What happens to the loan? A. It grows. B. It shrinks.,
+2027-01-14,20:00,story,16,16-03-Quiz.jpg,Quiz,,The down payment grows. Same car price. What happens to the loan? A. It grows. B. It shrinks.,scheduled
 2027-02-12,15:00,post,05,05-02-Comparison.jpg,Comparison,"How much needs financing?
 
 10% down → 90% borrowed
@@ -181,7 +181,7 @@ Compare the total paid for the same amount borrowed over the same period.
 Keep this for your next review.
 
 #SumlyMoney #Loans #MoneyTips",The cheapest-looking loan Add the fees before ranking offers.,
-2027-02-13,11:00,story,17,17-03-Quiz.jpg,Quiz,,You saved 60% of a goal. What fraction remains? A. Two fifths. B. Three fifths.,
+2027-01-15,20:00,story,17,17-03-Quiz.jpg,Quiz,,You saved 60% of a goal. What fraction remains? A. Two fifths. B. Three fifths.,scheduled
 2027-02-13,15:00,post,05,05-05-Calculator.jpg,Calculator,"Found a car you like?
 
 Check the loan before the test drive.
@@ -198,7 +198,7 @@ Put those estimates beside the loan payment. Which part would change most if you
 Save this for your next money check-in.
 
 #SumlyMoney #CarFinance #MoneyHabits","Look past the car price. Add insurance, fuel and maintenance.",
-2027-02-14,11:00,story,18,18-03-Quiz.jpg,Quiz,,"At 0% interest, can borrowing still cost money? A. Yes. B. No.",
+2027-01-16,20:00,story,18,18-03-Quiz.jpg,Quiz,,"At 0% interest, can borrowing still cost money? A. Yes. B. No.",scheduled
 2027-02-14,15:00,post,06,06-02-Comparison.jpg,Comparison,"Weekly or every two weeks?
 
 Weekly → 52 deposits
@@ -218,7 +218,7 @@ Use the same units for both products. A smaller pack can hide a higher cost per 
 Keep this for your next review.
 
 #SumlyMoney #Inflation #MoneyTips",Check the price per unit. Divide the price by the pack size.,
-2027-02-15,11:00,story,18,18-05-Inspiration.jpg,Inspiration,,"Your pace, your next ride. Set a date that leaves room for other goals.",
+2027-01-17,20:00,story,18,18-05-Inspiration.jpg,Inspiration,,"Your pace, your next ride. Set a date that leaves room for other goals.",scheduled
 2027-02-15,15:00,post,07,07-01-Tip.jpg,Tip,"Picture a regular Tuesday.
 
 Build a retirement budget around it.
@@ -238,7 +238,7 @@ Income tracks earnings. Net worth tracks assets minus debts. A person can earn m
 Save this comparison for later.
 
 #SumlyMoney #NetWorth #MoneyMath",Two ways to measure money. Income — Over time. Net worth — On one date. Income tracks earnings. Net worth tracks assets minus debts.,
-2027-02-16,11:00,story,19,19-03-Quiz.jpg,Quiz,,Paid twice a month. How many payments in a full year? A. 26. B. 24.,
+2027-01-18,20:00,story,19,19-03-Quiz.jpg,Quiz,,Paid twice a month. How many payments in a full year? A. 26. B. 24.,scheduled
 2027-02-16,15:00,post,07,07-04-Mistake.jpg,Mistake,"A rate without a timeline
 
 Check when the rate can change.
@@ -255,7 +255,7 @@ Compare two housing plans.
 Try the number of years you expect to stay, then shorten it by two.
 
 #SumlyMoney #RentOrBuy #MoneyGoals",Stay or buy? Compare two housing plans.,
-2027-02-17,11:00,story,20,20-03-Quiz.jpg,Quiz,,Yearly savings equal 1/8 of the installation cost. Simple payback? A. 8 years. B. 12 years.,
+2027-01-19,20:00,story,20,20-03-Quiz.jpg,Quiz,,Yearly savings equal 1/8 of the installation cost. Simple payback? A. 8 years. B. 12 years.,scheduled
 2027-02-17,15:00,post,08,08-01-Tip.jpg,Tip,"Still using every app?
 
 Check the last three recurring charges.
@@ -275,7 +275,7 @@ Ten years at 5% a year with no extra deposits. Simple interest uses the starting
 Save this comparison for later.
 
 #SumlyMoney #CompoundInterest #MoneyMath",When interest earns interest. Simple — +50%. Compound — +62.9%. Ten years at 5% a year with no extra deposits.,
-2027-02-18,11:00,story,21,21-03-Quiz.jpg,Quiz,,A balance falls 50%. What gain restores it? A. 50%. B. 100%.,
+2027-01-20,20:00,story,21,21-03-Quiz.jpg,Quiz,,A balance falls 50%. What gain restores it? A. 50%. B. 100%.,scheduled
 2027-02-18,15:00,post,08,08-04-Mistake.jpg,Mistake,"One balance, two promises
 
 Give each goal its own share.
@@ -292,7 +292,7 @@ Explore compound growth.
 Change the start date while keeping the contribution the same.
 
 #SumlyMoney #CompoundInterest #MoneyGoals",What could time add? Explore compound growth.,
-2027-02-19,11:00,story,21,21-05-Inspiration.jpg,Inspiration,,Make space for later. Describe one day you want to enjoy.,
+2027-01-21,20:00,story,21,21-05-Inspiration.jpg,Inspiration,,Make space for later. Describe one day you want to enjoy.,check
 2027-02-19,15:00,post,09,09-01-Tip.jpg,Tip,"A bigger family budget
 
 Separate one-time costs from monthly ones.
