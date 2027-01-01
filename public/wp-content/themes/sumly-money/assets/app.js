@@ -4526,3 +4526,13 @@ const put=()=>{const root=document.documentElement,h=document.querySelector("#ap
  root.setAttribute("data-pl",ph?"photo":"color")};
 new MutationObserver(put).observe(document.body,{childList:true,subtree:true});addEventListener("popstate",put);put()})();
 /* /page-life */
+
+/* top-line: card accent lines sit on top and follow the rounded corners */
+(function(){const S="html body :is(.tip,.stale,.rn,.kn,.mxb,.fa),html body #app .srn";
+const css=S+"{border-left:1px solid var(--line)!important;box-shadow:inset 0 4px 0 var(--acc)!important}"+
+"html body :is(.tip,.stale,.rn,.kn,.mxb,.fa)::before,html body #app .srn::before{content:none!important}"+
+"html body .rn{box-shadow:inset 0 4px 0 var(--lime)!important}html body .stale{box-shadow:inset 0 4px 0 #FFB020!important}"+
+"html body #app .art h2.sgh{border-left:0}"+
+"html body #app .cs.tl .tile{border-left-width:1px!important;border-left-color:color-mix(in srgb,var(--h) 35%,var(--line))!important;box-shadow:inset 0 4px 0 var(--h)!important}";
+let st=document.getElementById("top-line");if(!st){st=document.createElement("style");st.id="top-line";document.head.appendChild(st)}st.textContent=css})();
+/* /top-line */
