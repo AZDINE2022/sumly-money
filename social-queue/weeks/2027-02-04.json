@@ -1,0 +1,940 @@
+{
+ "start": "2027-02-04",
+ "pin_base": 75,
+ "days": [
+  {
+   "date": "2027-02-04",
+   "items": [
+    {
+     "type": "single",
+     "time": "13:00",
+     "slug": "guides/how-much-house-can-you-afford",
+     "kind": "Guide",
+     "title": "On 90,000 a year, the 28% rule gives 2,100 a month for housing",
+     "panel": {
+      "caption": "US example, 7,500 gross a month with 500 of other debts",
+      "stats": [
+       [
+        "2,100",
+        "housing budget at 28% of income",
+        "BL"
+       ],
+       [
+        "1,650",
+        "left for the loan after tax and insurance",
+        "LI"
+       ]
+      ]
+     },
+     "note": "28/36 is a rule of thumb. Lenders set their own limits.",
+     "cap": "On a household income of 90,000 a year, the 28% rule gives a US housing budget of 2,100 a month.\n\nIn the example, property tax and insurance take 450 of that. The 1,650 that is left repays a loan of about 261,048 at 6.5% over 30 years. At 7.5% the same payment repays only about 235,979.\n\n28/36 is a rule of thumb that the CFPB does not set. Each lender sets its own limits.",
+     "x1": "On 90,000 a year, the 28% rule gives 2,100 a month for housing.\n\nAfter 450 of tax and insurance, 1,650 repays about 261,048 at 6.5% over 30 years.",
+     "x2": "At 7.5% the same payment repays about 235,979. The rate changes the price you can reach.",
+     "tags": [
+      "#homebuying",
+      "#mortgage",
+      "#firsttimebuyer",
+      "#personalfinance",
+      "#moneytips"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "carousel",
+     "time": "16:00",
+     "slug": "guides/how-much-house-can-you-afford",
+     "kind": "Guide",
+     "country": "US, UK, Canada",
+     "title": "How much house can you afford on 90,000 a year?",
+     "sub": "One income, three countries",
+     "S": [
+      [
+       "US. The 28/36 rule of thumb on 90,000 a year, with 500 of other debts, gives a monthly housing budget of",
+       "2,100",
+       "After tax and insurance, about 261,048 of loan at 6.5% over 30 years."
+      ],
+      [
+       "Canada. The 39% and 44% guidelines leave a mortgage payment of 2,300. The stress test at 8.5% then limits the loan to about",
+       "285,634",
+       "At the 6.5% contract rate it would be about 340,636, over 25 years."
+      ],
+      [
+       "UK. MoneyHelper says lenders typically cap the loan at four and a half times income, and most people are offered less. On 90,000 that is",
+       "405,000",
+       "About 2,735 a month over 25 years at 6.5%."
+      ]
+     ],
+     "cap": "How much house can you afford on 90,000 a year? The answer depends on where you borrow.\n\nIn the US, the 28/36 rule of thumb gives 2,100 a month for housing. In Canada, the stress test usually sets the limit, about 285,634 in this example. In the UK, four and a half times income is a typical ceiling of 405,000, and most people are offered less.\n\nThe 6.5% rate is for illustration and is not a current offer. Check the payment against your own spending before you pick a price.",
+     "x1": "One income of 90,000, three countries.\n\nUS: about 261,048 of loan. Canada: about 285,634 after the stress test. UK: up to 405,000 at four and a half times income.",
+     "x2": "The figures use 6.5% for illustration. The most a lender allows is a ceiling, so check it against your own budget.",
+     "tags": [
+      "#homebuying",
+      "#mortgage",
+      "#firsttimebuyer",
+      "#personalfinance",
+      "#moneytips"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "single",
+     "time": "19:00",
+     "slug": "guides/how-much-house-can-you-afford",
+     "kind": "Guide",
+     "title": "A 1 point higher rate cuts the loan 1,650 a month repays by 25,069",
+     "panel": {
+      "caption": "Loan a 1,650 payment repays over 30 years",
+      "bars": [
+       [
+        "At 6.5%",
+        261048,
+        "261,048",
+        "LI"
+       ],
+       [
+        "At 7.5%",
+        235979,
+        "235,979",
+        "BL"
+       ]
+      ]
+     },
+     "note": "Rates are for illustration, not current offers.",
+     "cap": "A payment of 1,650 a month repays a loan of about 261,048 at 6.5% over 30 years. At 7.5% it repays about 235,979.\n\nThat is 25,069 less house borrowing for the same payment. If you are saving for a home, run your numbers at a rate above today's quote as well, so a rise before you buy does not break the plan.",
+     "x1": "1,650 a month repays about 261,048 at 6.5% over 30 years, and about 235,979 at 7.5%.",
+     "x2": "One point on the rate takes 25,069 off the loan for the same payment.",
+     "tags": [
+      "#homebuying",
+      "#mortgage",
+      "#firsttimebuyer",
+      "#personalfinance",
+      "#moneytips"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    }
+   ],
+   "pins": [
+    {
+     "time": "15:00",
+     "slug": "guides/how-much-house-can-you-afford",
+     "kind": "Guide",
+     "title": "How Much House Can You Afford on 90,000 a Year?",
+     "line": "US, UK and Canada lender rules side by side",
+     "desc": "One income of 90,000 run through US debt-to-income rules, Canadian GDS and TDS guidelines with the stress test, and UK income multiples. Free guide for first-time buyers.",
+     "board": "Mortgages and Home Buying"
+    },
+    {
+     "time": "23:00",
+     "slug": "guides/how-much-house-can-you-afford",
+     "kind": "Guide",
+     "title": "The 28/36 Rule Explained for Home Buyers",
+     "line": "A rule of thumb, with a worked example",
+     "desc": "What the 28/36 rule means for your mortgage budget, what it leaves out, and why the most a lender approves can be more than fits your budget.",
+     "board": "Mortgages and Home Buying"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-05",
+   "items": [
+    {
+     "type": "single",
+     "time": "13:00",
+     "slug": "guides/mortgage-amortization-schedule-explained",
+     "kind": "Guide",
+     "title": "Your first payment on 300,000 sends 1,625 to interest",
+     "panel": {
+      "caption": "Payment 1 of 1,896, 30-year loan at 6.5%",
+      "stats": [
+       [
+        "1,625",
+        "goes to interest",
+        "BL"
+       ],
+       [
+        "271",
+        "goes to principal",
+        "LI"
+       ]
+      ]
+     },
+     "note": "A lender's schedule can differ by a few units.",
+     "cap": "On a 300,000 mortgage at 6.5% over 30 years, the monthly payment is 1,896. In the first month, 1,625 of it is interest and 271 reduces the balance.\n\nInterest is charged on what you still owe. A big balance means a big interest charge at the start. As the balance falls, more of the same payment goes to principal. By payment 300 the split is 532 of interest and 1,364 of principal.",
+     "x1": "First payment on 300,000 at 6.5% over 30 years: 1,896.\n\nInterest takes 1,625. Only 271 reduces what you owe.",
+     "x2": "By payment 300 it has flipped: 532 interest and 1,364 principal.",
+     "tags": [
+      "#mortgage",
+      "#amortization",
+      "#homeowner",
+      "#personalfinance",
+      "#moneytips"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "carousel",
+     "time": "16:00",
+     "slug": "guides/mortgage-amortization-schedule-explained",
+     "kind": "Guide",
+     "country": "US, UK, Canada",
+     "title": "Where your mortgage payment goes",
+     "sub": "300,000 at 6.5% over 30 years",
+     "S": [
+      [
+       "The payment is 1,896 a month. In the first month, interest takes",
+       "1,625",
+       "Only 271 goes to principal."
+      ],
+      [
+       "After 10 years, a third of the way through the loan by time, the principal you have repaid is",
+       "45,672",
+       "That is about 15% of the loan. The balance still owed is 254,328."
+      ],
+      [
+       "Adding 200 a month to principal clears the loan in 23 years and 1 month and saves interest of",
+       "103,449",
+       "Check that your lender applies the extra to principal and charges no penalty."
+      ]
+     ],
+     "cap": "An amortization schedule shows where each mortgage payment goes.\n\nOn 300,000 at 6.5% over 30 years, the payment is 1,896. Early on, most of it is interest. After 10 years you have repaid 45,672 of the principal, about 15%.\n\nAn extra 200 a month sent to principal clears the loan in 23 years and 1 month and saves 103,449 of interest. Check your lender's rules on extra payments first.",
+     "x1": "On 300,000 at 6.5% over 30 years, 10 years of payments repay only 45,672 of the loan.",
+     "x2": "An extra 200 a month saves 103,449 of interest, if your lender applies it to principal with no penalty.",
+     "tags": [
+      "#mortgage",
+      "#amortization",
+      "#homeowner",
+      "#personalfinance",
+      "#moneytips"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "single",
+     "time": "19:00",
+     "slug": "guides/mortgage-amortization-schedule-explained",
+     "kind": "Guide",
+     "title": "The same 300,000 loan costs 170,398 or 382,633 in interest",
+     "panel": {
+      "caption": "Total interest at 6.5% by term",
+      "bars": [
+       [
+        "15 years, 2,613 a month",
+        170398,
+        "170,398",
+        "LI"
+       ],
+       [
+        "25 years, 2,026 a month",
+        307686,
+        "307,686",
+        "BL"
+       ],
+       [
+        "30 years, 1,896 a month",
+        382633,
+        "382,633",
+        "BL"
+       ]
+      ]
+     },
+     "note": "Monthly compounding. Canadian payments differ slightly.",
+     "cap": "Borrow 300,000 at 6.5% and the term decides how much interest you pay.\n\nOver 15 years the payment is 2,613 and interest totals 170,398. Over 25 years it is 2,026 and 307,686. Over 30 years it is 1,896 and 382,633.\n\nA shorter term costs more each month, so pick a payment you can keep up in a bad month as well as a good one.",
+     "x1": "300,000 at 6.5%.\n\n15 years: 2,613 a month, 170,398 interest.\n30 years: 1,896 a month, 382,633 interest.",
+     "x2": "A shorter term cuts the interest and raises the payment. Pick one you can keep up.",
+     "tags": [
+      "#mortgage",
+      "#amortization",
+      "#homeowner",
+      "#personalfinance",
+      "#moneytips"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    }
+   ],
+   "pins": [
+    {
+     "time": "15:00",
+     "slug": "guides/mortgage-amortization-schedule-explained",
+     "kind": "Guide",
+     "title": "Mortgage Amortization Schedule Explained",
+     "line": "Why early payments are mostly interest",
+     "desc": "How to read an amortization schedule, with a 300,000 mortgage worked through year by year, and what a shorter term or extra payments change.",
+     "board": "Mortgages and Home Buying"
+    },
+    {
+     "time": "23:00",
+     "slug": "guides/mortgage-amortization-schedule-explained",
+     "kind": "Guide",
+     "title": "Extra Mortgage Payments: How Much Interest Can You Save?",
+     "line": "A worked example with 200 extra a month",
+     "desc": "On a 300,000 loan at 6.5%, an extra 200 a month saves 103,449 of interest. See the schedule and the checks to make with your lender first.",
+     "board": "Mortgages and Home Buying"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-06",
+   "items": [
+    {
+     "type": "single",
+     "time": "13:00",
+     "slug": "guides/when-does-refinancing-pay-off",
+     "kind": "Guide",
+     "title": "A half point rate cut on 300,000 takes 65 months to pay back",
+     "panel": {
+      "caption": "Months to recover 6,000 of refinance costs",
+      "bars": [
+       [
+        "Cut to 6.0%",
+        65,
+        "65 months",
+        "BL"
+       ],
+       [
+        "Cut to 5.5%",
+        33,
+        "33 months",
+        "LI"
+       ],
+       [
+        "Cut to 5.0%",
+        22,
+        "22 months",
+        "LI"
+       ]
+      ]
+     },
+     "note": "300,000 owed, 25 years left, 6.5% now.",
+     "cap": "You owe 300,000 at 6.5% with 25 years left, and a refinance costs 6,000.\n\nA new rate of 6.0% saves 93 a month, so the costs take about 65 months to come back. At 5.5% the saving is 183 a month and the break-even is 33 months. At 5.0% it is 272 a month and 22 months.\n\nIf you may sell or refinance within five years, only the larger cuts leave you ahead.",
+     "x1": "Refinancing 300,000 from 6.5% with 6,000 of costs:\n\nto 6.0%: 65 months to break even\nto 5.5%: 33 months\nto 5.0%: 22 months",
+     "x2": "If you may move within five years, a half point cut does not repay its costs in time.",
+     "tags": [
+      "#refinance",
+      "#mortgage",
+      "#remortgage",
+      "#personalfinance",
+      "#moneytips"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "carousel",
+     "time": "16:00",
+     "slug": "guides/when-does-refinancing-pay-off",
+     "kind": "Guide",
+     "country": "US, UK, Canada",
+     "title": "When does refinancing pay off?",
+     "sub": "The break-even sum",
+     "S": [
+      [
+       "Divide the total cost of the refinance by the monthly saving. On 6,000 of costs and a saving of 183 a month, the break-even is",
+       "33 months",
+       "Keep the new loan longer than that or you lose money."
+      ],
+      [
+       "In the US, the CFPB's rule of thumb is to proceed only if the new rate saves you the cost of refinancing over about",
+       "2 years",
+       "Moving soon is one reason a refinance may not make sense."
+      ],
+      [
+       "UK example: 200,000 moving from 6% to 5% with 1,000 of fees breaks even in about 8 months. Add an assumed 2% early repayment charge and it becomes",
+       "42 months",
+       "In Canada, breaking a closed mortgage normally brings a penalty."
+      ]
+     ],
+     "cap": "A lower rate does not make a refinance worth doing by itself. The new loan has costs, and the saving has to repay them before you sell or refinance again.\n\nDivide the total cost by the monthly saving. Include lender fees, legal work, valuation and any charge for leaving your current loan early.\n\nAlso compare total interest on the same remaining term, because a lower payment can come from a longer loan.",
+     "x1": "Refinance break-even: total cost divided by monthly saving.\n\n6,000 of costs and 183 saved a month means 33 months.",
+     "x2": "Count every cost, including early repayment charges in the UK and penalties in Canada.",
+     "tags": [
+      "#refinance",
+      "#mortgage",
+      "#remortgage",
+      "#personalfinance",
+      "#moneytips"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "single",
+     "time": "19:00",
+     "slug": "guides/when-does-refinancing-pay-off",
+     "kind": "Guide",
+     "title": "A lower payment from a new 30-year loan can cost far more interest",
+     "panel": {
+      "caption": "250,000 refinanced at 5.5%, total interest",
+      "stats": [
+       [
+        "210,500",
+        "over a 25-year loan",
+        "BL"
+       ],
+       [
+        "261,000",
+        "over a 30-year loan",
+        "LI"
+       ]
+      ]
+     },
+     "note": "Figures are approximate.",
+     "cap": "You owe 250,000 with 25 years left. A new 30-year loan at 5.5% lowers the payment to about 1,419, and total interest is roughly 261,000. A 25-year loan at the same rate costs about 210,500 in interest.\n\nThe CFPB warns that a lower monthly payment can come from a longer loan rather than a lower rate. Compare offers on the same remaining term.",
+     "x1": "250,000 at 5.5%: about 210,500 of interest over 25 years, about 261,000 over 30.",
+     "x2": "A lower payment can come from a longer loan. Compare on the same remaining term.",
+     "tags": [
+      "#refinance",
+      "#mortgage",
+      "#remortgage",
+      "#personalfinance",
+      "#moneytips"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    }
+   ],
+   "pins": [
+    {
+     "time": "15:00",
+     "slug": "guides/when-does-refinancing-pay-off",
+     "kind": "Guide",
+     "title": "When Does Refinancing Pay Off? The Break-Even Sum",
+     "line": "Costs divided by monthly saving",
+     "desc": "Work out your refinance break-even time with a 300,000 example, plus early repayment charges in the UK and penalties in Canada.",
+     "board": "Mortgages and Home Buying"
+    },
+    {
+     "time": "23:00",
+     "slug": "guides/when-does-refinancing-pay-off",
+     "kind": "Guide",
+     "title": "Should I Refinance My Mortgage? Traps to Check First",
+     "line": "Term resets, rolled-in costs and moving soon",
+     "desc": "Three checks before you refinance or remortgage: resetting the term, adding costs to the loan and how long you will stay.",
+     "board": "Mortgages and Home Buying"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-07",
+   "items": [
+    {
+     "type": "single",
+     "time": "13:00",
+     "slug": "guides/closing-costs-us-uk-canada-explained",
+     "kind": "Guide",
+     "title": "A 400,000 US home with 20% down can need 91,200 in cash",
+     "panel": {
+      "caption": "Loan of 320,000, closing costs at 3.5%",
+      "stats": [
+       [
+        "80,000",
+        "down payment at 20%",
+        "BL"
+       ],
+       [
+        "11,200",
+        "closing costs on top",
+        "LI"
+       ]
+      ]
+     },
+     "note": "Planning figures. Your Loan Estimate is what counts.",
+     "cap": "Buying a 400,000 home with 20% down means 80,000 for the down payment. Closing costs at 3.5% of the 320,000 loan add 11,200, so cash to close is about 91,200.\n\nAt 2% the total is 86,400 and at 5% it is 96,000. The 2% to 5% range comes from a large US lender, so treat it as planning only. Your Loan Estimate shows your own figures.",
+     "x1": "400,000 home, 20% down: 80,000 for the down payment, plus about 11,200 of closing costs at 3.5% of the loan.",
+     "x2": "Cash to close is about 91,200. Your Loan Estimate gives your real figure.",
+     "tags": [
+      "#closingcosts",
+      "#homebuying",
+      "#firsttimebuyer",
+      "#mortgage",
+      "#personalfinance"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "carousel",
+     "time": "16:00",
+     "slug": "guides/closing-costs-us-uk-canada-explained",
+     "kind": "Guide",
+     "country": "US, UK, Canada",
+     "title": "Closing costs: the cash you need on top of the deposit",
+     "sub": "US, UK and Canada",
+     "S": [
+      [
+       "US. You get a Loan Estimate when you apply and a Closing Disclosure before closing. The Closing Disclosure arrives at least",
+       "3 days",
+       "ahead. Compare it line by line with your estimate."
+      ],
+      [
+       "Canada. The FCAC says to be prepared to spend between 1.5% and this share of the purchase price on upfront costs:",
+       "4%",
+       "On a 600,000 home that is 9,000 to 24,000. Land transfer tax comes on top in most provinces."
+      ],
+      [
+       "UK. The MoneyHelper fee ranges, before tax and deposit, add up to roughly 2,950 at the low end and at the high end",
+       "7,000",
+       "Stamp duty and its Scottish and Welsh equivalents are separate."
+      ]
+     ],
+     "cap": "Many first-time buyers save for the deposit and are surprised by the extra cash needed on completion day.\n\nIn the US, ask for a Loan Estimate and compare lenders. In Canada, plan for 1.5% to 4% of the price. In the UK, listed fees add up to roughly 2,950 to 7,000 before tax.\n\nAdd these, moving costs and a cash reserve to the deposit before you decide what price to aim for.",
+     "x1": "Buying a home costs more than the deposit.\n\nCanada: 1.5% to 4% of the price. UK listed fees: about 2,950 to 7,000 before tax. US: check your Loan Estimate.",
+     "x2": "Add closing costs, moving costs and a cash reserve before you pick a price.",
+     "tags": [
+      "#closingcosts",
+      "#homebuying",
+      "#firsttimebuyer",
+      "#mortgage",
+      "#personalfinance"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "single",
+     "time": "19:00",
+     "slug": "guides/closing-costs-us-uk-canada-explained",
+     "kind": "Guide",
+     "title": "On a 600,000 home in Canada, plan for 9,000 to 24,000 in costs",
+     "panel": {
+      "caption": "FCAC range of 1.5% to 4% of the price",
+      "bars": [
+       [
+        "Low end, 1.5%",
+        9000,
+        "9,000",
+        "LI"
+       ],
+       [
+        "High end, 4%",
+        24000,
+        "24,000",
+        "BL"
+       ]
+      ]
+     },
+     "note": "Land transfer tax comes on top in most provinces.",
+     "cap": "The Financial Consumer Agency of Canada tells buyers to be prepared to spend between 1.5% and 4% of the purchase price on upfront costs. On a 600,000 home that is 9,000 to 24,000.\n\nThe list includes home inspection, legal fees, property tax adjustments and title insurance. With less than 20% down you also need mortgage default insurance.",
+     "x1": "600,000 home in Canada: plan 9,000 to 24,000 for upfront costs, the FCAC's 1.5% to 4% range.",
+     "x2": "Land transfer tax comes on top in most provinces.",
+     "tags": [
+      "#closingcosts",
+      "#homebuying",
+      "#firsttimebuyer",
+      "#mortgage",
+      "#personalfinance"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    }
+   ],
+   "pins": [
+    {
+     "time": "15:00",
+     "slug": "guides/closing-costs-us-uk-canada-explained",
+     "kind": "Guide",
+     "title": "Closing Costs Explained: US, UK and Canada",
+     "line": "The cash you need on top of the deposit",
+     "desc": "What is in closing costs, how much to budget in each country and how to check the estimate. A guide for first-time home buyers.",
+     "board": "Mortgages and Home Buying"
+    },
+    {
+     "time": "23:00",
+     "slug": "guides/closing-costs-us-uk-canada-explained",
+     "kind": "Guide",
+     "title": "UK House Buying Costs: Fees to Budget For",
+     "line": "Legal fees, survey, searches and more",
+     "desc": "MoneyHelper fee ranges for legal work, searches, survey, mortgage fees and removals, plus what is left out, such as stamp duty.",
+     "board": "Mortgages and Home Buying"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-08",
+   "items": [
+    {
+     "type": "single",
+     "time": "13:00",
+     "slug": "guides/heloc-vs-home-equity-loan-vs-cash-out-refinance",
+     "kind": "Guide",
+     "title": "Raising 50,000 by cash-out refinance can cost 318,861 in interest",
+     "panel": {
+      "caption": "Interest from today until repaid, example rates",
+      "bars": [
+       [
+        "Cash-out refinance",
+        318861,
+        "318,861",
+        "BL"
+       ],
+       [
+        "Keep old loan, add second loan",
+        152711,
+        "152,711",
+        "LI"
+       ]
+      ]
+     },
+     "note": "New rates are assumptions for illustration.",
+     "cap": "Your home is worth 400,000, you owe 200,000 at 4% and you need 50,000.\n\nA cash-out refinance of 250,000 at 6.5% over 30 years costs 1,580 a month and about 318,861 in interest. Keeping the 4% mortgage and adding a 50,000 home equity loan at 8% over 15 years costs 1,534 a month and about 152,711.\n\nThe rates are assumptions, and your home is at risk with either if you stop paying.",
+     "x1": "Need 50,000 and have a 4% mortgage?\n\nCash-out refinance in our example: 318,861 interest. Home equity loan on top: 152,711.",
+     "x2": "The refinance reprices the whole balance. The rates are assumptions, and your home secures both.",
+     "tags": [
+      "#heloc",
+      "#homeequity",
+      "#refinance",
+      "#mortgage",
+      "#personalfinance"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "carousel",
+     "time": "16:00",
+     "slug": "guides/heloc-vs-home-equity-loan-vs-cash-out-refinance",
+     "kind": "Guide",
+     "country": "US, UK, Canada",
+     "title": "HELOC, home equity loan or cash-out refinance?",
+     "sub": "Three ways to borrow against your home",
+     "S": [
+      [
+       "A HELOC is a credit line secured by your home, usually with a variable rate. The CFPB says the draw period is typically about",
+       "10 years",
+       "After that you repay principal and interest, often a much higher payment."
+      ],
+      [
+       "50,000 on a HELOC at 8.5% costs about this much a month while you pay interest only:",
+       "354",
+       "Repaying over 20 years it is about 434, and about 499 if the rate reaches 10.5%."
+      ],
+      [
+       "A cash-out refinance replaces your whole mortgage. If your old rate is 4% and the new one is 6.5%, the example costs in interest about",
+       "318,861",
+       "against 152,711 for keeping the old mortgage and adding a second loan."
+      ]
+     ],
+     "cap": "A home equity line of credit, a home equity loan and a cash-out refinance all borrow against your home, and each works differently.\n\nA second loan leaves your first mortgage alone. A cash-out refinance replaces it, which can help if your current rate is high and hurt if it is low.\n\nAll three put your home at risk if you stop paying. Using them to clear unsecured debt adds that risk to it.",
+     "x1": "Borrowing against your home: a HELOC or home equity loan adds a second loan. A cash-out refinance replaces your whole mortgage.",
+     "x2": "If your current rate is low, replacing it can be costly. All three put your home at risk.",
+     "tags": [
+      "#heloc",
+      "#homeequity",
+      "#refinance",
+      "#mortgage",
+      "#personalfinance"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "single",
+     "time": "19:00",
+     "slug": "guides/heloc-vs-home-equity-loan-vs-cash-out-refinance",
+     "kind": "Guide",
+     "title": "A 50,000 HELOC payment can rise from 354 to 434 a month",
+     "panel": {
+      "caption": "HELOC at 8.5%, example",
+      "stats": [
+       [
+        "354",
+        "interest only while you draw",
+        "BL"
+       ],
+       [
+        "434",
+        "repaying over 20 years",
+        "LI"
+       ]
+      ]
+     },
+     "note": "Real HELOC rates change.",
+     "cap": "A 50,000 HELOC at 8.5% costs about 354 a month while you pay interest only. When you repay over 20 years at the same rate, the payment is about 434.\n\nIf the rate rises to 10.5%, the repayment payment is about 499. The CFPB says to consider a HELOC only if you are confident you can keep up the payments, because falling behind could cost you your home.",
+     "x1": "50,000 HELOC at 8.5%: about 354 a month interest only, then about 434 over 20 years.",
+     "x2": "At 10.5% the repayment is about 499. Variable rates move.",
+     "tags": [
+      "#heloc",
+      "#homeequity",
+      "#refinance",
+      "#mortgage",
+      "#personalfinance"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    }
+   ],
+   "pins": [
+    {
+     "time": "15:00",
+     "slug": "guides/heloc-vs-home-equity-loan-vs-cash-out-refinance",
+     "kind": "Guide",
+     "title": "HELOC vs Home Equity Loan vs Cash-Out Refinance",
+     "line": "Which one keeps your current mortgage?",
+     "desc": "The three ways to borrow against your home compared, with a worked example of raising 50,000 and the risks of each.",
+     "board": "Debt and Loans"
+    },
+    {
+     "time": "23:00",
+     "slug": "guides/heloc-vs-home-equity-loan-vs-cash-out-refinance",
+     "kind": "Guide",
+     "title": "How a HELOC Works: Draw Period and Repayment",
+     "line": "Why the payment can jump later",
+     "desc": "What a home equity line of credit is, how the draw period works, and what a 50,000 balance can cost each month.",
+     "board": "Debt and Loans"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-09",
+   "items": [
+    {
+     "type": "single",
+     "time": "13:00",
+     "slug": "guides/does-a-401k-loan-count-in-debt-to-income",
+     "kind": "Guide",
+     "title": "A 401(k) loan payment can move your debt ratio from 36.4% to 43.6%",
+     "panel": {
+      "caption": "Gross income 7,000 a month, 500 loan payment",
+      "bars": [
+       [
+        "Payment left out",
+        36.4,
+        "36.4%",
+        "LI"
+       ],
+       [
+        "Payment counted",
+        43.6,
+        "43.6%",
+        "BL"
+       ]
+      ]
+     },
+     "note": "US conventional loans. Lenders may be stricter.",
+     "cap": "Gross income 7,000 a month, housing 2,000, car and cards 550 and a 401(k) loan payment of 500.\n\nLeave the 401(k) payment out and the debt ratio is 36.4%. Count it and the ratio is 43.6%.\n\nFannie Mae's rule says a lender is not required to count it when it has the loan document showing the account secures the loan. A lender with stricter rules can still look at it, so ask.",
+     "x1": "Does a 401(k) loan count in debt-to-income?\n\nIn our example it moves the ratio from 36.4% to 43.6% if a lender counts it.",
+     "x2": "Fannie Mae does not require lenders to count it when they have the loan document. Lenders can be stricter.",
+     "tags": [
+      "#401kloan",
+      "#debttoincome",
+      "#mortgage",
+      "#homebuying",
+      "#personalfinance"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "carousel",
+     "time": "16:00",
+     "slug": "guides/does-a-401k-loan-count-in-debt-to-income",
+     "kind": "Guide",
+     "country": "US",
+     "title": "Does a 401(k) loan count in debt-to-income?",
+     "sub": "What the rule says and what your budget feels",
+     "S": [
+      [
+       "For conventional loans that follow Fannie Mae, a lender is not required to count the payment when it has the loan document. Counted, it lifts the example ratio to",
+       "43.6%",
+       "Left out, the ratio is 36.4%. Ask your lender which rule it applies."
+      ],
+      [
+       "At a 36% ratio on 7,000 of income, counting the 500 payment leaves 1,470 for housing instead of",
+       "1,970",
+       "At 6.5% over 30 years that is about 232,570 of loan against 311,675."
+      ],
+      [
+       "The IRS says you may borrow up to 50% of your vested balance or a dollar cap, whichever is less. The cap is",
+       "$50,000",
+       "If you leave your job, the plan may require the whole balance."
+      ]
+     ],
+     "cap": "A 401(k) loan may not show up in your mortgage debt ratio, but it still comes out of your pay.\n\nFannie Mae's Selling Guide calls it a contingent liability. The lender does not have to count it with the right document, and it may still apply stricter rules.\n\nBudget from the money that reaches your account, keep cash for home costs, and plan for what happens if you change jobs.",
+     "x1": "A 401(k) loan may be left out of your debt-to-income ratio, but your take-home pay still carries it.",
+     "x2": "Ask your lender which written rule it applies before you borrow from your plan for a down payment.",
+     "tags": [
+      "#401kloan",
+      "#debttoincome",
+      "#mortgage",
+      "#homebuying",
+      "#personalfinance"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "single",
+     "time": "19:00",
+     "slug": "guides/does-a-401k-loan-count-in-debt-to-income",
+     "kind": "Guide",
+     "title": "Counting a 500 loan payment can shrink your mortgage to 232,570",
+     "panel": {
+      "caption": "Loan repaid at 6.5% over 30 years, principal and interest",
+      "stats": [
+       [
+        "311,675",
+        "if the 500 payment is left out",
+        "BL"
+       ],
+       [
+        "232,570",
+        "if the 500 payment is counted",
+        "LI"
+       ]
+      ]
+     },
+     "note": "Tax and insurance make the real loan smaller.",
+     "cap": "On 7,000 of gross monthly income at a 36% ratio, leaving a 500 401(k) loan payment out leaves 1,970 for housing. Counting it leaves 1,470.\n\nAt 6.5% over 30 years that is a loan of about 311,675 against about 232,570. These are principal and interest only, so the real loan is smaller once tax and insurance are added.",
+     "x1": "Same income, same 401(k) loan: about 311,675 of mortgage if the payment is left out, 232,570 if counted.",
+     "x2": "Ask which way your lender treats it before you plan a price.",
+     "tags": [
+      "#401kloan",
+      "#debttoincome",
+      "#mortgage",
+      "#homebuying",
+      "#personalfinance"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    }
+   ],
+   "pins": [
+    {
+     "time": "15:00",
+     "slug": "guides/does-a-401k-loan-count-in-debt-to-income",
+     "kind": "Guide",
+     "title": "Does a 401(k) Loan Count in Debt-to-Income?",
+     "line": "What the Fannie Mae rule says",
+     "desc": "How a 401(k) loan payment can be treated in your mortgage debt-to-income ratio, with a worked example and questions to ask your lender.",
+     "board": "Mortgages and Home Buying"
+    },
+    {
+     "time": "23:00",
+     "slug": "guides/does-a-401k-loan-count-in-debt-to-income",
+     "kind": "Guide",
+     "title": "401(k) Loan Rules Before Buying a House",
+     "line": "Limits, repayment and leaving your job",
+     "desc": "IRS 401(k) loan limits, what can happen if you change jobs, and why the payment still matters for your home budget.",
+     "board": "Debt and Loans"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-10",
+   "items": [
+    {
+     "type": "single",
+     "time": "13:00",
+     "slug": "guides/salary-sacrifice-and-mortgage-borrowing",
+     "kind": "Guide",
+     "title": "Sacrificing 5,000 of salary can mean borrowing 22,500 less",
+     "panel": {
+      "caption": "UK example, 50,000 salary at 4.5 times",
+      "stats": [
+       [
+        "225,000",
+        "borrowing on pay before sacrifice",
+        "BL"
+       ],
+       [
+        "202,500",
+        "borrowing on pay after sacrifice",
+        "LI"
+       ]
+      ]
+     },
+     "note": "4.5 is an example multiple. Lenders decide their own.",
+     "cap": "On a salary of £50,000 with £5,000 sacrificed, a lender working from the reduced pay at 4.5 times would lend £202,500 instead of £225,000.\n\nThere is no single rule. Some lenders start from the reference salary before sacrifice. Ask each lender which figure it uses, and whether it counts the sacrifice as a commitment.",
+     "x1": "Salary £50,000, £5,000 sacrificed.\n\nAt an example 4.5 times: £225,000 on the old pay, £202,500 on the new.",
+     "x2": "Lenders differ on which salary they use. Ask before you apply.",
+     "tags": [
+      "#salarysacrifice",
+      "#mortgage",
+      "#ukmoney",
+      "#pension",
+      "#personalfinance"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "carousel",
+     "time": "16:00",
+     "slug": "guides/salary-sacrifice-and-mortgage-borrowing",
+     "kind": "Guide",
+     "country": "UK",
+     "title": "Salary sacrifice and your mortgage",
+     "sub": "What to ask before you apply",
+     "S": [
+      [
+       "At an example multiple of 4.5, sacrificing £5,000 of a £50,000 salary changes the borrowing figure by",
+       "£22,500",
+       "if the lender starts from the lower pay."
+      ],
+      [
+       "Your pay after Income Tax and National Insurance falls from £39,520 to £35,920, while £5,000 goes to the pension or benefit. Each month that is",
+       "£300",
+       "less take-home pay. 2026 to 2027 rates, England, Wales and Northern Ireland."
+      ],
+      [
+       "GOV.UK says that from April 2029 only this much of yearly salary sacrifice pension contributions will be free of National Insurance:",
+       "£2,000",
+       "Sacrifice itself can continue."
+      ]
+     ],
+     "cap": "Salary sacrifice can change how much a lender offers.\n\nBefore you apply, collect payslips, ask your employer for a letter with your reference salary if it keeps one, and ask each lender which salary it uses.\n\nStopping a pension sacrifice only to borrow more raises your tax and National Insurance and lowers what goes into your pension. Compare that cost first.",
+     "x1": "Salary sacrifice can cut what a mortgage lender offers, depending on which salary it uses.",
+     "x2": "Ask each lender: which salary, and do you count the sacrifice as a commitment?",
+     "tags": [
+      "#salarysacrifice",
+      "#mortgage",
+      "#ukmoney",
+      "#pension",
+      "#personalfinance"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    },
+    {
+     "type": "single",
+     "time": "19:00",
+     "slug": "guides/salary-sacrifice-and-mortgage-borrowing",
+     "kind": "Guide",
+     "title": "Giving up 5,000 of salary costs 3,600 of take-home pay",
+     "panel": {
+      "caption": "UK example, 50,000 salary, 2026 to 2027 rates",
+      "stats": [
+       [
+        "3,600",
+        "less pay a year after tax and National Insurance",
+        "BL"
+       ],
+       [
+        "1,400",
+        "tax and National Insurance you no longer pay",
+        "LI"
+       ]
+      ]
+     },
+     "note": "England, Wales and Northern Ireland. No student loan.",
+     "cap": "Sacrificing £5,000 of a £50,000 salary lowers pay after Income Tax and National Insurance by £3,600 a year, or £300 a month. The other £1,400 is tax and National Insurance you no longer pay, and £5,000 goes to your pension or benefit.\n\nBudget for a mortgage from the pay that reaches your bank. Scotland has different Income Tax rates.",
+     "x1": "£5,000 of salary sacrifice on £50,000 costs £3,600 of take-home pay a year.",
+     "x2": "Budget your mortgage from the pay that reaches your bank.",
+     "tags": [
+      "#salarysacrifice",
+      "#mortgage",
+      "#ukmoney",
+      "#pension",
+      "#personalfinance"
+     ],
+     "cta": "The full guide is on the Sumly Money site. The link is in our bio."
+    }
+   ],
+   "pins": [
+    {
+     "time": "15:00",
+     "slug": "guides/salary-sacrifice-and-mortgage-borrowing",
+     "kind": "Guide",
+     "title": "Does Salary Sacrifice Affect Your Mortgage?",
+     "line": "UK borrowing example on a 50,000 salary",
+     "desc": "How lenders may treat salary sacrifice, a worked example at an example income multiple, and what to ask before you apply for a UK mortgage.",
+     "board": "Mortgages and Home Buying"
+    },
+    {
+     "time": "23:00",
+     "slug": "guides/salary-sacrifice-and-mortgage-borrowing",
+     "kind": "Guide",
+     "title": "Salary Sacrifice Pension: Take-Home Pay Effect",
+     "line": "5,000 sacrificed costs less than 5,000",
+     "desc": "How sacrificing part of a UK salary changes tax, National Insurance and monthly pay, and the change announced from April 2029.",
+     "board": "Taxes and Take-Home Pay"
+    }
+   ]
+  }
+ ]
+}
