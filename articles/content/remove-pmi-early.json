@@ -1,0 +1,108 @@
+{
+ "id": "remove-pmi-early",
+ "seq": 99,
+ "date": "2027-01-01",
+ "il": "removing PMI early",
+ "t": "Removing PMI early: the 80% request, the 78% rule and the appraisal",
+ "h": "<div class='tip'><b>Key takeaway</b>You can ask to cancel private mortgage insurance when the balance reaches 80% of your home's original value, including early if extra payments got you there. It must end automatically at 78% on the original schedule. Extra payments do not bring the automatic date forward.</div><figure class=\"fg2\"></figure><figure class=\"ph\" style=\"margin:16px 0\"><img src=\"/photos/mortgage.webp\" width=\"1080\" height=\"480\" alt=\"A couple reading a laptop together at a kitchen table\" style=\"width:100%;height:auto;border-radius:16px\"></figure><p>Private mortgage insurance protects the lender, and you pay for it. This guide sets out the three federal rules, what extra payments change, when an appraisal is needed and how to decide whether paying for one is worth it.</p><h2>What are the federal rules?</h2><p>The Consumer Financial Protection Bureau describes rules for single family main homes with loans closed on or after July 29, 1999. You may request cancellation when the balance is scheduled to reach 80% of the original value, or sooner if extra payments have brought it there.</p><p>The servicer must end the insurance when the balance is scheduled to reach 78% of the original value, if you are current. It also ends the month after the midpoint of the loan term, which is after 15 years on a 30 year loan.</p><p>Original value means the lower of the sales price and the appraised value when you bought. After a refinance, it is the appraised value at the refinance.</p><p><b>The three ways PMI ends</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Route</th><th scope=\"col\">Trigger</th><th scope=\"col\">Do you ask?</th></tr></thead><tbody><tr><th scope=\"row\">Request</th><td data-l=\"Trigger\">80% of original value</td><td data-l=\"Do you ask?\">Yes, in writing</td></tr><tr><th scope=\"row\">Automatic</th><td data-l=\"Trigger\">Scheduled balance reaches 78%</td><td data-l=\"Do you ask?\">No</td></tr><tr><th scope=\"row\">Midpoint</th><td data-l=\"Trigger\">Halfway through the term</td><td data-l=\"Do you ask?\">No</td></tr></tbody></table></div><h2>What must you show to cancel at 80%?</h2><p>You must ask in writing, have a good payment history and be current, certify that there are no second mortgages or other junior liens, and show that the home's value has not fallen below the original value. The last point usually means an appraisal at your expense.</p><p>So a lender can ask for evidence of value even when extra payments have done the work. Ask your servicer which kind of valuation it accepts and what it costs before you order anything. Fannie Mae and Freddie Mac loans may have their own rules, which cannot be less favorable than the federal ones.</p><h2>How much sooner can extra payments get you there?</h2><p>Take a $400,000 home with 10% down, a $360,000 loan at 6.5% over 30 years and a payment of $2,275. Assume PMI of 0.5% of the loan a year, which is $150 a month. Your premium may be higher or lower.</p><p><b>Reaching 80% on a $360,000 loan</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Payment plan</th><th scope=\"col\">Month you reach $320,000</th><th scope=\"col\">Premiums paid at $150</th></tr></thead><tbody><tr><th scope=\"row\">Normal payments</th><td data-l=\"Month you reach $320,000\">Month 95</td><td data-l=\"Premiums paid at $150\">$14,250</td></tr><tr><th scope=\"row\">Extra $200 a month</th><td data-l=\"Month you reach $320,000\">Month 64</td><td data-l=\"Premiums paid at $150\">$9,600</td></tr><tr><th scope=\"row\">Extra $400 a month</th><td data-l=\"Month you reach $320,000\">Month 49</td><td data-l=\"Premiums paid at $150\">$7,350</td></tr></tbody></table></div><figure class=\"ig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1080 480\" role=\"img\" aria-label=\"Months until you can request cancellation\"><rect width=\"1080\" height=\"480\" rx=\"32\" fill=\"#0F2640\"/><text x=\"50\" y=\"76\" font-size=\"46\" font-weight=\"800\" fill=\"#EAF1F8\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Months until you can request cancellation</text><text x=\"50\" y=\"154\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Normal payments</text><text x=\"1030\" y=\"154\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">95 months</text><rect x=\"50\" y=\"172\" width=\"980\" height=\"34\" rx=\"12\" fill=\"#F5B544\"/><text x=\"50\" y=\"274\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Extra $200</text><text x=\"1030\" y=\"274\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">64 months</text><rect x=\"50\" y=\"292\" width=\"660\" height=\"34\" rx=\"12\" fill=\"#6AA6FF\"/><text x=\"50\" y=\"394\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Extra $400</text><text x=\"1030\" y=\"394\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">49 months</text><rect x=\"50\" y=\"412\" width=\"505\" height=\"34\" rx=\"12\" fill=\"#C6F432\"/></svg><figcaption>$360,000 loan at 6.5%, 10% down.</figcaption></figure><p>The automatic 78% date on the normal schedule is month 109. Asking at 80% after normal payments saves 14 months of premiums, about $2,100 in this example, and the appraisal fee comes out of that.</p><h2>Is the appraisal worth it?</h2><p>Divide the appraisal cost by your monthly premium. With a $500 appraisal and a $150 premium, the fee is recovered in about four months of saved premiums. If automatic termination is only a few months away, waiting can be cheaper than paying for a valuation.</p><p>If values in your area have fallen, the appraisal may show you are not yet at 80% of the original value, and you would pay the fee for nothing. Check recent sales first.</p><h2>What does not count?</h2><p>A rise in the home's market value does not change the original value used for the federal rules. Some lenders and investors allow cancellation based on current value under their own rules, often with a longer payment history and a new appraisal. Ask what applies to your loan.</p><p>FHA, VA and lender paid insurance follow different rules. For FHA loans, see the <a href=\"#fha-mip-removal-or-refinance\">FHA premium guide</a>.</p><h2>A short plan</h2><p>Find your PMI disclosure form, which shows the scheduled dates. Check your current balance and the original value. When you reach 80%, send a written request and ask for the valuation requirements. Keep a copy and follow up. After removal, check the next statement to see that the charge has gone.</p><p>Test extra payment amounts in the <a href=\"#mortgage\">mortgage calculator</a>, compare a refinance in the <a href=\"#refinance\">refinance calculator</a> and set a lump sum target with the <a href=\"#goal\">savings goal calculator</a>. More: <a href=\"#what-is-pmi\">what PMI is</a>, <a href=\"#mortgage-recast-vs-extra-payments\">recast or extra payments</a>, <a href=\"#pay-off-mortgage-early\">paying off early</a>, <a href=\"#when-does-refinancing-pay-off\">when refinancing pays off</a> and <a href=\"#mortgage-amortization-schedule-explained\">amortization schedules</a>.</p><h2>What should the written request say?</h2><p>Include your name, loan number and property address, state that you are asking to cancel private mortgage insurance because the balance has reached 80% of the original value, and confirm that there are no other liens on the home. Attach a recent statement. Ask the servicer to tell you in writing which evidence of value it needs and the fee.</p><p>Send it by a method that gives you proof of delivery. Note the date, and call if you have heard nothing after a few weeks.</p><h2>What if the servicer says no?</h2><p>Ask for the reason in writing. Common reasons are a late payment in the past year or two, a second lien, or a valuation below the original value. Fix what you can: clear the junior lien, or wait until more of the balance is paid down.</p><p>If you think the rules were not followed, you can send the servicer a written notice of error, and you can file a complaint with the Consumer Financial Protection Bureau. Keep copies of every letter and statement.</p><h2>A common mistake</h2><p>Some owners pay extra for years and then wait for the automatic date, believing that the insurance will end when the balance passes 78%. The automatic date follows the original schedule, so the extra money shortens the loan while the premium keeps being charged until the scheduled date. Watching your balance and asking at 80% avoids paying for months you did not need.</p><p>Another mistake is to order an appraisal from a company of your own choosing. Servicers usually require their own order, so ask first, or you may pay twice.</p><p>Put a reminder in your calendar for the month when your balance should reach $320,000 in the example, or 80% of your own original value.</p><h3>What this leaves out</h3><p>The examples ignore changes in premium rates over time, taxes and homeowners insurance.</p><h3>How I checked the numbers</h3><p>The cancellation and termination rules come from the Consumer Financial Protection Bureau. The dates and premium totals were calculated in a script using a 0.5% assumed premium.</p><p>This guide is general information to help you understand and compare your options. For your own situation, a qualified adviser can review the details.</p><h2>Common questions</h2><h3>Can my lender require an appraisal to remove PMI?</h3><p>For a request at 80%, you must show the value has not fallen, which usually means an appraisal or another valuation.</p><h3>Do extra payments move the 78% automatic date?</h3><p>No. That date follows the original schedule. Extra payments let you ask sooner.</p><h3>Does PMI end at the midpoint?</h3><p>Yes, the month after the loan's midpoint, if you are current.</p><h3>Does FHA insurance follow these rules?</h3><p>No. FHA has its own premium rules.</p>",
+ "c": 0,
+ "tools": [
+  "mortgage",
+  "refinance",
+  "goal"
+ ],
+ "src": [
+  "CFPBPMI",
+  "HUDMIP"
+ ],
+ "dt": [
+  "PMI removal",
+  "calendar",
+  "steps"
+ ],
+ "seo": [
+  "Remove PMI Early: The 80%, 78% and Appraisal Rules",
+  "When PMI can be cancelled, what extra payments change, when an appraisal is needed and how many premiums you save on a $360,000 loan.",
+  "remove PMI early; PMI 80 vs 78; appraisal to remove PMI"
+ ],
+ "ig": {
+  "title": "Removing PMI",
+  "sub": "The 80% and 78% rules",
+  "file": "remove-pmi-early",
+  "secs": [
+   {
+    "t": "stats",
+    "head": "Key figures",
+    "items": [
+     [
+      "80%",
+      [
+       "request",
+       "cancellation"
+      ],
+      "LI"
+     ],
+     [
+      "78%",
+      [
+       "automatic",
+       "end"
+      ],
+      "BL"
+     ],
+     [
+      "$2,100",
+      [
+       "saved by asking",
+       "at 80%"
+      ],
+      "AM"
+     ]
+    ]
+   },
+   {
+    "t": "bars",
+    "head": "Months to reach 80%",
+    "bw": 300,
+    "items": [
+     [
+      "Normal",
+      95,
+      "AM",
+      "95"
+     ],
+     [
+      "Extra $200",
+      64,
+      "BL",
+      "64"
+     ],
+     [
+      "Extra $400",
+      49,
+      "LI",
+      "49"
+     ]
+    ]
+   }
+  ],
+  "strip": [
+   "Ask in writing.",
+   "Check values first."
+  ],
+  "cap": "$360,000 loan example."
+ },
+ "og": {
+  "kicker": "Mortgages",
+  "title": "Removing PMI",
+  "sub": "Rules, dates and costs.",
+  "num": "80%",
+  "line": "is when you can ask",
+  "fs": 76
+ },
+ "verified_numbers": {
+  "14,250": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CFPB, HUD, Fannie Mae; fetched 1 Jan 2027).",
+  "2,275": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CFPB, HUD, Fannie Mae; fetched 1 Jan 2027).",
+  "7,350": "Computed in Python from the assumptions stated in the article, or taken from the official pages in its sources (CFPB, HUD, Fannie Mae; fetched 1 Jan 2027)."
+ }
+}
