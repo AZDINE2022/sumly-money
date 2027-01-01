@@ -25,6 +25,7 @@ try:
     sh([sys.executable, HERE + '/static_final.py'])
     sh(['node', HERE + '/static_chrome.js'], env=env)
     sh([sys.executable, HERE + '/static_chrome.py'])
+    sh(['node', HERE + '/static_sources.js'], env=env)
     sh([sys.executable, HERE + '/apply_seo.py'])
     sh([sys.executable, HERE + '/apply_images.py'])
     sh([sys.executable, HERE + '/apply_favorites.py'])
