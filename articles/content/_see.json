@@ -19,7 +19,8 @@
  ],
  "tfsa-vs-rrsp": [
   "<p>To compare the Canadian, US and UK accounts side by side, see <a href=\"#which-account-first\">which account first</a>.</p>",
-  "<p>Before you deposit, check the <a href=\"#tfsa-over-contribution-penalty\">TFSA over-contribution penalty</a> and, for couples, the <a href=\"#spousal-rrsp-three-year-rule\">spousal RRSP three year rule</a>.</p>"
+  "<p>Before you deposit, check the <a href=\"#tfsa-over-contribution-penalty\">TFSA over-contribution penalty</a> and, for couples, the <a href=\"#spousal-rrsp-three-year-rule\">spousal RRSP three year rule</a>.</p>",
+  "<p>Parents: see <a href=\"#rrsp-contribution-canada-child-benefit\">how an RRSP deduction can raise the Canada child benefit</a>.</p>"
  ],
  "what-is-apr": [
   "<p>APR is one of ten ideas on the <a href=\"#money-basics-explained\">personal finance basics</a> page, which puts each one in a single example.</p>"
@@ -60,6 +61,19 @@
   "<p>See also: <a href=\"#fhsa-contribution-limit-2027-carry-forward\">how much FHSA room you have in 2027</a>.</p>"
  ],
  "insurance-basics": [
-  "<p>See also: <a href=\"#car-insurance-monthly-vs-annual-apr\">what paying car insurance monthly costs</a>.</p>"
+  "<p>See also: <a href=\"#car-insurance-monthly-vs-annual-apr\">what paying car insurance monthly costs</a>.</p>",
+  "<p>See also: <a href=\"#car-insurance-deductible-500-vs-1000\">a $500 or $1,000 car insurance deductible</a>.</p>"
+ ],
+ "balance-transfer-cards": [
+  "<h2>Is a 3% or 5% transfer fee worth it?</h2><p>The fee is worth paying when it is smaller than the interest you would pay by clearing the debt on your current card. On $5,000 at 22%, a 3% fee is $150 and a 5% fee is $250.</p><p><b>Interest on $5,000 at 22% if you stay put</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Months to clear</th><th scope=\"col\">Monthly payment</th><th scope=\"col\">Interest</th><th scope=\"col\">Staying beats 3%?</th><th scope=\"col\">Staying beats 5%?</th></tr></thead><tbody><tr><th scope=\"row\">2</th><td data-l=\"Monthly payment\">$2,569</td><td data-l=\"Interest\">$138</td><td data-l=\"Staying beats 3%?\">Yes</td><td data-l=\"Staying beats 5%?\">Yes</td></tr><tr><th scope=\"row\">3</th><td data-l=\"Monthly payment\">$1,728</td><td data-l=\"Interest\">$184</td><td data-l=\"Staying beats 3%?\">No</td><td data-l=\"Staying beats 5%?\">Yes</td></tr><tr><th scope=\"row\">4</th><td data-l=\"Monthly payment\">$1,308</td><td data-l=\"Interest\">$231</td><td data-l=\"Staying beats 3%?\">No</td><td data-l=\"Staying beats 5%?\">Yes</td></tr><tr><th scope=\"row\">5</th><td data-l=\"Monthly payment\">$1,056</td><td data-l=\"Interest\">$278</td><td data-l=\"Staying beats 3%?\">No</td><td data-l=\"Staying beats 5%?\">No</td></tr></tbody></table></div><p>Yes in the last two columns means that staying on the old card costs less than the fee. If you can clear the balance in two months, staying is cheaper than either fee. With five months or more, the interest passes even the 5% fee, and a 0% offer starts to save money.</p><p>Keep the offer safe after you move the balance. In the United States an introductory rate has to last at least six months unless you are more than 60 days late. New purchases on the same card can be charged interest from the start while a transferred balance is outstanding.</p>"
+ ],
+ "spousal-rrsp-three-year-rule": [
+  "<p>See also: <a href=\"#rrsp-over-contribution-penalty-2027\">the RRSP over contribution penalty</a>.</p>"
+ ],
+ "what-does-home-insurance-cover": [
+  "<p>See also: <a href=\"#umbrella-insurance-vs-higher-liability-limits\">umbrella insurance or higher liability limits</a>.</p>"
+ ],
+ "critical-illness-vs-life-insurance": [
+  "<p>See also: <a href=\"#income-protection-deferred-period\">how to choose an income protection deferred period</a>.</p>"
  ]
 }
