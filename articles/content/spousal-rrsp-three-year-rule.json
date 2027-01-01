@@ -1,0 +1,104 @@
+{
+ "id": "spousal-rrsp-three-year-rule",
+ "seq": 81,
+ "date": "2027-01-01",
+ "il": "spousal RRSP three year rule",
+ "t": "Spousal RRSP three year rule: December or January?",
+ "h": "<div class='tip'><b>Key takeaway</b>Money taken from a spousal RRSP is taxed in the contributor's hands if the contributor paid into a spousal plan in the year of the withdrawal or in either of the two years before it. A contribution made in December 2026 clears on 1 January 2029. The same money paid in January 2027 clears on 1 January 2030, even though both can be deducted on a 2026 return.</div><figure class=\"fg2\"></figure><figure class=\"ph\" style=\"margin:16px 0\"><img src=\"/photos/retirement.webp\" width=\"1080\" height=\"480\" alt=\"An older couple laughing together on a coast path\" style=\"width:100%;height:auto;border-radius:16px\"></figure><p>A spousal RRSP is an account in one partner's name that the other partner pays into. The contributor takes the tax deduction, and the account owner is the one who withdraws later. This page explains the three year rule, shows why the month of the deposit matters and works through the CRA's example. It is a Canadian rule for married and common-law partners.</p><h2>How the three year attribution rule works</h2><p>The CRA looks at the calendar year of the withdrawal and the two calendar years before it. If the contributor paid into any spousal RRSP for that partner during those three years, some or all of the withdrawal is added to the contributor's income. The amount added is the lesser of two figures: what was contributed in the three years and what was withdrawn.</p><p>Only calendar years count. A contribution on 31 December and one on the following 1 January fall in different years, although they are one day apart.</p><h2>A worked example from the CRA</h2><p>Marc paid $2,000 into his wife Stephanie's RRSPs in 2024, $2,000 in 2025 and $1,000 in 2026, a total of $5,000. Stephanie withdrew $4,000 in 2026 and had made no earlier withdrawals. Marc includes the lesser of $5,000 and $4,000, so $4,000 goes on line 12900 of his 2026 return. Stephanie includes nothing for this withdrawal.</p><p>Stephanie completes Form T2205, which splits the amount between the two returns. The withdrawal slip is usually issued in her name, and the tax withheld is claimed by the person whose name is on the slip.</p><h2>December or January: which deposit clears sooner?</h2><p>You have until 1 March 2027 to contribute for a deduction on your 2026 return. That creates a choice for money paid in early 2027. It saves tax for 2026 in the same way a December payment would, yet it belongs to the 2027 calendar year for the three year rule.</p><p><b>When a single contribution stops being attributed</b></p><div class=\"mtw\"><table class=\"mt\"><thead><tr><th scope=\"col\">Deposit date</th><th scope=\"col\">Deductible on 2026 return</th><th scope=\"col\">Years covered by the rule</th><th scope=\"col\">Free from</th></tr></thead><tbody><tr><th scope=\"row\">December 2026</th><td data-l=\"Deductible on 2026 return\">Yes</td><td data-l=\"Years covered by the rule\">2026, 2027, 2028</td><td data-l=\"Free from\">1 January 2029</td></tr><tr><th scope=\"row\">January 2027</th><td data-l=\"Deductible on 2026 return\">Yes</td><td data-l=\"Years covered by the rule\">2027, 2028, 2029</td><td data-l=\"Free from\">1 January 2030</td></tr><tr><th scope=\"row\">February 2027</th><td data-l=\"Deductible on 2026 return\">Yes</td><td data-l=\"Years covered by the rule\">2027, 2028, 2029</td><td data-l=\"Free from\">1 January 2030</td></tr></tbody></table></div><figure class=\"ig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1080 360\" role=\"img\" aria-label=\"Wait after one contribution\"><rect width=\"1080\" height=\"360\" rx=\"32\" fill=\"#0F2640\"/><text x=\"50\" y=\"76\" font-size=\"46\" font-weight=\"800\" fill=\"#EAF1F8\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Wait after one contribution</text><text x=\"50\" y=\"154\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Paid 31 December 2026</text><text x=\"1030\" y=\"154\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">2 years and 1 day</text><rect x=\"50\" y=\"172\" width=\"653\" height=\"34\" rx=\"12\" fill=\"#C6F432\"/><text x=\"50\" y=\"274\" font-size=\"34\" font-weight=\"600\" fill=\"#B9CBDD\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">Paid 1 January 2027</text><text x=\"1030\" y=\"274\" font-size=\"38\" font-weight=\"800\" fill=\"#EAF1F8\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',system-ui,sans-serif\">3 years</text><rect x=\"50\" y=\"292\" width=\"980\" height=\"34\" rx=\"12\" fill=\"#F5B544\"/></svg><figcaption>Time from the deposit to the first day a withdrawal is taxed to the account owner, if nothing else is contributed.</figcaption></figure><p>The advice to pay in December applies to a couple who may need the money within a few years. A couple saving for retirement decades away gains nothing from the difference. By 1 January 2027 the December 2026 date has passed, so the useful question now is whether the next contribution should wait or go in before 1 March.</p><h2>One new contribution restarts the window</h2><p>The rule looks at all spousal contributions in the three years. If you contribute every year, there is always a recent contribution, and a withdrawal is attributed up to the total of the last three years. A couple who expect to withdraw can stop spousal contributions two full calendar years before the year of the withdrawal.</p><p>Suppose you contribute $6,000 each January and your partner withdraws $10,000 in 2029. The window is 2027, 2028 and 2029, which holds $18,000 if you paid in all three years. The whole $10,000 is added to your income. If your last contribution was in December 2026, the window holds nothing and the $10,000 is taxed to your partner.</p><h2>When the rule does not apply</h2><p>The CRA's guide for payers says that attribution does not apply if, at the time of the payment, the partners were separated and living apart because of a breakdown of the relationship. It also does not apply if the contributor died during the year of the payment, or if either partner was a non-resident of Canada.</p><p>With a spousal RRIF, only the amount above the minimum payment for the year can be attributed.</p><h2>Contribution limits and ages</h2><p>A spousal contribution uses the contributor's own RRSP deduction limit. The partner's limit is unaffected. The RRSP dollar limit is $33,810 for 2026 and $35,390 for 2027, and your personal limit is on your latest notice of assessment.</p><p>You can pay into a spousal RRSP until December of the year your partner turns 71, even if you are older than that and have unused room.</p><h2>Steps before you deposit</h2><p>Write down the date and amount of every spousal contribution you have made. Ask whether the account owner might withdraw in the next two calendar years. Check your deduction limit, then decide on the deposit date. Keep the spousal plan separate from the partner's own RRSP, so the history stays clear.</p><p>Compare the accounts in <a href=\"#tfsa-vs-rrsp\">TFSA vs RRSP</a>, and remember that a TFSA withdrawal has no attribution question for the same short term money. The <a href=\"#retirement\">retirement calculator</a> projects the total, the <a href=\"#savings\">savings calculator</a> shows how a yearly deposit grows and the <a href=\"#goal\">savings goal calculator</a> gives the monthly amount. The <a href=\"#compound\">compound interest calculator</a> shows what time adds, the <a href=\"#takehome\">take-home pay calculator</a> helps you find room in the budget, <a href=\"#which-account-first\">which account first</a> sets an order and the <a href=\"#money-checklist-2027\">2027 money checklist</a> lists the March date with the others.</p><h3>What this leaves out</h3><p>The examples ignore investment growth, tax rates in either province and withdrawals under the Home Buyers' Plan or the Lifelong Learning Plan, which have their own rules. Transfers between plans and repayments can change what is attributed.</p><h3>How I checked the numbers</h3><p>The three year rule and Form T2205 come from the CRA page on spousal withdrawals, and the Marc and Stephanie figures from its example page. The exceptions come from the CRA guide for T4RSP and T4RIF returns. The 1 March 2027 date and the age limit come from the CRA page on contributions, and the dollar limits from its limits table.</p><p>This guide is general information to help you understand and compare your options. For your own situation, a qualified adviser can review the details.</p><h2>Common questions</h2><h3>What is the three year rule for a spousal RRSP?</h3><p>A withdrawal is taxed to the contributor up to the contributions made in the year of the withdrawal and the two years before.</p><h3>Is a January 2027 contribution deductible for 2026?</h3><p>Yes, if it is made by 1 March 2027 and you have room. It counts as a 2027 contribution for attribution.</p><h3>Who reports a spousal RRSP withdrawal?</h3><p>The account owner completes Form T2205, which shows how much each partner reports.</p><h3>Can I contribute to a spousal RRSP after age 71?</h3><p>Yes, while your partner is 71 or younger and you have deduction room.</p>",
+ "c": 3,
+ "tools": [
+  "retirement",
+  "savings",
+  "goal"
+ ],
+ "src": [
+  "SPWITH",
+  "SPEXAMP",
+  "SPEXCEPT",
+  "SPCONTR",
+  "CRALIMIT"
+ ],
+ "dt": [
+  "Spousal RRSP",
+  "calendar",
+  "steps"
+ ],
+ "seo": [
+  "Spousal RRSP Three Year Rule: December vs January",
+  "Spousal RRSP three year rule with the CRA example, why a January deposit clears a year later, the 1 March 2027 date and the exceptions.",
+  "spousal RRSP three year rule; spousal RRSP attribution; RRSP deadline 2027"
+ ],
+ "ig": {
+  "title": "Spousal RRSP rule",
+  "sub": "Who pays tax on a withdrawal",
+  "file": "spousal-rrsp-three-year-rule",
+  "secs": [
+   {
+    "t": "stats",
+    "head": "Dates that matter",
+    "items": [
+     [
+      "3",
+      [
+       "calendar years",
+       "counted"
+      ],
+      "BL"
+     ],
+     [
+      "Mar 1",
+      [
+       "2027",
+       "deadline"
+      ],
+      "AM"
+     ],
+     [
+      "71",
+      [
+       "partner's last",
+       "year to receive"
+      ],
+      "LI"
+     ]
+    ]
+   },
+   {
+    "t": "bars",
+    "head": "Months until free",
+    "bw": 300,
+    "items": [
+     [
+      "31 Dec 2026",
+      24,
+      "LI",
+      "24 months"
+     ],
+     [
+      "1 Jan 2027",
+      36,
+      "AM",
+      "36 months"
+     ]
+    ]
+   }
+  ],
+  "strip": [
+   "Only calendar years count.",
+   "A new deposit restarts the window."
+  ],
+  "cap": "One contribution, with nothing paid in afterwards."
+ },
+ "og": {
+  "kicker": "Saving and retirement",
+  "title": "Spousal RRSP rule",
+  "sub": "Why the month of your deposit matters.",
+  "num": "3",
+  "line": "calendar years are counted",
+  "fs": 76
+ },
+ "verified_numbers": {
+  "12900": "Line number on the CRA example page of spousal RRSP withdrawals.",
+  "2205": "Form T2205 named on the CRA spousal RRSP withdrawal page."
+ }
+}

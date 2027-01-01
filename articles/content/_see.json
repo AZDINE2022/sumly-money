@@ -9,13 +9,15 @@
   "<p>For what to do at each age, see <a href=\"#money-moves-by-age\">money tips by age</a>.</p>"
  ],
  "401k-vs-ira": [
-  "<p>To compare the US, UK and Canadian accounts side by side, see <a href=\"#which-account-first\">which account first</a>.</p>"
+  "<p>To compare the US, UK and Canadian accounts side by side, see <a href=\"#which-account-first\">which account first</a>.</p>",
+  "<p>The new figures are on the <a href=\"#401k-limit-2027\">401(k) limit 2027</a> page.</p>"
  ],
  "isa-vs-pension": [
   "<p>To compare the UK, US and Canadian accounts side by side, see <a href=\"#which-account-first\">which account first</a>.</p>"
  ],
  "tfsa-vs-rrsp": [
-  "<p>To compare the Canadian, US and UK accounts side by side, see <a href=\"#which-account-first\">which account first</a>.</p>"
+  "<p>To compare the Canadian, US and UK accounts side by side, see <a href=\"#which-account-first\">which account first</a>.</p>",
+  "<p>Before you deposit, check the <a href=\"#tfsa-over-contribution-penalty\">TFSA over-contribution penalty</a> and, for couples, the <a href=\"#spousal-rrsp-three-year-rule\">spousal RRSP three year rule</a>.</p>"
  ],
  "what-is-apr": [
   "<p>APR is one of ten ideas on the <a href=\"#money-basics-explained\">personal finance basics</a> page, which puts each one in a single example.</p>"
@@ -40,5 +42,11 @@
  ],
  "monthly-money-routine": [
   "<p>Paid every week? See <a href=\"#weekly-pay-monthly-bills\">how to budget weekly pay with monthly bills</a>.</p>"
+ ],
+ "salary-sacrifice-and-mortgage-borrowing": [
+  "<p>Pension payments also change the <a href=\"#high-income-child-benefit-charge\">High Income Child Benefit Charge</a>.</p>"
+ ],
+ "pay-off-mortgage-early": [
+  "<p>If your term is ending, see how a <a href=\"#lump-sum-before-mortgage-renewal\">lump sum before mortgage renewal</a> compares with paying on the date.</p>"
  ]
 }
